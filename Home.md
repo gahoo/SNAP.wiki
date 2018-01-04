@@ -12,6 +12,25 @@ pip install -r requirements.txt
 建议将`snap`路径设置为alias方便使用：`alias snap="/path/to/snap"`
 
 ## 流程的组成与编写方法
+### 一般结构
+```
+Pipeline
+├── Filter (Module)
+│   ├── cat (App)
+│   │   ├── bin (scripts)
+│   │   │   ├── xxx.pl
+│   │   │   └── xxx.R
+│   │   └── config.yaml
+│   ├── dependencies.yaml
+│   ├── ls (App)
+│   │   └── config.yaml
+│   └── wc (App)
+│       └── config.yaml
+├── Pack (Module)
+│   ├── dependencies.yaml
+│   └── gzip (App)
+│       └── config.yaml
+```
 ### [APP](format/app)
 `config.yaml`定义了App的参数、输入输出文件，以及脚本模板，格式兼容聚道。build之后即为具体的一个个可以执行的脚本。
 ### [dependencies](format/dependencies)
