@@ -36,9 +36,9 @@ Pipeline
 ### [dependencies](format/dependencies)
 `dependencies.yaml`定义了App之间的依赖关系、默认参数和默认输入输出文件路径、脚本路径。每个`dependencies.yaml`对应着一个Module，即模块。若干个模块组成一个完整的流程。
 ### [parameter](format/parameter)
-`parameter.conf`定义了运行流程时所需的具体参数或文件，包括样品信息等。App填入该文件中的参数后，即可生成对应的脚本。
+`parameters.conf`定义了运行流程时所需的具体参数或文件，包括样品信息等。App填入该文件中的参数后，即可生成对应的脚本。
 ### [Docker](format/docker)
-Docker提供了程序运行时所需要的环境。至少应包括软件本身及其语言环境。
+Docker提供了程序运行时所需要的环境。至少应包括App用到的软件本身及其语言环境。
 
 ## 使用方法及教程
 [app](cli/app)：与APP相关的子命令。
