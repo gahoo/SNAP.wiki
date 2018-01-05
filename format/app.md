@@ -1,5 +1,5 @@
 # App的定义
-每个App是完成一项分析的最小单元模块，是生成任务脚本的依据。应尽量只做好一件事情，避免在一个App中做太多事情。这样能增加灵活性以及减小Docker镜像的体积。应尽量避免在perl中调用R之类的行为。App就是用来生成脚本的，脚本中应该只包含数据处理相关的程序，不应该包括生成其他程序或脚本的代码。
+每个App是完成一项分析的最小单元模块，是生成任务脚本的依据。应尽量只做好一件事情，避免在一个App中做太多事情。如果模板长度超过一屏，说明应该拆分成多个了。这样能达到更高的灵活性，复用程度同时减小Docker镜像的体积。应尽量避免在perl中调用R之类的行为。App就是用来生成脚本的，脚本中应该只包含数据处理相关的程序，不应该包括生成其他程序或脚本的代码。
 ## config.yaml
 关于App参数，输入输出以及脚本模板的定义。
 ```yaml
@@ -116,6 +116,6 @@ app:
     mkdir -p "$(dirname {{outputs.line_stat[0].path}})" # 文件路径的调用方法，如果line_stat有多个文件，需要用for循环遍历
     cat {{inputs.fq1[0].path}} {{inputs.fq2[0].path}}|wc -l > {{outputs.line_stat[0].path}}
 ```
-要掌握模板的强大功能与使用方式，请阅读：[jinja2模板设计者文档](http://docs.jinkan.org/docs/jinja2/templates.html)。
+要掌握`cmd_template`模板的强大功能与使用方式，请阅读：[jinja2模板设计者文档](http://docs.jinkan.org/docs/jinja2/templates.html)。
 ## bin
 该目录用于存放App所用到的，自行编写的程序或脚本。供模板脚本调用。
