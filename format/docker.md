@@ -12,7 +12,7 @@ RUN指定了构建镜像所需要执行的步骤。每个RUN指令是一层，�
 ## ENV
 用于设置环境变量。若软件没有安装在默认系统目录中，建议设置PATH等环境变量，使得在调用软件的时候无需使用绝对路径。
 ## 安装perl的例子
-```
+```Dockerfile
 FROM har.bor/library/alpine:3.7-tmate # 基础镜像
 
 MAINTAINER lijiaping@igenecode.com # 镜像维护人
