@@ -23,4 +23,5 @@ RUN apk add --update --no-cache perl perl-dev # 安装perl
 为了将镜像构建过程自动化，编写`.gitlab-ci.yml`可以实现自动构建、测试、上传镜像。生产上使用镜像，**一定必须肯定**要打tag，确保镜像内容不可变。编写方法可参考[.gitlab-ci.yml](http://gitlab.igenecode.com:10080/dockerfiles/perl/blob/master/.gitlab-ci.yml)
 
 现有的镜像：[dockerfiles](http://gitlab.igenecode.com:10080/dockerfiles)
+
 参考资料：[如何编写最佳的Dockerfile](https://blog.fundebug.com/2017/05/15/write-excellent-dockerfile/)
