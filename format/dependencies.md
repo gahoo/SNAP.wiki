@@ -3,7 +3,9 @@
 ```yaml
 name: Filter # 模块名，必须与parameters.conf中保持一致。
 wc: # App名，必须与config.yaml中的名字保持一致
-  sh_file: shell/Filter/wc_{{parameters.sample_name}}_{{parameters.seq_type}}.sh # jinja2模板脚本路径，若有{{parameters.sample_name}}说明为样品相关的脚本，会生成与满足条件的（如{{parameters.seq_type}}可控制生成2/3代测序数据的脚本）样品数相等的脚本。App中的参数、Parameters.conf中samples里每个样品的参数都可以使用。
+  # jinja2模板脚本路径，若有{{parameters.sample_name}}说明为样品相关的脚本，会生成与满足条件的（如{{parameters.seq_type}}可控制生成2/3代测序数据的脚本）样品数相等的脚本。
+  # App中的参数、Parameters.conf中samples里每个样品的参数都可以使用。
+  sh_file: shell/Filter/wc_{{parameters.sample_name}}_{{parameters.seq_type}}.sh
   defaults: # 输入输出或参数的默认值
     line_stat: process/Filter/{{parameters.sample_name}}.line_stat.txt # {{parameters.sample_name}}同前面所诉，每个样品都会生成一个。
   depends: [] # 依赖的App，可以为零至多个。
