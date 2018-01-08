@@ -1,321 +1,12 @@
 {
-  "height": 45,
   "command": null,
   "stdout": [
     [
-      0.05152,
+      0.052194,
       "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
     ],
     [
-      3.8e-05,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      0.769614,
-      "l"
-    ],
-    [
-      0.152748,
-      "\bls"
-    ],
-    [
-      0.125635,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      3.5e-05,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.001747,
-      "Filter\tPack  parameter.conf  samples\r\n"
-    ],
-    [
-      0.000182,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
-    ],
-    [
-      1.8e-05,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
-    ],
-    [
-      0.000132,
-      "\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      0.335136,
-      "c"
-    ],
-    [
-      0.183275,
-      "\bcd"
-    ],
-    [
-      0.11898,
-      " "
-    ],
-    [
-      0.257425,
-      "F"
-    ],
-    [
-      0.200421,
-      "i"
-    ],
-    [
-      0.109227,
-      "lter\u001b[1m/\u001b[0m"
-    ],
-    [
-      1.112057,
-      "\b\u001b[0m \b"
-    ],
-    [
-      0.000234,
-      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
-    ],
-    [
-      2.3e-05,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
-    ],
-    [
-      5.6e-05,
-      "\u001b[?2004h"
-    ],
-    [
-      0.321463,
-      "l"
-    ],
-    [
-      0.119762,
-      "\bls"
-    ],
-    [
-      0.137171,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      6.3e-05,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.00187,
-      "cat  dependencies.yaml\tls  wc\r\n"
-    ],
-    [
-      0.000107,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
-    ],
-    [
-      0.000154,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      0.82278,
-      "c"
-    ],
-    [
-      0.196314,
-      "\bcd"
-    ],
-    [
-      0.153422,
-      " "
-    ],
-    [
-      0.416792,
-      "w"
-    ],
-    [
-      0.208307,
-      "c"
-    ],
-    [
-      0.500134,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      0.000422,
-      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
-    ],
-    [
-      0.000164,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "# 已经编写好的App"
-    ],
-    [
-      0.630741,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.000311,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      1.397503,
-      "l"
-    ],
-    [
-      0.106779,
-      "\bls"
-    ],
-    [
-      0.34548,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      3.2e-05,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.001342,
-      "config.yaml\r\n"
-    ],
-    [
-      0.00015,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
-    ],
-    [
-      0.00017,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "# 只有一个config.yaml文件"
-    ],
-    [
-      0.632334,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.000247,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "vim config.yaml"
-    ],
-    [
-      1.672463,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      0.000653,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.023617,
-      "\u001b[?1049h\u001b[?1h\u001b="
-    ],
-    [
-      0.000248,
-      "\u001b[1;45r\u001b[34l\u001b[34h\u001b[?25h\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[?25l\u001b[45;1H\"config.yaml\""
-    ],
-    [
-      8.4e-05,
-      " 111L, 2310C"
-    ],
-    [
-      0.010592,
-      "\u001b[1;1H\u001b[36mapp\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36mpackage\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36mcategory\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"Tests\"\u001b[0m\r\n  \u001b[36mhomepage\u001b[0m\u001b[35m:\u001b[0m \u001b[31mnull\u001b[0m\r\n  \u001b[36mversion\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\r\n  \u001b[36mname\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"wc\"\u001b[0m\r\n  \u001b[36malias\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"wc\"\u001b[0m\r\n  \u001b[36mdescription\u001b[0m\u001b[35m:\u001b[0m >\r\n    \u001b[31m\"wc\"\u001b[0m\r\n  \u001b[36mtutorial\u001b[0m\u001b[35m:\u001b[0m >\r\n    \u001b[31m\"\"\u001b[0m\r\n  \u001b[36mdocument_author\u001b[0m\u001b[35m:\u001b[0m lijiaping@igenecode.com\r\n  \u001b[36mrequirements\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36minstance\u001b[0m\u001b[35m:\u001b[0m\u001b[15;7H\u001b[36mid\u001b[0m\u001b[35m:\u001b[0m ecs.sn1.medium\u001b[16;7H\u001b[36mimage\u001b[0m\u001b[35m:\u001b[0m img-ubuntu\r\n    \u001b[36mcontainer\u001b[0m\u001b[35m:\u001b[0m\u001b[18;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m docker\u001b[19;7H\u001b[36mimage\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'diamond:v0.9.13-s'\u001b[0m\r\n    \u001b[36mresources\u001b[0m\u001b[35m:\u001b[0m\u001b[21;7H\u001b[36mcpu\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[22;7H\u001b[36mmem\u001b[0m\u001b[35m:\u001b[0m 0.5G\u001b[23;7H\u001b[36mnetwork\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[24;7H\u001b[36mport\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[]\u001b[0m\u001b[25;7H\u001b[36mdisk\u001b[0m\u001b[35m:\u001b[0m 100m\u001b[26;7H\u001b[36mdisk_type\u001b[0m\u001b[35m:\u001b[0m system.cloud_ssd\r\n  \u001b[36minput"
-    ],
-    [
-      2.3e-05,
-      "s\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mfq1\u001b[0m\u001b[35m:\u001b[0m\u001b[29;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'sample reads1'\u001b[0m\u001b[30;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m file\u001b[31;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[32;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[33;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[34;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[35;7H\u001b[36mitem\u001b[0m\u001b[35m:\u001b[0m\u001b[36;9H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\" \"\u001b[0m\u001b[37;7H\u001b[36mformats\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0m\u001b[31m'fa'\u001b[0m, \u001b[31m'fasta'\u001b[0m\u001b[35m]\u001b[0m\r\n    \u001b[36mfq2\u001b[0m\u001b[35m:\u001b[0m\u001b[39;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'sample reads2'\u001b[0m\u001b[40;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m file\u001b[41;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[42;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[43;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[44;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[45;164H1,1\u001b[11CTop\u001b[1;1H\u001b[34h\u001b[?25h"
-    ],
-    [
-      2.0,
-      "\u001b[?25l\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[1;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[2;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[3;7H\u001b[36mitem\u001b[0m\u001b[35m:\u001b[0m\u001b[4;9H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\" \"\u001b[0m\u001b[5;7H\u001b[36mformats\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0m\u001b[31m'fa'\u001b[0m, \u001b[31m'fasta'\u001b[0m\u001b[35m]\u001b[0m\r\n  \u001b[36moutputs\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mline_stat\u001b[0m\u001b[35m:\u001b[0m\u001b[8;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'lines'\u001b[0m\u001b[9;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m file\u001b[10;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[11;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[12;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[13;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[14;7H\u001b[36mitem\u001b[0m\u001b[35m:\u001b[0m\u001b[15;9H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"\"\u001b[0m\u001b[16;7H\u001b[36mformats\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'txt'\u001b[0m\r\n  \u001b[36mparameters\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mWORKSPACE\u001b[0m\u001b[35m:\u001b[0m\u001b[19;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[20;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[21;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[22;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[23;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/project/'"
-    ],
-    [
-      3e-05,
-      "\u001b[0m\u001b[24;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[25;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of working space'\u001b[0m\r\n    \u001b[36mSOFT_PATH\u001b[0m\u001b[35m:\u001b[0m\u001b[27;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[28;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[29;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[30;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[31;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/software/'\u001b[0m\u001b[32;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[33;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of software installed path'\u001b[0m\r\n    \u001b[36mAPP_PATH\u001b[0m\u001b[35m:\u001b[0m\u001b[35;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[36;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[37;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[38;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[39;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/pipeline/RNA_APP/'\u001b[0m\u001b[40;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[41;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of app path'\u001b[0m\r\n    \u001b[36mENV_PATH\u001b[0m\u001b[35m:\u001b[0m\u001b[43;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[44;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[45;164"
-    ],
-    [
-      1.1e-05,
-      "H43,7\u001b[10C62%\u001b[1;7H\u001b[34h\u001b[?25h"
-    ],
-    [
-      2.0,
-      "\u001b[?25l\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[1;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[2;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[3;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[4;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[5;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/local/'\u001b[0m\u001b[6;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[7;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of enviroment path'\u001b[0m\r\n    \u001b[36mON_GENEDOCK\u001b[0m\u001b[35m:\u001b[0m\u001b[9;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[10;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[11;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[12;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[13;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'YES'\u001b[0m\u001b[14;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[15;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of enviroment path'\u001b[0m\r\n    \u001b[36mseq_type\u001b[0m\u001b[35m:\u001b[0m\u001b[17;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[18;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[19;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[20;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[21;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[22;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0"
-    ],
-    [
-      3e-05,
-      "m \u001b[31m''\u001b[0m\u001b[23;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Hiseq'\u001b[0m\r\n  \u001b[36mcmd_template\u001b[0m\u001b[35m:\u001b[0m |\r\n    set -ex;\r\n    mkdir -p \u001b[31m\"$(dirname {{outputs.line_stat[0].path}})\"\u001b[0m\r\n    cat \u001b[35m{{\u001b[0minputs.fq1\u001b[35m[\u001b[0m\u001b[31m0\u001b[0m\u001b[35m]\u001b[0m.path\u001b[35m}}\u001b[0m \u001b[35m{{\u001b[0minputs.fq2\u001b[35m[\u001b[0m\u001b[31m0\u001b[0m\u001b[35m]\u001b[0m.path\u001b[35m}}\u001b[0m|wc -l > \u001b[35m{{\u001b[0moutputs.line_stat\u001b[35m[\u001b[0m\u001b[31m0\u001b[0m\u001b[35m]\u001b[0m.path\u001b[35m}}\u001b[0m\r\n\u001b[94m~                                                                                                                                                                                    \u001b[29;1H~                                                                                                                                                                                    \u001b[30;1H~                                                                                                                                                                                    \u001b[31;1H~                                           "
-    ],
-    [
-      5.4e-05,
-      "                                                                                                                                         \u001b[32;1H~                                                                                                                                                                                    \u001b[33;1H~                                                                                                                                                                                    \u001b[34;1H~                                                                                                                                                                                    \u001b[35;1H~                                                                                                                                                                                    \u001b[36;1H~                                                                                                                               "
-    ],
-    [
-      2.3e-05,
-      "                                                     \u001b[37;1H~                                                                                                                                                                                    \u001b[38;1H~                                                                                                                                                                                    \u001b[39;1H~                                                                                                                                                                                    \u001b[40;1H~                                                                                                                                                                                    \u001b[41;1H~                                                                                                                                                                                    \u001b[42;1H~                       "
-    ],
-    [
-      1.7e-05,
-      "                                                                                                                                                             \u001b[43;1H~                                                                                                                                                                                    \u001b[44;1H~                                                                                                                                                                                    \u001b[0m\u001b[45;164H85,7\u001b[10CBot\u001b[1;7H\u001b[34h\u001b[?25h"
-    ],
-    [
-      2.0,
-      "\u001b[?25l\u001b[45;164H\u001b[K\u001b[45;1H:\u001b[34h\u001b[?25h"
-    ],
-    [
-      0.448798,
-      "q\u001b[?25l\u001b[34h\u001b[?25h"
-    ],
-    [
-      0.334282,
-      "\r"
-    ],
-    [
-      0.000427,
-      "\u001b[?25l"
-    ],
-    [
-      2e-05,
-      "\u001b[45;1H\u001b[K\u001b[45;1H\u001b[?1l\u001b>\u001b[34h\u001b[?25h\u001b[?1049l"
-    ],
-    [
-      0.000827,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "# -name App路径，`.`为当前路径"
-    ],
-    [
-      1.645199,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.00012,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "snap app build -name ."
-    ],
-    [
-      1.047468,
-      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.352169,
-      "\u001b[93mWarning: no sign of wc in parameters.conf\u001b[0m\r\n"
-    ],
-    [
-      0.003916,
-      "set -ex;\r\nmkdir -p \"$(dirname /var/data/26014b34c4cb271e36f435b63f35973b.txt)\"\r\ncat /var/data/18bef62ff680249ec2c40e6671b33549.fa /var/data/a88bf189c648423b2ab93087a035d975.fa|wc -l > /var/data/26014b34c4cb271e36f435b63f35973b.txt\r\n-----------------------\r\n"
-    ],
-    [
-      0.032009,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
-    ],
-    [
-      3.4e-05,
+      4.4e-05,
       "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
     ],
     [
@@ -323,99 +14,555 @@
       "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
+      0.86796,
+      "# app build的可用参数有"
+    ],
+    [
+      0.471536,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      6.4e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      0.000404,
+      "\u001b[?2004h"
+    ],
+    [
+      1.208344,
+      "s"
+    ],
+    [
+      0.118454,
+      "\bsn"
+    ],
+    [
+      0.096164,
+      "a"
+    ],
+    [
+      0.104429,
+      "p"
+    ],
+    [
+      0.120761,
+      " "
+    ],
+    [
+      0.143005,
+      "a"
+    ],
+    [
+      0.127447,
+      "p"
+    ],
+    [
+      0.16831,
+      "p"
+    ],
+    [
+      0.369303,
+      " "
+    ],
+    [
+      0.184816,
+      "b"
+    ],
+    [
+      0.093309,
+      "u"
+    ],
+    [
+      0.120995,
+      "i"
+    ],
+    [
+      0.12666,
+      "l"
+    ],
+    [
+      0.178137,
+      "d"
+    ],
+    [
+      0.247387,
+      " "
+    ],
+    [
+      0.504885,
+      "-"
+    ],
+    [
+      0.279006,
+      "h"
+    ],
+    [
+      0.505571,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000287,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.344176,
+      "usage: snap app build [-h] [-name NAME] [-config CONFIG] [-param PARAM]\r\n                      [-depend DEPEND] [-debug] [-out OUT]\r\n\r\nThis command can render config.yaml into *.sh with parameter.yaml file.Without `-param`, default value in config.yaml will be used to render scripts.`-name` or `-config` argument must be specified. Without `-out`, script will be writed to STDOUT\r\n\r\noptional arguments:\r\n  -h, --help      show this help message and exit\r\n  -name NAME      app name\r\n  -config CONFIG  config.yaml file\r\n  -param PARAM    render from parameter.yaml file. default will be use if not specified.\r\n  -depend DEPEND  render defaults from dependencies.yaml file. \r\n  -debug          show debug render info.\r\n  -out OUT        output render result to file. default write to stdout\r\n"
+    ],
+    [
+      0.024915,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.5e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000202,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "l"
+    ],
+    [
+      0.116919,
+      "\bls"
+    ],
+    [
+      0.22271,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000329,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001343,
+      "Filter\tPack  parameter.conf  samples\r\n"
+    ],
+    [
+      0.000316,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      1.7e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.2e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      0.847253,
+      "c"
+    ],
+    [
+      0.182824,
+      "\bcd"
+    ],
+    [
+      0.103471,
+      " "
+    ],
+    [
+      0.296633,
+      "F"
+    ],
+    [
+      0.231547,
+      "i"
+    ],
+    [
+      0.136093,
+      "lter\u001b[1m/\u001b[0m"
+    ],
+    [
+      0.514814,
+      "\b\u001b[0m \b"
+    ],
+    [
+      3.4e-05,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000228,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.7e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.701823,
+      "l"
+    ],
+    [
+      0.151502,
+      "\bls"
+    ],
+    [
+      0.136878,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.5e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001443,
+      "cat  dependencies.yaml\tls  wc\r\n"
+    ],
+    [
+      0.000159,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      2.9e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000124,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.43023,
+      "c"
+    ],
+    [
+      0.184007,
+      "\bcd"
+    ],
+    [
+      0.13677,
+      " "
+    ],
+    [
+      0.125561,
+      "w"
+    ],
+    [
+      0.192107,
+      "c"
+    ],
+    [
+      0.545986,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      6.7e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000153,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      7.5e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.439156,
+      "l"
+    ],
+    [
+      0.119412,
+      "\bls"
+    ],
+    [
+      0.496317,
+      "\u001b[?1l\u001b>\u001b[?2004l"
+    ],
+    [
+      0.00019,
+      "\r\r\n"
+    ],
+    [
+      0.001611,
+      "config.yaml\r\n"
+    ],
+    [
+      0.000346,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000252,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000189,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      0.000102,
+      "\u001b[?2004h"
+    ],
+    [
+      1.535786,
+      "# 已经编写好的App"
+    ],
+    [
+      0.70118,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 只有一个config.yaml文件"
+    ],
+    [
+      0.564315,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000338,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000234,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.00019,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      9.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "vim config.yaml"
+    ],
+    [
+      0.406037,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.6e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.024221,
+      "\u001b[?1049h\u001b[?1h\u001b="
+    ],
+    [
+      0.000261,
+      "\u001b[1;45r\u001b[34l\u001b[34h\u001b[?25h\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[?25l\u001b[45;1H\"config.yaml\" 111L, 2310C"
+    ],
+    [
+      0.007679,
+      "\u001b[1;1H\u001b[36mapp\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36mpackage\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36mcategory\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"Tests\"\u001b[0m\r\n  \u001b[36mhomepage\u001b[0m\u001b[35m:\u001b[0m \u001b[31mnull\u001b[0m\r\n  \u001b[36mversion\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\r\n  \u001b[36mname\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"wc\"\u001b[0m\r\n  \u001b[36malias\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"wc\"\u001b[0m\r\n  \u001b[36mdescription\u001b[0m\u001b[35m:\u001b[0m >\r\n    \u001b[31m\"wc\"\u001b[0m\r\n  \u001b[36mtutorial\u001b[0m\u001b[35m:\u001b[0m >\r\n    \u001b[31m\"\"\u001b[0m\r\n  \u001b[36mdocument_author\u001b[0m\u001b[35m:\u001b[0m lijiaping@igenecode.com\r\n  \u001b[36mrequirements\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36minstance\u001b[0m\u001b[35m:\u001b[0m\u001b[15;7H\u001b[36mid\u001b[0m\u001b[35m:\u001b[0m ecs.sn1.medium\u001b[16;7H\u001b[36mimage\u001b[0m\u001b[35m:\u001b[0m img-ubuntu\r\n    \u001b[36mcontainer\u001b[0m\u001b[35m:\u001b[0m\u001b[18;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m docker\u001b[19;7H\u001b[36mimage\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'diamond:v0.9.13-s'\u001b[0m\r\n    \u001b[36mresources\u001b[0m\u001b[35m:\u001b[0m\u001b[21;7H\u001b[36mcpu\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[22;7H\u001b[36mmem\u001b[0m\u001b[35m:\u001b[0m 0.5G\u001b[23;7H\u001b[36mnetwork\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[24;7H\u001b[36mport\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[]\u001b[0m\u001b[25;7H\u001b[36mdisk\u001b[0m\u001b[35m:\u001b[0m 100m\u001b[26;7H\u001b[36mdisk_type\u001b[0m\u001b[35m:\u001b[0m system.cloud_ssd\r\n  \u001b[36minput"
+    ],
+    [
+      2.6e-05,
+      "s\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mfq1\u001b[0m\u001b[35m:\u001b[0m\u001b[29;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'sample reads1'\u001b[0m\u001b[30;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m file\u001b[31;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[32;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[33;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[34;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[35;7H\u001b[36mitem\u001b[0m\u001b[35m:\u001b[0m\u001b[36;9H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\" \"\u001b[0m\u001b[37;7H\u001b[36mformats\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0m\u001b[31m'fa'\u001b[0m, \u001b[31m'fasta'\u001b[0m\u001b[35m]\u001b[0m\r\n    \u001b[36mfq2\u001b[0m\u001b[35m:\u001b[0m\u001b[39;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'sample reads2'\u001b[0m\u001b[40;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m file\u001b[41;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[42;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[43;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[44;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[45;164H1,1\u001b[11CTop\u001b[1;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      1.046124,
+      "\u001b[?25l\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[1;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[2;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[3;7H\u001b[36mitem\u001b[0m\u001b[35m:\u001b[0m\u001b[4;9H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\" \"\u001b[0m\u001b[5;7H\u001b[36mformats\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0m\u001b[31m'fa'\u001b[0m, \u001b[31m'fasta'\u001b[0m\u001b[35m]\u001b[0m\r\n  \u001b[36moutputs\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mline_stat\u001b[0m\u001b[35m:\u001b[0m\u001b[8;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'lines'\u001b[0m\u001b[9;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m file\u001b[10;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[11;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[12;7H\u001b[36mminitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[13;7H\u001b[36mmaxitems\u001b[0m\u001b[35m:\u001b[0m \u001b[31m1\u001b[0m\u001b[14;7H\u001b[36mitem\u001b[0m\u001b[35m:\u001b[0m\u001b[15;9H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m\"\"\u001b[0m\u001b[16;7H\u001b[36mformats\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'txt'\u001b[0m\r\n  \u001b[36mparameters\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mWORKSPACE\u001b[0m\u001b[35m:\u001b[0m\u001b[19;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[20;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[21;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[22;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[23;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/project/'"
+    ],
+    [
+      2.3e-05,
+      "\u001b[0m\u001b[24;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[25;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of working space'\u001b[0m\r\n    \u001b[36mSOFT_PATH\u001b[0m\u001b[35m:\u001b[0m\u001b[27;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[28;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[29;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[30;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[31;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/software/'\u001b[0m\u001b[32;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[33;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of software installed path'\u001b[0m\r\n    \u001b[36mAPP_PATH\u001b[0m\u001b[35m:\u001b[0m\u001b[35;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[36;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[37;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[38;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[39;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/pipeline/RNA_APP/'\u001b[0m\u001b[40;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[41;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of app path'\u001b[0m\r\n    \u001b[36mENV_PATH\u001b[0m\u001b[35m:\u001b[0m\u001b[43;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[44;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[45;164"
+    ],
+    [
+      1e-05,
+      "H43,7\u001b[10C62%\u001b[1;7H\u001b[34h\u001b[?25h"
+    ],
+    [
+      2.0,
+      "\u001b[?25l\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[1;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[2;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[3;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[4;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[5;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'/data/local/'\u001b[0m\u001b[6;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[7;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of enviroment path'\u001b[0m\r\n    \u001b[36mON_GENEDOCK\u001b[0m\u001b[35m:\u001b[0m\u001b[9;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[10;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[11;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[12;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[13;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'YES'\u001b[0m\u001b[14;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[15;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Prefix of enviroment path'\u001b[0m\r\n    \u001b[36mseq_type\u001b[0m\u001b[35m:\u001b[0m\u001b[17;7H\u001b[36mseparator\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[18;7H\u001b[36mquotes\u001b[0m\u001b[35m:\u001b[0m \u001b[31mfalse\u001b[0m\u001b[19;7H\u001b[36mprefix\u001b[0m\u001b[35m:\u001b[0m \u001b[31m''\u001b[0m\u001b[20;7H\u001b[36mtype\u001b[0m\u001b[35m:\u001b[0m string\u001b[21;7H\u001b[36mrequired\u001b[0m\u001b[35m:\u001b[0m \u001b[31mtrue\u001b[0m\u001b[22;7H\u001b[36mhint\u001b[0m\u001b[35m:\u001b[0"
+    ],
+    [
+      3.5e-05,
+      "m \u001b[31m''\u001b[0m\u001b[23;7H\u001b[36mdefault\u001b[0m\u001b[35m:\u001b[0m \u001b[31m'Hiseq'\u001b[0m\r\n  \u001b[36mcmd_template\u001b[0m\u001b[35m:\u001b[0m |\r\n    set -ex;\r\n    mkdir -p \u001b[31m\"$(dirname {{outputs.line_stat[0].path}})\"\u001b[0m\r\n    cat \u001b[35m{{\u001b[0minputs.fq1\u001b[35m[\u001b[0m\u001b[31m0\u001b[0m\u001b[35m]\u001b[0m.path\u001b[35m}}\u001b[0m \u001b[35m{{\u001b[0minputs.fq2\u001b[35m[\u001b[0m\u001b[31m0\u001b[0m\u001b[35m]\u001b[0m.path\u001b[35m}}\u001b[0m|wc -l > \u001b[35m{{\u001b[0moutputs.line_stat\u001b[35m[\u001b[0m\u001b[31m0\u001b[0m\u001b[35m]\u001b[0m.path\u001b[35m}}\u001b[0m\r\n\u001b[94m~                                                                                                                                                                                    \u001b[29;1H~                                                                                                                                                                                    \u001b[30;1H~                                                                                                                                                                                    \u001b[31;1H~                                           "
+    ],
+    [
+      3.6e-05,
+      "                                                                                                                                         \u001b[32;1H~                                                                                                                                                                                    \u001b[33;1H~                                                                                                                                                                                    \u001b[34;1H~                                                                                                                                                                                    \u001b[35;1H~                                                                                                                                                                                    \u001b[36;1H~                                                                                                                               "
+    ],
+    [
+      1.5e-05,
+      "                                                     \u001b[37;1H~                                                                                                                                                                                    \u001b[38;1H~                                                                                                                                                                                    \u001b[39;1H~                                                                                                                                                                                    \u001b[40;1H~                                                                                                                                                                                    \u001b[41;1H~                                                                                                                                                                                    \u001b[42;1H~                       "
+    ],
+    [
+      1.2e-05,
+      "                                                                                                                                                             \u001b[43;1H~                                                                                                                                                                                    \u001b[44;1H~                                                                                                                                                                                    \u001b[0m\u001b[45;164H85,7\u001b[10CBot\u001b[1;7H\u001b[34h\u001b[?25h"
+    ],
+    [
+      1.32608,
+      "\u001b[?25l\u001b[45;164H\u001b[K\u001b[45;1H:\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.366815,
+      "q\u001b[?25l\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.388272,
+      "\r"
+    ],
+    [
+      0.000463,
+      "\u001b[?25l"
+    ],
+    [
+      1.8e-05,
+      "\u001b[45;1H\u001b[K\u001b[45;1H\u001b[?1l\u001b>\u001b[34h\u001b[?25h\u001b[?1049l"
+    ],
+    [
+      0.000802,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# -name App路径，`.`为当前路径"
+    ],
+    [
+      0.57292,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap app build -name ."
+    ],
+    [
+      1.101526,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00166,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.357489,
+      "\u001b[93mWarning: no sign of wc in parameters.conf\u001b[0m\r\n"
+    ],
+    [
+      0.003686,
+      "set -ex;\r\nmkdir -p \"$(dirname /var/data/26014b34c4cb271e36f435b63f35973b.txt)\"\r\ncat /var/data/18bef62ff680249ec2c40e6671b33549.fa /var/data/a88bf189c648423b2ab93087a035d975.fa|wc -l > /var/data/26014b34c4cb271e36f435b63f35973b.txt"
+    ],
+    [
+      0.000244,
+      "\r\n-----------------------\r\n"
+    ],
+    [
+      0.031433,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.4e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000239,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
       2.0,
       "# 也可以直接设置config文件的路径"
     ],
     [
-      0.733462,
+      1.174047,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      5e-05,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+      3.3e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
     ],
     [
-      2e-05,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
-    ],
-    [
-      6.3e-05,
-      "\u001b[?1h\u001b="
-    ],
-    [
-      4.1e-05,
-      "\u001b[?2004h"
+      0.000188,
+      "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "snap app build -config config.yaml"
     ],
     [
-      0.807534,
+      0.605815,
       "\u001b[?1l\u001b>"
     ],
     [
-      2.5e-05,
+      2.9e-05,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      0.34042,
+      0.36276,
       "\u001b[93mWarning: no sign of wc in parameters.conf\u001b[0m\r\n"
     ],
     [
-      0.003909,
+      0.003838,
       "set -ex;\r\nmkdir -p \"$(dirname /var/data/26014b34c4cb271e36f435b63f35973b.txt)\"\r\ncat /var/data/18bef62ff680249ec2c40e6671b33549.fa /var/data/a88bf189c648423b2ab93087a035d975.fa|wc -l > /var/data/26014b34c4cb271e36f435b63f35973b.txt\r\n-----------------------\r\n"
     ],
     [
-      0.026556,
+      0.034587,
       "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
     ],
     [
-      2.4e-05,
+      3.3e-05,
       "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
     ],
     [
-      6.4e-05,
-      "\u001b[?1h\u001b="
-    ],
-    [
-      2.9e-05,
-      "\u001b[?2004h"
+      0.00018,
+      "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
-      "# 默认输出聚道格式的脚本"
+      "默认输出聚道格式的脚本"
     ],
     [
-      0.633324,
-      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+      1.618029,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000208,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "# 加上-param参数，测试App的参数和输入"
     ],
     [
-      0.893712,
-      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+      0.924429,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.7e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000112,
+      "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "vim ../../parameter.conf"
     ],
     [
-      1.694632,
-      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+      0.598825,
+      "\u001b[?1l\u001b>"
     ],
     [
-      0.023221,
+      0.000254,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.024996,
       "\u001b[?1049h\u001b[?1h\u001b="
     ],
     [
-      0.000315,
-      "\u001b[1;45r\u001b[34l\u001b[34h\u001b[?25h\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[?25l\u001b[45;1H\"../../parameter.conf\" [dos] 52L, 1387C"
+      0.000242,
+      "\u001b[1;45r\u001b[34l\u001b[34h\u001b[?25h\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[?25l\u001b[45;1H\"../../parameter.conf\""
     ],
     [
-      0.001698,
+      2.4e-05,
+      " [dos] 52L, 1387C"
+    ],
+    [
+      0.001762,
       "\u001b[1;1HSamples:\r\n- sample_name: NB_A\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_A_1.fq\u001b[5;7Hfq2: /home/lijiaping/BCS/samples/NB_A_2.fq\u001b[6;7Hseq_type: Hiseq\r\n- sample_name: NB_B\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_B_1.fq\u001b[10;7Hfq2: /home/lijiaping/BCS/samples/NB_B_2.fq\u001b[11;7Hseq_type: Hiseq\r\n- sample_name: NB_S1\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_S1_1.fq\u001b[15;7Hfq2: /home/lijiaping/BCS/samples/NB_S1_2.fq\u001b[16;7Hseq_type: Hiseq\r\n- sample_name: NB_S2\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_S2_1.fq\u001b[20;7Hfq2: /home/lijiaping/BCS/samples/NB_S2_2.fq\u001b[21;7Hseq_type: Hiseq\r\n\r\nCommonParameters:\r\n  APP_PATH: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/\r\n  DEBUG: 'YES'\r\n  ENV_PATH: /data/local/\r\n  ON_GENEDOCK: 'NO'\r\n  SOFT_PATH: /data/software/\r\n  WORKSPACE: /home/lijiaping/snap_test/result/\r\n  NGS: 'YES'    #### Next Generation Sequencing, YES/NO\r\n  Logo: 'YES' #### Report add logo, YES/NO\r\n  project_description: '宏转录组测试报告'\r\n  ContractID: BYHKTW"
     ],
     [
@@ -427,123 +574,115 @@
       "\u001b[?25l\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[2;1HFilter:\r\n  wc: null\r\n  cat: null\r\n  ls: null\r\n  ls_merge: null\r\n\r\nPack:\r\n  ls: null\r\n  gzip: null\r\n\u001b[94m~                                                                                                                                                                                    \u001b[12;1H~                                                                                                                                                                                    \u001b[13;1H~                                                                                                                                                                                    \u001b[14;1H~                                                                                                                                                                                    \u001b[15;1H~                                                                                                                                       "
     ],
     [
-      2.1e-05,
+      2.3e-05,
       "                                             \u001b[16;1H~                                                                                                                                                                                    \u001b[17;1H~                                                                                                                                                                                    \u001b[18;1H~                                                                                                                                                                                    \u001b[19;1H~                                                                                                                                                                                    \u001b[20;1H~                                                                                                                                                                                    \u001b[21;1H~                              "
     ],
     [
-      3.4e-05,
+      0.000642,
       "                                                                                                                                                      \u001b[22;1H~                                                                                                                                                                                    \u001b[23;1H~                                                                                                                                                                                    \u001b[24;1H~                                                                                                                                                                                    \u001b[25;1H~                                                                                                                                                                                    \u001b[26;1H~                                                                                                                  "
     ],
     [
-      8e-06,
+      1.4e-05,
       "                                                                  \u001b[27;1H~                                                                                                                                                                                    \u001b[28;1H~                                                                                                                                                                                    \u001b[29;1H~                                                                                                                                                                                    \u001b[30;1H~                                                                                                                                                                                    \u001b[31;1H~                                                                                                                                                                                    \u001b[32;1H~          "
     ],
     [
-      8e-06,
+      1e-05,
       "                                                                                                                                                                          \u001b[33;1H~                                                                                                                                                                                    \u001b[34;1H~                                                                                                                                                                                    \u001b[35;1H~                                                                                                                                                                                    \u001b[36;1H~                                                                                                                                                                                    \u001b[37;1H~                                                                                              "
     ],
     [
+      1e-05,
+      "                                                                                      \u001b[38;1H~                                                                                                                                                                                    \u001b[39;1H~                                                                                                                                                                                    \u001b[40;1H~                                                                                                                                                                                    \u001b[41;1H~                                                                                                                                                                                    \u001b[42;1H~                                                                                                                                                                                  "
+    ],
+    [
       8e-06,
-      "                                                                                      \u001b[38;1H~                                                                                                                                                                                    \u001b[39;1H~                                                                                                                                                                                    \u001b[40;1H~                                                                                                                                                                                    \u001b[41;1H~                                                                                                                                                                                    \u001b[42;1H~                                                                                                                                                               "
+      "  \u001b[43;1H~                                                                                                                                                                                    \u001b[44;1H~                                                                                                                                                                                    \u001b[0m\u001b[45;164H43,0-1\u001b[8CBot\u001b[1;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.001032,
-      "                     \u001b[43;1H~                                                                                                                                                                                    \u001b[44;1H~                                                                                                                                                                                    \u001b[0m\u001b[45;164H43,0-1\u001b[8CBot\u001b[1;1H\u001b[34h\u001b[?25h"
-    ],
-    [
-      2.0,
+      1.06432,
       "\u001b[?25l\u001b[45;165H4,1  \u001b[2;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.271142,
+      0.31806,
       "\u001b[?25l\u001b[45;165H5\u001b[3;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.263908,
+      0.224954,
       "\u001b[?25l\u001b[45;167H2\u001b[3;2H\u001b[34h\u001b[?25h"
     ],
     [
-      0.31896,
+      0.232601,
       "\u001b[?25l\u001b[45;167H3\u001b[3;3H\u001b[34h\u001b[?25h"
     ],
     [
-      0.726062,
-      "\u001b[?25l\u001b[45;1H\u001b[1m-- VISUAL --\u001b[0m\u001b[45;164H\u001b[K\u001b[45;164H45,3\u001b[10CBot\u001b[3;3H\u001b[34h\u001b[?25h"
+      0.64301,
+      "\u001b[?25l\u001b[45;167H4\u001b[3;4H\u001b[34h\u001b[?25h"
     ],
     [
-      0.87503,
-      "\u001b[?25l\u001b[47mw\u001b[0m\u001b[45;167H4\u001b[3;4H\u001b[34h\u001b[?25h"
+      0.156375,
+      "\u001b[?25l\u001b[45;167H5\u001b[3;5H\u001b[34h\u001b[?25h"
     ],
     [
-      0.183276,
-      "\u001b[?25l\u001b[47mc\u001b[0m\u001b[45;167H5\u001b[3;5H\u001b[34h\u001b[?25h"
+      0.204493,
+      "\u001b[?25l\u001b[45;167H6\u001b[3;6H\u001b[34h\u001b[?25h"
     ],
     [
-      0.184509,
-      "\u001b[?25l\u001b[47m:\u001b[0m\u001b[45;167H6\u001b[3;6H\u001b[34h\u001b[?25h"
+      0.140998,
+      "\u001b[?25l\u001b[45;167H7\u001b[3;7H\u001b[34h\u001b[?25h"
     ],
     [
-      0.176632,
-      "\u001b[?25l\u001b[47m \u001b[0m\u001b[45;167H7\u001b[3;7H\u001b[34h\u001b[?25h"
+      0.15229,
+      "\u001b[?25l\u001b[45;167H8\u001b[3;8H\u001b[34h\u001b[?25h"
     ],
     [
-      0.183285,
-      "\u001b[?25l\u001b[47mn\u001b[0m\u001b[45;167H8\u001b[3;8H\u001b[34h\u001b[?25h"
+      0.173238,
+      "\u001b[?25l\u001b[45;167H9\u001b[3;9H\u001b[34h\u001b[?25h"
     ],
     [
-      0.184081,
-      "\u001b[?25l\u001b[47mu\u001b[0m\u001b[45;167H9\u001b[3;9H\u001b[34h\u001b[?25h"
+      0.356801,
+      "\u001b[?25l\u001b[45;167H10\u001b[3;10H\u001b[34h\u001b[?25h"
     ],
     [
-      0.207641,
-      "\u001b[?25l\u001b[47ml\u001b[0m\u001b[45;167H10\u001b[3;10H\u001b[34h\u001b[?25h"
-    ],
-    [
-      0.433882,
-      "\u001b[?25l\u001b[47ml\u001b[0m\u001b[45;168H1\u001b[3;11H\u001b[34h\u001b[?25h"
-    ],
-    [
-      2.0,
-      "\u001b[?25l\r  wc: null\u001b[45;1H\u001b[K\u001b[45;164H45,10\u001b[9CBot\u001b[3;10H\u001b[34h\u001b[?25h"
-    ],
-    [
-      1.000768,
+      0.389194,
       "\u0007"
     ],
     [
-      0.117648,
+      0.464296,
       "\u001b[?25l\u001b[45;164H\u001b[K\u001b[45;1H:\u001b[34h\u001b[?25h"
     ],
     [
-      0.352099,
+      0.33698,
       "q\u001b[?25l\u001b[34h\u001b[?25h"
     ],
     [
-      0.283818,
+      0.197531,
       "\r"
     ],
     [
-      0.00074,
+      0.000508,
       "\u001b[?25l"
     ],
     [
-      7.1e-05,
+      4.3e-05,
       "\u001b[45;1H\u001b[K\u001b[45;1H\u001b[?1l\u001b>\u001b[34h\u001b[?25h\u001b[?1049l"
     ],
     [
-      0.000956,
+      0.000667,
       "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
     ],
     [
-      3.1e-05,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+      1.7e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
     ],
     [
-      8.3e-05,
+      1.9e-05,
+      "\u001b[K"
+    ],
+    [
+      9e-05,
       "\u001b[?1h\u001b="
     ],
     [
-      3.1e-05,
+      9.4e-05,
       "\u001b[?2004h"
     ],
     [
@@ -551,27 +690,35 @@
       "snap app build -name . -param ../../parameter.conf"
     ],
     [
-      1.88816,
+      0.908718,
       "\u001b[?1l\u001b>"
     ],
     [
-      4.6e-05,
+      4e-05,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      0.3631,
-      "\u001b[93mWarning: wc:outputs.line_stat has empty default\u001b[0m\r\n\u001b[93mWarning: wc:outputs.line_stat has empty default\u001b[0m\r\n"
+      0.352849,
+      "\u001b[93mWarning: wc:outputs.line_stat has empty default\u001b[0m\r\n"
     ],
     [
-      0.004278,
+      0.000211,
+      "\u001b[93mWarning: wc:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      0.003364,
       "set -ex;\r\nmkdir -p \"$(dirname )\"\r\ncat  |wc -l > \r\n-----------------------\r\n"
     ],
     [
-      0.030506,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+      0.02576,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
     ],
     [
-      2.6e-05,
+      3.4e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000189,
       "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
@@ -579,428 +726,569 @@
       "# 参数不完整，部分文件/变量为空"
     ],
     [
-      1.10291,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.000164,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+      0.697461,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "# 加上-depend参数，测试App在Module中的表现"
     ],
     [
-      1.647758,
+      0.695053,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      3.3e-05,
+      3.9e-05,
       "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
     ],
     [
-      5.8e-05,
-      "\u001b[?1h\u001b="
-    ],
-    [
-      1.7e-05,
-      "\u001b[?2004h"
+      0.00026,
+      "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "vim ../dependencies.yaml"
     ],
     [
-      2.0,
+      1.713715,
       "\u001b[?1l\u001b>"
     ],
     [
-      0.00089,
+      0.000262,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      0.023829,
+      0.023588,
       "\u001b[?1049h\u001b[?1h\u001b="
     ],
     [
-      0.000219,
+      0.000349,
       "\u001b[1;45r\u001b[34l\u001b[34h\u001b[?25h\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[?25l\u001b[45;1H\"../dependencies.yaml\""
     ],
     [
-      8.9e-05,
+      2.1e-05,
       " [dos] 23L, 711C"
     ],
     [
-      0.011198,
+      0.007206,
       "\u001b[1;1H\u001b[36mname\u001b[0m\u001b[35m:\u001b[0m Filter\r\n\u001b[36mwc\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36msh_file\u001b[0m\u001b[35m:\u001b[0m shell/Filter/wc_{{parameters.sample_name}}_{{parameters.seq_type}}.sh\r\n  \u001b[36mdefaults\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mline_stat\u001b[0m\u001b[35m:\u001b[0m process/Filter/{{parameters.sample_name}}.line_stat.txt\r\n  \u001b[36mdepends\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[]\u001b[0m\r\n\u001b[36mcat\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36msh_file\u001b[0m\u001b[35m:\u001b[0m shell/Filter/cat_wc.sh\r\n  \u001b[36mdefaults\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mline_stat\u001b[0m\u001b[35m:\u001b[0m process/Filter/{{extra.sample_name}}.line_stat.txt\r\n    \u001b[36mmerge_stat\u001b[0m\u001b[35m:\u001b[0m process/Filter/LineSummary.xls\r\n  \u001b[36mdepends\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0mwc\u001b[35m]\u001b[0m\r\n\u001b[36mls\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36msh_file\u001b[0m\u001b[35m:\u001b[0m shell/Filter/ls_{{parameters.sample_name}}_{{parameters.seq_type}}.sh\r\n  \u001b[36mdefaults\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mls_file\u001b[0m\u001b[35m:\u001b[0m process/Filter/{{parameters.sample_name}}.line_stat.txt\r\n  \u001b[36mdepends\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0mwc\u001b[35m]\u001b[0m\r\n\u001b[36mls_merge\u001b[0m\u001b[35m:\u001b[0m\r\n  \u001b[36malias\u001b[0m\u001b[35m:\u001b[0m ls\r\n  \u001b[36msh_file\u001b[0m\u001b[35m:\u001b[0m shel"
     ],
     [
-      2.2e-05,
+      1.6e-05,
       "l/Filter/ls_merge.sh\r\n  \u001b[36mdefaults\u001b[0m\u001b[35m:\u001b[0m\r\n    \u001b[36mls_file\u001b[0m\u001b[35m:\u001b[0m process/Filter/LineSummary.xls\r\n  \u001b[36mdepends\u001b[0m\u001b[35m:\u001b[0m \u001b[35m[\u001b[0mcat\u001b[35m]\u001b[0m\r\n\u001b[94m~                                                                                                                                                                                    \u001b[25;1H~                                                                                                                                                                                    \u001b[26;1H~                                                                                                                                                                                    \u001b[27;1H~                                                                                                                                                                                    \u001b[28;1H~                                                                                               "
     ],
     [
-      0.000859,
+      1.9e-05,
       "                                                                                     \u001b[29;1H~                                                                                                                                                                                    \u001b[30;1H~                                                                                                                                                                                    \u001b[31;1H~                                                                                                                                                                                    \u001b[32;1H~                                                                                                                                                                                    \u001b[33;1H~                                                                                                                                                                                   "
     ],
     [
-      2.4e-05,
-      " \u001b[34;1H~                                                                                                                                                                                    \u001b[35;1H~                                                                                                                                                                                    \u001b[36;1H~                                                                                                                                                                                    \u001b[37;1H~                                                                                                                                                                                    \u001b[38;1H~                                                                                                                                                                                    \u001b[39;1H~                                                                           "
+      1.5e-05,
+      " \u001b[34;1H~                                                                                                                                                                                    \u001b[35;1H~                                                                                                                                                                                    \u001b[36;1H~                                                                                                                                                                                    \u001b[37;1H~                                                                                                                                                                                    \u001b[38;1H~                                                                                                                                                                                    \u001b[39;1H~                                                                          "
     ],
     [
-      1.4e-05,
-      "                                                                                                         \u001b[40;1H~                                                                                                                                                                                    \u001b[41;1H~                                                                                                                                                                                    \u001b[42;1H~                                                                                                                                                                                    \u001b[43;1H~                                                                                                                                                                                    \u001b[44;1H~                                                                                                                                                               "
+      0.000904,
+      "                                                                                                          \u001b[40;1H~                                                                                                                                                                                    \u001b[41;1H~                                                                                                                                                                                    \u001b[42;1H~                                                                                                                                                                                    \u001b[43;1H~                                                                                                                                                                                    \u001b[44;1H~                                                                                                                                                              "
     ],
     [
-      8e-06,
-      "                     \u001b[0m\u001b[45;164H1,1\u001b[11CAll\u001b[1;1H\u001b[34h\u001b[?25h"
+      1.5e-05,
+      "                      \u001b[0m\u001b[45;164H1,1\u001b[11CAll\u001b[1;1H\u001b[34h\u001b[?25h"
     ],
     [
-      2.0,
+      1.868877,
       "\u001b[?25l\u001b[45;164H2\u001b[2;1H\u001b[34h\u001b[?25h"
     ],
     [
-      2.0,
-      "\u001b[?25l\u001b[45;1H\u001b[1m-- VISUAL BLOCK --\u001b[0m\u001b[45;19H\u001b[K\u001b[45;164H2,1\u001b[11CAll\u001b[2;1H\u001b[34h\u001b[?25h"
+      0.549237,
+      "\u001b[?25l"
     ],
     [
-      0.443361,
+      0.00015,
+      "\u001b[45;1H\u001b[1m-- VISUAL BLOCK --\u001b[0m\u001b[45;19H\u001b[K\u001b[45;164H2,1\u001b[11CAll\u001b[2;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.344123,
       "\u001b[?25l\u001b[36m\u001b[47mw\u001b[0m\u001b[45;164H3\u001b[3;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.357799,
+      0.199603,
       "\u001b[?25l\u001b[47m \u001b[0m\u001b[45;164H4\u001b[4;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.272502,
+      0.192674,
       "\u001b[?25l\u001b[47m \u001b[0m\u001b[45;164H5\u001b[5;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.271851,
+      0.209702,
       "\u001b[?25l\u001b[47m \u001b[0m\u001b[45;164H6\u001b[6;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.520612,
+      0.463016,
       "\u001b[?25l\u001b[2;2H\u001b[36m\u001b[47mc\u001b[0m\u001b[3;2H\u001b[47m \r\n  \r\n  \r\n \u001b[0m\u001b[45;166H2\u001b[6;2H\u001b[34h\u001b[?25h"
     ],
     [
-      1.049477,
+      0.848967,
       "\u001b[?25l\u001b[2;2H\u001b[36mc\u001b[0m\u001b[3;2H \u001b[4;2H \u001b[5;2H \r\n \u001b[45;166H1\u001b[6;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.48367,
-      "\u0007\u001b[?25l\u001b[34h\u001b[?25h"
-    ],
-    [
-      2.0,
+      1.271689,
       "\u001b[?25l\u001b[2;1H\u001b[36mw\u001b[0m\r\n \r\n \r\n \u001b[45;1H\u001b[K\u001b[45;164H6,1\u001b[11CAll\u001b[6;1H\u001b[34h\u001b[?25h\u001b[?25l\u001b[45;164H7\u001b[7;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.605192,
+      0.616341,
       "\u001b[?25l\u001b[45;164H6\u001b[6;1H\u001b[34h\u001b[?25h"
     ],
     [
-      0.271308,
-      "\u001b[?25l\u001b[45;164H5\u001b[5;1H\u001b[34h\u001b[?25h"
+      0.238812,
+      "\u001b[?25l\u001b[45;166H2\u001b[6;2H\u001b[34h\u001b[?25h"
     ],
     [
-      0.303612,
-      "\u001b[?25l\u001b[45;166H2\u001b[5;2H\u001b[34h\u001b[?25h"
+      0.254913,
+      "\u001b[?25l\u001b[45;166H3\u001b[6;3H\u001b[34h\u001b[?25h"
     ],
     [
-      0.209352,
-      "\u001b[?25l\u001b[45;166H3\u001b[5;3H\u001b[34h\u001b[?25h"
+      0.215091,
+      "\u001b[?25l\u001b[45;164H5\u001b[5;3H\u001b[34h\u001b[?25h"
     ],
     [
-      0.199769,
+      0.14438,
       "\u001b[?25l\u001b[45;166H4\u001b[5;4H\u001b[34h\u001b[?25h"
     ],
     [
-      0.207914,
+      0.272636,
       "\u001b[?25l\u001b[45;166H5\u001b[5;5H\u001b[34h\u001b[?25h"
     ],
     [
-      1.064066,
+      0.768884,
       "\u001b[?25l\u001b[45;166H6\u001b[5;6H\u001b[34h\u001b[?25h"
     ],
     [
-      0.199206,
+      0.191581,
       "\u001b[?25l\u001b[45;166H7\u001b[5;7H\u001b[34h\u001b[?25h"
     ],
     [
-      0.176844,
+      0.183979,
       "\u001b[?25l\u001b[45;166H8\u001b[5;8H\u001b[34h\u001b[?25h"
     ],
     [
-      0.184093,
+      0.166309,
       "\u001b[?25l\u001b[45;166H9\u001b[5;9H\u001b[34h\u001b[?25h"
     ],
     [
-      0.167585,
+      0.169174,
       "\u001b[?25l\u001b[45;166H10\u001b[5;10H\u001b[34h\u001b[?25h"
     ],
     [
-      0.168115,
+      0.176011,
       "\u001b[?25l\u001b[45;167H1\u001b[5;11H\u001b[34h\u001b[?25h"
     ],
     [
-      0.167408,
+      0.175166,
       "\u001b[?25l\u001b[45;167H2\u001b[5;12H\u001b[34h\u001b[?25h"
     ],
     [
-      0.169238,
+      0.177166,
       "\u001b[?25l\u001b[45;167H3\u001b[5;13H\u001b[34h\u001b[?25h"
     ],
     [
-      0.231809,
+      0.231817,
       "\u001b[?25l\u001b[45;167H4\u001b[5;14H\u001b[34h\u001b[?25h"
     ],
     [
-      2.0,
+      1.162005,
       "\u001b[?25l\u001b[45;164H\u001b[K\u001b[45;1H:\u001b[34h\u001b[?25h"
     ],
     [
-      0.294491,
-      "q\u001b[?25l\u001b[34h\u001b[?25h"
+      0.471016,
+      "q"
     ],
     [
-      0.527707,
+      3.1e-05,
+      "\u001b[?25l\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.343442,
       "\r"
     ],
     [
-      0.000586,
-      "\u001b[?25l\u001b[45;1H\u001b[K\u001b[45;1H\u001b[?1l\u001b>\u001b[34h\u001b[?25h\u001b[?1049l"
+      0.000429,
+      "\u001b[?25l"
     ],
     [
-      0.000548,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+      1.7e-05,
+      "\u001b[45;1H\u001b[K\u001b[45;1H\u001b[?1l\u001b>\u001b[34h\u001b[?25h\u001b[?1049l"
     ],
     [
-      2.2e-05,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
-    ],
-    [
-      0.00014,
-      "\u001b[?1h\u001b=\u001b[?2004h"
+      0.000818,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "snap app build -name . -param ../../parameter.conf -depend ../dependencies.yaml"
     ],
     [
-      1.511652,
-      "\u001b[?1l\u001b>"
+      0.963359,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
     ],
     [
-      2.7e-05,
-      "\u001b[?2004l\r\r\n"
+      0.394517,
+      "set -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_A_1.fq /home/lijiaping/BCS/samples/NB_A_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_B_1.fq /home/lijiaping/BCS/samples/NB_B_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt)\"\r\n"
     ],
     [
-      0.377983,
-      "set -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_A_1.fq /home/lijiaping/BCS/samples/NB_A_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\r\n-----------------------\r\n"
+      0.000428,
+      "cat /home/lijiaping/BCS/samples/NB_S1_1.fq /home/lijiaping/BCS/samples/NB_S1_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_S2_1.fq /home/lijiaping/BCS/samples/NB_S2_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\r\n-----------------------\r\n"
     ],
     [
-      0.000281,
-      "set -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_B_1.fq /home/lijiaping/BCS/samples/NB_B_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_S1_1.fq /home/lijiaping/BCS/samples/NB_S1_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_S2_1.fq /home/lijiaping/BCS/samples/NB_S2_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\r\n-----------------------\r\n"
-    ],
-    [
-      0.031779,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
-    ],
-    [
-      4.5e-05,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
-    ],
-    [
-      0.000201,
-      "\u001b[?1h\u001b=\u001b[?2004h"
+      0.030423,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "# 默认结果直接输出在屏幕上，多个文件以-----分隔"
     ],
     [
-      1.867849,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.000124,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+      0.756196,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "# 加上-out参数，输出测试脚本至指定文件，支持jinja模板"
     ],
     [
-      1.566303,
+      1.09894,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      0.00017,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "l"
-    ],
-    [
-      0.136051,
-      "\bls"
-    ],
-    [
-      0.320765,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      7.6e-05,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.001646,
-      "config.yaml\r\n"
-    ],
-    [
-      0.000186,
+      3.4e-05,
       "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
     ],
     [
-      0.00024,
+      0.000118,
       "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.202342,
+      "l"
+    ],
+    [
+      0.142381,
+      "\bls"
+    ],
+    [
+      0.208107,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.4e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001394,
+      "config.yaml\r\n"
+    ],
+    [
+      0.000139,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      1.8e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000298,
+      "\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "snap app build -name . -param ../../parameter.conf -depend ../dependencies.yaml -out wc_{{parameters.sample_name}}.sh"
     ],
     [
-      2.0,
+      0.797076,
       "\u001b[?1l\u001b>"
     ],
     [
-      2.6e-05,
+      0.000185,
       "\u001b[?2004l\r\r\n"
     ],
     [
-      0.406327,
+      0.427392,
       "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
     ],
     [
-      0.000223,
-      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+      3.9e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
     ],
     [
-      9.9e-05,
-      "\u001b[?1h\u001b=\u001b[?2004h"
+      0.000232,
+      "\u001b[?2004h"
     ],
     [
-      1.649106,
+      1.555102,
       "l"
     ],
     [
-      0.134684,
+      0.199414,
       "\bls"
     ],
     [
-      0.504515,
-      "\u001b[?1l\u001b>"
-    ],
-    [
-      2.8e-05,
-      "\u001b[?2004l\r\r\n"
-    ],
-    [
-      0.001586,
-      "config.yaml  wc_NB_A.sh  wc_NB_B.sh  wc_NB_S1.sh  wc_NB_S2.sh\r\n"
-    ],
-    [
-      0.000159,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
-    ],
-    [
-      0.000179,
-      "\u001b[?1h\u001b=\u001b[?2004h"
-    ],
-    [
-      2.0,
-      "c"
-    ],
-    [
-      0.100364,
-      "\bca"
-    ],
-    [
-      0.377024,
-      "t"
-    ],
-    [
-      0.463487,
-      " "
-    ],
-    [
-      2.0,
-      "w"
-    ],
-    [
-      0.375499,
-      "c"
-    ],
-    [
-      0.655651,
-      "_"
-    ],
-    [
-      0.320076,
-      "N"
-    ],
-    [
-      0.328167,
-      "B_"
-    ],
-    [
-      0.671586,
-      "A"
-    ],
-    [
-      0.212929,
-      ".sh\u001b[1m \u001b[0m"
-    ],
-    [
-      0.723634,
-      "\b\u001b[0m \b"
-    ],
-    [
-      3.8e-05,
+      0.464117,
       "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
     ],
     [
-      0.001305,
+      0.001334,
+      "config.yaml  wc_NB_A.sh  wc_NB_B.sh  wc_NB_S1.sh  wc_NB_S2.sh\r\n"
+    ],
+    [
+      0.000402,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "c"
+    ],
+    [
+      0.086048,
+      "\bca"
+    ],
+    [
+      0.280596,
+      "t"
+    ],
+    [
+      0.135151,
+      " "
+    ],
+    [
+      0.816957,
+      "w"
+    ],
+    [
+      0.242161,
+      "c"
+    ],
+    [
+      0.52784,
+      "_NB_"
+    ],
+    [
+      1.052995,
+      "A"
+    ],
+    [
+      0.260107,
+      ".sh\u001b[1m \u001b[0m"
+    ],
+    [
+      0.950792,
+      "\b\u001b[0m \b\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001011,
       "set -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_A_1.fq /home/lijiaping/BCS/samples/NB_A_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt"
     ],
     [
-      0.000281,
-      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
-    ],
-    [
-      2.4e-05,
-      "\u001b[?1h\u001b=\u001b[?2004h"
+      0.000305,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
     ],
     [
       2.0,
       "# 单个文件的结果"
     ],
     [
-      0.796888,
-      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+      0.603918,
+      "\u001b[?2004l\r\r\n"
     ],
     [
-      1.303957,
+      3e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000127,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# -debug参数可以帮助查看文件/变量对应的值"
+    ],
+    [
+      1.037669,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000116,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap app build -name . -param ../../parameter.conf -depend ../dependencies.yaml -debug"
+    ],
+    [
+      1.973229,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      6.1e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.37087,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.002389,
+      "\u001b[93mfq2: /home/lijiaping/BCS/samples/NB_A_2.fq\u001b[0m\r\n"
+    ],
+    [
+      0.000107,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.000282,
+      "\u001b[93mfq1: /home/lijiaping/BCS/samples/NB_A_1.fq\u001b[0m\r\n==========outputs==========\r\n"
+    ],
+    [
+      0.000726,
+      "\u001b[93mline_stat: /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\u001b[0m\r\n========parameters=========\r\n"
+    ],
+    [
+      1.9e-05,
+      "\u001b[93mseq_type: Hiseq\u001b[0m\r\n\u001b[93mAPP_PATH: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/\u001b[0m\r\n\u001b[93mON_GENEDOCK: NO\u001b[0m\r\n"
+    ],
+    [
+      8.3e-05,
+      "\u001b[93mSOFT_PATH: /data/software/\u001b[0m\r\n\u001b[93mENV_PATH: /data/local/\u001b[0m\r\n\u001b[93mWORKSPACE: /home/lijiaping/snap_test/result/\u001b[0m\r\n\u001b[93msample_name: NB_A\u001b[0m\r\n===========================\r\n"
+    ],
+    [
+      0.005233,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.00035,
+      "\u001b[93mfq2: /home/lijiaping/BCS/samples/NB_B_2.fq\u001b[0m\r\n"
+    ],
+    [
+      2.6e-05,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.000332,
+      "\u001b[93mfq1: /home/lijiaping/BCS/samples/NB_B_1.fq\u001b[0m\r\n==========outputs==========\r\n"
+    ],
+    [
+      0.000582,
+      "\u001b[93mline_stat: /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\u001b[0m\r\n========parameters=========\r\n"
+    ],
+    [
+      1.7e-05,
+      "\u001b[93mseq_type: Hiseq\u001b[0m\r\n\u001b[93mAPP_PATH: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/\u001b[0m\r\n"
+    ],
+    [
+      8.6e-05,
+      "\u001b[93mON_GENEDOCK: NO\u001b[0m\r\n\u001b[93mSOFT_PATH: /data/software/\u001b[0m\r\n\u001b[93mENV_PATH: /data/local/\u001b[0m\r\n\u001b[93mWORKSPACE: /home/lijiaping/snap_test/result/\u001b[0m\r\n\u001b[93msample_name: NB_B\u001b[0m\r\n===========================\r\n"
+    ],
+    [
+      0.005238,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.000349,
+      "\u001b[93mfq2: /home/lijiaping/BCS/samples/NB_S1_2.fq\u001b[0m\r\n"
+    ],
+    [
+      1.7e-05,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.000348,
+      "\u001b[93mfq1: /home/lijiaping/BCS/samples/NB_S1_1.fq\u001b[0m\r\n==========outputs==========\r\n"
+    ],
+    [
+      0.00063,
+      "\u001b[93mline_stat: /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\u001b[0m\r\n========parameters=========\r\n"
+    ],
+    [
+      1.9e-05,
+      "\u001b[93mseq_type: Hiseq\u001b[0m\r\n\u001b[93mAPP_PATH: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/\u001b[0m\r\n\u001b[93mON_GENEDOCK: NO\u001b[0m\r\n"
+    ],
+    [
+      8.3e-05,
+      "\u001b[93mSOFT_PATH: /data/software/\u001b[0m\r\n\u001b[93mENV_PATH: /data/local/\u001b[0m\r\n\u001b[93mWORKSPACE: /home/lijiaping/snap_test/result/\u001b[0m\r\n\u001b[93msample_name: NB_S1\u001b[0m\r\n===========================\r\n"
+    ],
+    [
+      0.005085,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.000335,
+      "\u001b[93mfq2: /home/lijiaping/BCS/samples/NB_S2_2.fq\u001b[0m\r\n"
+    ],
+    [
+      1.1e-05,
+      "==========inputs===========\r\n"
+    ],
+    [
+      0.000348,
+      "\u001b[93mfq1: /home/lijiaping/BCS/samples/NB_S2_1.fq\u001b[0m\r\n==========outputs==========\r\n"
+    ],
+    [
+      0.000669,
+      "\u001b[93mline_stat: /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\u001b[0m\r\n"
+    ],
+    [
+      1.9e-05,
+      "========parameters=========\r\n\u001b[93mseq_type: Hiseq\u001b[0m\r\n\u001b[93mAPP_PATH: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/\u001b[0m\r\n"
+    ],
+    [
+      8e-05,
+      "\u001b[93mON_GENEDOCK: NO\u001b[0m\r\n\u001b[93mSOFT_PATH: /data/software/\u001b[0m\r\n\u001b[93mENV_PATH: /data/local/\u001b[0m\r\n\u001b[93mWORKSPACE: /home/lijiaping/snap_test/result/\u001b[0m\r\n\u001b[93msample_name: NB_S2\u001b[0m\r\n===========================\r\n"
+    ],
+    [
+      0.005382,
+      "set -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_A_1.fq /home/lijiaping/BCS/samples/NB_A_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_B_1.fq /home/lijiaping/BCS/samples/NB_B_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\r\n-----------------------\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_S1_1.fq /home/lijiaping/BCS/samples/NB_S1_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\r\n-----------------------\r\n"
+    ],
+    [
+      2.6e-05,
+      "set -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt)\"\r\ncat /home/lijiaping/BCS/samples/NB_S2_1.fq /home/lijiaping/BCS/samples/NB_S2_2.fq|wc -l > /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\r\n-----------------------\r\n"
+    ],
+    [
+      0.032907,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.1e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000202,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.1e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.5e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      9.5e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
       "\u001b[?2004l\r\r\n"
     ]
   ],
-  "duration": 122.376856,
-  "title": "snap app build",
   "env": {
     "SHELL": "/usr/bin/zsh",
     "TERM": "screen-256color"
   },
+  "height": 45,
+  "width": 181,
   "version": 1,
-  "width": 181
+  "duration": 117.60944,
+  "title": "snap app build"
 }
