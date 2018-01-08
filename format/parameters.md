@@ -1,0 +1,62 @@
+# parameters.conf
+该文件定义了每个项目的具体信息，包括样品信息，每个App的参数、输入输出等。
+## Samples
+所有与样品相关的信息
+```yaml
+Samples: # 样品列表
+- sample_name: NB_A # 样品名
+  data: # 数据列表
+    - fq1: /home/lijiaping/BCS/samples/NB_A_1.fq # 第一组数据的fq1，会自动填入App中input为fq1的位置。
+      fq2: /home/lijiaping/BCS/samples/NB_A_2.fq
+      seq_type: Hiseq # 关于该组数据的其他信息，可用于处理不同类型的数据。
+- sample_name: NB_B
+  data:
+    - fq1: /home/lijiaping/BCS/samples/NB_B_1.fq
+      fq2: /home/lijiaping/BCS/samples/NB_B_2.fq
+      seq_type: Hiseq
+...
+```
+## CommonParameters
+App中共用的参数，省去单独设置每个App的苦劳。每个App中的设置可以覆盖此处的值。
+```yaml
+CommonParameters:
+  APP_PATH: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/ # App所在路径，若使用Docker，可以没有
+  DEBUG: 'YES'
+  BENCHMARK: 'NO' # 是否记录资源消耗日志
+  ENV_PATH: /data/local/ # 环境路径，若使用Docker，可以没有
+  ON_GENEDOCK: 'NO' # 可用于判断生成适配什么环境的代码
+  SOFT_PATH: /data/software/ # 软件路径，若使用Docker，可以没有
+  WORKSPACE: /home/lijiaping/snap_test/result/ # 项目输出路径
+  NGS: 'YES'    #### Next Generation Sequencing, YES/NO
+  Logo: 'YES' #### Report add logo, YES/NO
+  project_description: '宏转录组测试报告'
+  ContractID: BYHKTW00320170-test # 项目编号
+  ContactEmail: pm@igenecode.com 
+...
+```
+## CommonData
+App中共用的输入数据，通常为数据库文件路径。省去设置单个App的麻烦，每个App中的设置可以覆盖此处的值。
+```yaml
+CommonData:
+  diamond_index: /users/liumingyue/pipeline/Macro_RNA/Macro_RNA_v1.0/example/result/process/Annotation/nr/index/nr.dmnd
+  go_obo: /data/database/pub/go/RNA/20160303/gene_ontology.1_2.obo
+  goclass: oss://igenecode-bcs/database/pub/go/RNA/20160303/go.class # 可以直接使用阿里云上已存在的资源
+```
+
+## App参数或输入文件设置
+App的参数或输入文件配置。可以使用阿里上已存在的文件。分组等需要多个脚本并行跑的推荐使用列表形式的参数。如果只写出部分App，则只会执行列出的App。
+```yaml
+Filter_rRNA: # 模块名，与dependencies里面一致
+  RMrRNA_SOAP2: # App名，可以为alias App名
+    soap_args: '-m 0 -x 1000 -s 40 -l 32 -v 5 -r 2 -p 3' # App参数
+    rRNA_index: /users/liumingyue/database/Macro_rRNA/Fungi_rRNA/Fungi_rRNA.fa.index # App输入文件
+  RMrRNA_Statistic: null # 若无需设置，写null。若不写，则该App不会被执行
+ClusterDiff:
+  DiffCluster_Pheatmap:
+    DiffHierClust_Plan: # 分组、比较方案等，建议用列表形式更清晰。列表形式的参数会自动拆分成对应个数的脚本执行。一个App中如果有多个列表，必须保证列表长度一致，且一一对应。
+    - 'PossionDis:NB_A&NB_B'
+    - 'PossionDis:NB_S1&NB_S2'
+Annotation:
+  Split_fa:
+    shell_num: 1..10 # 生成1到10的序列列表
+```
