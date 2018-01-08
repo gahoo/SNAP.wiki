@@ -2,6 +2,8 @@
 基于模板的流程创建、测试、运行管理工具。
 
 ## 安装
+<link rel="stylesheet" type="text/css" href="asciinema/asciinema-player.css" />
+<asciinema-player src="tutorial/install.json"></asciinema-player>
 ```bash
 git clone ssh://git@gitlab.igenecode.com:10022/lijiaping/SNAP.git
 cd SNAP
@@ -48,3 +50,5 @@ Docker提供了程序运行时所需要的环境。至少应包括App用到的�
 [bcs](cli/bcs)：与项目或阿里云配置相关的子命令。
 
 [task](cli/task)：与任务相关的子命令。
+
+<script src="asciinema/asciinema-player.js"></script>

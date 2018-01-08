@@ -1,0 +1,1474 @@
+{
+  "title": null,
+  "height": 45,
+  "width": 181,
+  "env": {
+    "TERM": "screen-256color",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "version": 1,
+  "command": null,
+  "duration": 55.048873,
+  "stdout": [
+    [
+      0.132545,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000141,
+      "\u001bk..orial/Install\u001b\\"
+    ],
+    [
+      0.005491,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mInstall\u001b[00m \u001b[K"
+    ],
+    [
+      3.2e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.449228,
+      "g"
+    ],
+    [
+      0.085784,
+      "\bgi"
+    ],
+    [
+      0.136108,
+      "t"
+    ],
+    [
+      0.153051,
+      " "
+    ],
+    [
+      0.33658,
+      "c"
+    ],
+    [
+      0.12683,
+      "l"
+    ],
+    [
+      0.134705,
+      "o"
+    ],
+    [
+      0.099367,
+      "n"
+    ],
+    [
+      0.102414,
+      "e"
+    ],
+    [
+      0.165636,
+      " "
+    ],
+    [
+      0.331536,
+      "ssh://git@gitlab.igenecode.com:10022/lijiaping/SNAP.git"
+    ],
+    [
+      0.711679,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n\u001bkgit\u001b\\"
+    ],
+    [
+      0.001558,
+      "Cloning into 'SNAP'...\r\n"
+    ],
+    [
+      0.855988,
+      "remote: Counting objects: 1047, done.\u001b[K\r\n"
+    ],
+    [
+      0.000916,
+      "remote: Compressing objects:   1% (1/96)   \u001b[K\rremote: Compressing objects:   2% (2/96)   \u001b[K\r"
+    ],
+    [
+      0.000135,
+      "remote: Compressing objects:   3% (3/96)   \u001b[K\r"
+    ],
+    [
+      2.7e-05,
+      "remote: Compressing objects:   4% (4/96)   \u001b[K\r"
+    ],
+    [
+      8e-05,
+      "remote: Compressing objects:   5% (5/96)   \u001b[K\rremote: Compressing objects:   6% (6/96)   \u001b[K\r"
+    ],
+    [
+      0.000702,
+      "remote: Compressing objects:   7% (7/96)   \u001b[K\r"
+    ],
+    [
+      0.000345,
+      "remote: Compressing objects:   8% (8/96)   \u001b[K\r"
+    ],
+    [
+      0.000348,
+      "remote: Compressing objects:   9% (9/96)   \u001b[K\r"
+    ],
+    [
+      0.001613,
+      "remote: Compressing objects:  10% (10/96)   \u001b[K\r"
+    ],
+    [
+      0.000452,
+      "remote: Compressing objects:  11% (11/96)   \u001b[K\r"
+    ],
+    [
+      0.001568,
+      "remote: Compressing objects:  12% (12/96)   \u001b[K\r"
+    ],
+    [
+      0.000487,
+      "remote: Compressing objects:  13% (13/96)   \u001b[K\r"
+    ],
+    [
+      0.000259,
+      "remote: Compressing objects:  14% (14/96)   \u001b[K\r"
+    ],
+    [
+      0.000538,
+      "remote: Compressing objects:  15% (15/96)   \u001b[K\r"
+    ],
+    [
+      0.000934,
+      "remote: Compressing objects:  16% (16/96)   \u001b[K\rremote: Compressing objects:  17% (17/96)   \u001b[K\rremote: Compressing objects:  18% (18/96)   \u001b[K\rremote: Compressing objects:  19% (19/96)   \u001b[K\r"
+    ],
+    [
+      6.7e-05,
+      "remote: Compressing objects:  20% (20/96)   \u001b[K\rremote: Compressing objects:  21% (21/96)   \u001b[K\rremote: Compressing objects:  22% (22/96)   \u001b[K\rremote: Compressing objects:  23% (23/96)   \u001b[K\rremote: Compressing objects:  25% (24/96)   \u001b[K\r"
+    ],
+    [
+      0.024344,
+      "remote: Compressing objects:  26% (25/96)   \u001b[K\rremote: Compressing objects:  27% (26/96)   \u001b[K\rremote: Compressing objects:  28% (27/96)   \u001b[K\rremote: Compressing objects:  29% (28/96)   \u001b[K\rremote: Compressing objects:  30% (29/96)   \u001b[K\r"
+    ],
+    [
+      2.3e-05,
+      "remote: Compressing objects:  31% (30/96)   \u001b[K\rremote: Compressing objects:  32% (31/96)   \u001b[K\rremote: Compressing objects:  33% (32/96)   \u001b[K\rremote: Compressing objects:  34% (33/96)   \u001b[K\rremote: Compressing objects:  35% (34/96)   \u001b[K\rremote: Compressing objects:  36% (35/96)   \u001b[K\rremote: Compressing objects:  37% (36/96)   \u001b[K\rremote: Compressing objects:  38% (37/96)   \u001b[K\rremote: Compressing objects:  39% (38/96)   \u001b[K\rremote: Compressing objects:  40% (39/96)   \u001b[K\rremote: Compressing objects:  41% (40/96)   \u001b[K\rremote: Compressing objects:  42% (41/96)   \u001b[K\rremote: Compressing objects:  43% (42/96)   \u001b[K\rremote: Compressing objects:  44% (43/96)   \u001b[K\rremote: Compressing objects:  45% (44/96)   \u001b[K\rremote: Compressing objects:  46% (45/96)   \u001b[K\rremote: Compressing objects:  47% (46/96)   \u001b[K\rremote: Compressing objects:  48% (47/96)   \u001b[K\rremote: Compressing objects:  50% (48/96)   \u001b[K\rremote: Compressing objects:  51% (49/96)   \u001b[K\rremote: Compressing objects:  52% (50/96)   \u001b[K\rremote: Compress"
+    ],
+    [
+      1.4e-05,
+      "ing objects:  53% (51/96)   \u001b[K\rremote: Compressing objects:  54% (52/96)   \u001b[K\rremote: Compressing objects:  55% (53/96)   \u001b[K\rremote: Compressing objects:  56% (54/96)   \u001b[K\rremote: Compressing objects:  57% (55/96)   \u001b[K\rremote: Compressing objects:  58% (56/96)   \u001b[K\rremote: Compressing objects:  59% (57/96)   \u001b[K\rremote: Compressing objects:  60% (58/96)   \u001b[K\rremote: Compressing objects:  61% (59/96)   \u001b[K\rremote: Compressing objects:  62% (60/96)   \u001b[K\rremote: Compressing objects:  63% (61/96)   \u001b[K\rremote: Compressing objects:  64% (62/96)   \u001b[K\r"
+    ],
+    [
+      0.001159,
+      "remote: Compressing objects:  65% (63/96)   \u001b[K\rremote: Compressing objects:  66% (64/96)   \u001b[K\rremote: Compressing objects:  67% (65/96)   \u001b[K\rremote: Compressing objects:  68% (66/96)   \u001b[K\rremote: Compressing objects:  69% (67/96)   \u001b[K\rremote: Compressing objects:  70% (68/96)   \u001b[K\rremote: Compressing objects:  71% (69/96)   \u001b[K\rremote: Compressing objects:  72% (70/96)   \u001b[K\rremote: Compressing objects:  73% (71/96)   \u001b[K\rremote: Compressing objects:  75% (72/96)   \u001b[K\rremote: Compressing objects:  76% (73/96)   \u001b[K\rremote: Compressing objects:  77% (74/96)   \u001b[K\rremote: Compressing objects:  78% (75/96)   \u001b[K\rremote: Compressing objects:  79% (76/96)   \u001b[K\rremote: Compressing objects:  80% (77/96)   \u001b[K\rremote: Compressing objects:  81% (78/96)   \u001b[K\rremote: Compressing objects:  82% (79/96)   \u001b[K\rremote: Compressing objects:  83% (80/96)   \u001b[K\rremote: Compressing objects:  84% (81/96)   \u001b[K\rremote: Compressing objects:  85% (82/96)   \u001b[K\rremote: Compressing objects:  86% (83/96)   \u001b[K\rremote: Compress"
+    ],
+    [
+      1.7e-05,
+      "ing objects:  87% (84/96)   \u001b[K\rremote: Compressing objects:  88% (85/96)   \u001b[K\rremote: Compressing objects:  89% (86/96)   \u001b[K\rremote: Compressing objects:  90% (87/96)   \u001b[K\rremote: Compressing objects:  91% (88/96)   \u001b[K\rremote: Compressing objects:  92% (89/96)   \u001b[K\rremote: Compressing objects:  93% (90/96)   \u001b[K\rremote: Compressing objects:  94% (91/96)   \u001b[K\rremote: Compressing objects:  95% (92/96)   \u001b[K\rremote: Compressing objects:  96% (93/96)   \u001b[K\rremote: Compressing objects:  97% (94/96)   \u001b[K\rremote: Compressing objects:  98% (95/96)   \u001b[K\rremote: Compressing objects: 100% (96/96)   \u001b[K\rremote: Compressing objects: 100% (96/96), done.\u001b[K\r\n"
+    ],
+    [
+      0.000482,
+      "Receiving objects:   0% (1/1047)   \r"
+    ],
+    [
+      0.000231,
+      "Receiving objects:   1% (11/1047)   \r"
+    ],
+    [
+      0.002748,
+      "Receiving objects:   2% (21/1047)   \r"
+    ],
+    [
+      0.000164,
+      "Receiving objects:   3% (32/1047)   \r"
+    ],
+    [
+      0.000118,
+      "Receiving objects:   4% (42/1047)   \r"
+    ],
+    [
+      0.000276,
+      "Receiving objects:   5% (53/1047)   \r"
+    ],
+    [
+      0.000152,
+      "Receiving objects:   6% (63/1047)   \r"
+    ],
+    [
+      8.4e-05,
+      "Receiving objects:   7% (74/1047)   \r"
+    ],
+    [
+      0.00016,
+      "Receiving objects:   8% (84/1047)   \r"
+    ],
+    [
+      0.000173,
+      "Receiving objects:   9% (95/1047)   \r"
+    ],
+    [
+      0.000123,
+      "Receiving objects:  10% (105/1047)   \r"
+    ],
+    [
+      0.000151,
+      "Receiving objects:  11% (116/1047)   \r"
+    ],
+    [
+      0.000122,
+      "Receiving objects:  12% (126/1047)   \r"
+    ],
+    [
+      0.001066,
+      "Receiving objects:  13% (137/1047)   \rReceiving objects:  14% (147/1047)   \rReceiving objects:  15% (158/1047)   \rReceiving objects:  16% (168/1047)   \rReceiving objects:  17% (178/1047)   \r"
+    ],
+    [
+      0.001192,
+      "Receiving objects:  18% (189/1047)   \r"
+    ],
+    [
+      0.000119,
+      "Receiving objects:  19% (199/1047)   \r"
+    ],
+    [
+      0.000126,
+      "Receiving objects:  20% (210/1047)   \rReceiving objects:  21% (220/1047)   \r"
+    ],
+    [
+      3.7e-05,
+      "Receiving objects:  22% (231/1047)   \r"
+    ],
+    [
+      3.2e-05,
+      "Receiving objects:  23% (241/1047)   \r"
+    ],
+    [
+      7.1e-05,
+      "Receiving objects:  24% (252/1047)   \r"
+    ],
+    [
+      5.5e-05,
+      "Receiving objects:  25% (262/1047)   \r"
+    ],
+    [
+      0.000107,
+      "Receiving objects:  26% (273/1047)   \r"
+    ],
+    [
+      6.7e-05,
+      "Receiving objects:  27% (283/1047)   \r"
+    ],
+    [
+      8.5e-05,
+      "Receiving objects:  28% (294/1047)   \r"
+    ],
+    [
+      0.000135,
+      "Receiving objects:  29% (304/1047)   \r"
+    ],
+    [
+      0.023772,
+      "Receiving objects:  30% (315/1047)   \rReceiving objects:  31% (325/1047)   \r"
+    ],
+    [
+      0.000443,
+      "Receiving objects:  32% (336/1047)   \r"
+    ],
+    [
+      0.000372,
+      "Receiving objects:  33% (346/1047)   \r"
+    ],
+    [
+      1.5e-05,
+      "Receiving objects:  34% (356/1047)   \r"
+    ],
+    [
+      0.000214,
+      "Receiving objects:  35% (367/1047)   \r"
+    ],
+    [
+      0.000103,
+      "Receiving objects:  36% (377/1047)   \r"
+    ],
+    [
+      0.000104,
+      "Receiving objects:  37% (388/1047)   \r"
+    ],
+    [
+      0.000192,
+      "Receiving objects:  38% (398/1047)   \r"
+    ],
+    [
+      0.00048,
+      "Receiving objects:  39% (409/1047)   \r"
+    ],
+    [
+      0.000147,
+      "Receiving objects:  40% (419/1047)   \r"
+    ],
+    [
+      0.000304,
+      "Receiving objects:  41% (430/1047)   \r"
+    ],
+    [
+      0.000118,
+      "Receiving objects:  42% (440/1047)   \r"
+    ],
+    [
+      0.000112,
+      "Receiving objects:  43% (451/1047)   \r"
+    ],
+    [
+      0.000292,
+      "Receiving objects:  44% (461/1047)   \r"
+    ],
+    [
+      0.000204,
+      "Receiving objects:  45% (472/1047)   \r"
+    ],
+    [
+      0.000615,
+      "Receiving objects:  46% (482/1047)   \r"
+    ],
+    [
+      4.6e-05,
+      "Receiving objects:  47% (493/1047)   \r"
+    ],
+    [
+      5.2e-05,
+      "Receiving objects:  48% (503/1047)   \r"
+    ],
+    [
+      3.4e-05,
+      "Receiving objects:  49% (514/1047)   \r"
+    ],
+    [
+      3.9e-05,
+      "Receiving objects:  50% (524/1047)   \r"
+    ],
+    [
+      3.9e-05,
+      "Receiving objects:  51% (534/1047)   \r"
+    ],
+    [
+      4.8e-05,
+      "Receiving objects:  52% (545/1047)   \r"
+    ],
+    [
+      7.6e-05,
+      "Receiving objects:  53% (555/1047)   \r"
+    ],
+    [
+      3.4e-05,
+      "Receiving objects:  54% (566/1047)   \r"
+    ],
+    [
+      3.9e-05,
+      "Receiving objects:  55% (576/1047)   \r"
+    ],
+    [
+      4.5e-05,
+      "Receiving objects:  56% (587/1047)   \r"
+    ],
+    [
+      4.3e-05,
+      "Receiving objects:  57% (597/1047)   \r"
+    ],
+    [
+      5e-05,
+      "Receiving objects:  58% (608/1047)   \r"
+    ],
+    [
+      5e-05,
+      "Receiving objects:  59% (618/1047)   \r"
+    ],
+    [
+      3.6e-05,
+      "Receiving objects:  60% (629/1047)   \r"
+    ],
+    [
+      3.6e-05,
+      "Receiving objects:  61% (639/1047)   \r"
+    ],
+    [
+      0.001419,
+      "Receiving objects:  62% (650/1047)   \rReceiving objects:  63% (660/1047)   \r"
+    ],
+    [
+      5.7e-05,
+      "Receiving objects:  64% (671/1047)   \r"
+    ],
+    [
+      4e-05,
+      "Receiving objects:  65% (681/1047)   \r"
+    ],
+    [
+      3.2e-05,
+      "Receiving objects:  66% (692/1047)   \r"
+    ],
+    [
+      4.6e-05,
+      "Receiving objects:  67% (702/1047)   \r"
+    ],
+    [
+      5.5e-05,
+      "Receiving objects:  68% (712/1047)   \r"
+    ],
+    [
+      4.5e-05,
+      "Receiving objects:  69% (723/1047)   \r"
+    ],
+    [
+      0.000124,
+      "Receiving objects:  70% (733/1047)   \r"
+    ],
+    [
+      3.4e-05,
+      "Receiving objects:  71% (744/1047)   \r"
+    ],
+    [
+      3.5e-05,
+      "Receiving objects:  72% (754/1047)   \r"
+    ],
+    [
+      4e-05,
+      "Receiving objects:  73% (765/1047)   \r"
+    ],
+    [
+      0.000185,
+      "Receiving objects:  74% (775/1047)   \r"
+    ],
+    [
+      0.000164,
+      "Receiving objects:  75% (786/1047)   \r"
+    ],
+    [
+      0.00015,
+      "Receiving objects:  76% (796/1047)   \r"
+    ],
+    [
+      0.00021,
+      "Receiving objects:  77% (807/1047)   \r"
+    ],
+    [
+      0.000138,
+      "Receiving objects:  78% (817/1047)   \r"
+    ],
+    [
+      0.000141,
+      "Receiving objects:  79% (828/1047)   \r"
+    ],
+    [
+      0.000144,
+      "Receiving objects:  80% (838/1047)   \r"
+    ],
+    [
+      0.025933,
+      "Receiving objects:  81% (849/1047)   \rremote: Total 1047 (delta 198), reused 260 (delta 180)\u001b[K\r\n"
+    ],
+    [
+      0.000113,
+      "Receiving objects:  82% (859/1047)   \rReceiving objects:  83% (870/1047)   \rReceiving objects:  84% (880/1047)   \r"
+    ],
+    [
+      8.1e-05,
+      "Receiving objects:  85% (890/1047)   \r"
+    ],
+    [
+      4.7e-05,
+      "Receiving objects:  86% (901/1047)   \r"
+    ],
+    [
+      7.8e-05,
+      "Receiving objects:  87% (911/1047)   \rReceiving objects:  88% (922/1047)   \rReceiving objects:  89% (932/1047)   \r"
+    ],
+    [
+      4e-05,
+      "Receiving objects:  90% (943/1047)   \r"
+    ],
+    [
+      6.1e-05,
+      "Receiving objects:  91% (953/1047)   \r"
+    ],
+    [
+      4.6e-05,
+      "Receiving objects:  92% (964/1047)   \r"
+    ],
+    [
+      5.9e-05,
+      "Receiving objects:  93% (974/1047)   \r"
+    ],
+    [
+      4.1e-05,
+      "Receiving objects:  94% (985/1047)   \r"
+    ],
+    [
+      5.9e-05,
+      "Receiving objects:  95% (995/1047)   \r"
+    ],
+    [
+      5.8e-05,
+      "Receiving objects:  96% (1006/1047)   \r"
+    ],
+    [
+      3.3e-05,
+      "Receiving objects:  97% (1016/1047)   \r"
+    ],
+    [
+      3.2e-05,
+      "Receiving objects:  98% (1027/1047)   \r"
+    ],
+    [
+      5.1e-05,
+      "Receiving objects:  99% (1037/1047)   \r"
+    ],
+    [
+      3.1e-05,
+      "Receiving objects: 100% (1047/1047)   \r"
+    ],
+    [
+      4.8e-05,
+      "Receiving objects: 100% (1047/1047), 172.57 KiB | 0 bytes/s, done.\r\n"
+    ],
+    [
+      0.000233,
+      "Resolving deltas:   0% (0/685)   \r"
+    ],
+    [
+      0.00082,
+      "Resolving deltas:   7% (48/685)   \r"
+    ],
+    [
+      0.000613,
+      "Resolving deltas:  16% (114/685)   \r"
+    ],
+    [
+      0.000169,
+      "Resolving deltas:  20% (139/685)   \r"
+    ],
+    [
+      0.000165,
+      "Resolving deltas:  22% (155/685)   \r"
+    ],
+    [
+      2.1e-05,
+      "Resolving deltas:  23% (158/685)   \r"
+    ],
+    [
+      0.000116,
+      "Resolving deltas:  24% (170/685)   \r"
+    ],
+    [
+      6.4e-05,
+      "Resolving deltas:  26% (180/685)   \r"
+    ],
+    [
+      0.00034,
+      "Resolving deltas:  32% (222/685)   \r"
+    ],
+    [
+      0.000456,
+      "Resolving deltas:  34% (239/685)   \rResolving deltas:  35% (240/685)   \r"
+    ],
+    [
+      2.8e-05,
+      "Resolving deltas:  36% (247/685)   \r"
+    ],
+    [
+      0.000736,
+      "Resolving deltas:  47% (323/685)   \r"
+    ],
+    [
+      0.000223,
+      "Resolving deltas:  48% (330/685)   \r"
+    ],
+    [
+      0.000856,
+      "Resolving deltas:  52% (357/685)   \r"
+    ],
+    [
+      0.001528,
+      "Resolving deltas:  59% (405/685)   \r"
+    ],
+    [
+      0.000557,
+      "Resolving deltas:  62% (428/685)   \r"
+    ],
+    [
+      0.000226,
+      "Resolving deltas:  63% (436/685)   \r"
+    ],
+    [
+      0.000641,
+      "Resolving deltas:  67% (462/685)   \r"
+    ],
+    [
+      0.001937,
+      "Resolving deltas:  77% (528/685)   \rResolving deltas:  80% (554/685)   \r"
+    ],
+    [
+      0.000246,
+      "Resolving deltas:  82% (567/685)   \r"
+    ],
+    [
+      0.000299,
+      "Resolving deltas:  84% (579/685)   \r"
+    ],
+    [
+      0.002501,
+      "Resolving deltas:  91% (627/685)   \r"
+    ],
+    [
+      0.00042,
+      "Resolving deltas:  99% (683/685)   \r"
+    ],
+    [
+      0.000219,
+      "Resolving deltas: 100% (685/685)   \r"
+    ],
+    [
+      5.1e-05,
+      "Resolving deltas: 100% (685/685), done.\r\n"
+    ],
+    [
+      0.058079,
+      "Checking connectivity... "
+    ],
+    [
+      0.001893,
+      "done.\r\n"
+    ],
+    [
+      0.016264,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.1e-05,
+      "\u001bk..orial/Install\u001b\\"
+    ],
+    [
+      0.005414,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mInstall\u001b[00m \u001b[K"
+    ],
+    [
+      2.6e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.106355,
+      "c"
+    ],
+    [
+      0.20694,
+      "\bcd"
+    ],
+    [
+      1.562263,
+      " "
+    ],
+    [
+      0.479059,
+      "S"
+    ],
+    [
+      0.176521,
+      "N"
+    ],
+    [
+      0.576229,
+      "AP\u001b[1m/\u001b[0m"
+    ],
+    [
+      0.559154,
+      "\b\u001b[0m \b"
+    ],
+    [
+      3.5e-05,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000524,
+      "\u001bkcd\u001b\\"
+    ],
+    [
+      0.000616,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.009602,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K"
+    ],
+    [
+      2.6e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.211653,
+      "l"
+    ],
+    [
+      0.104222,
+      "\bls"
+    ],
+    [
+      0.128427,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      4.3e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000411,
+      "\u001bkls\u001b\\"
+    ],
+    [
+      0.001869,
+      "\u001b[0m\u001b[01;34mcore\u001b[0m  LICENSE  README.md  requirements.txt  \u001b[01;32msnap\u001b[0m  snap.py  \u001b[01;34mtest\u001b[0m\r\n"
+    ],
+    [
+      0.000392,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.00015,
+      "\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.009197,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "v"
+    ],
+    [
+      0.118932,
+      "\bvi"
+    ],
+    [
+      0.175897,
+      "r"
+    ],
+    [
+      0.426813,
+      "t"
+    ],
+    [
+      0.060531,
+      "u"
+    ],
+    [
+      0.162725,
+      "alenv"
+    ],
+    [
+      1.253474,
+      " "
+    ],
+    [
+      0.393523,
+      "."
+    ],
+    [
+      0.171333,
+      "e"
+    ],
+    [
+      0.115663,
+      "n"
+    ],
+    [
+      0.158654,
+      "v"
+    ],
+    [
+      0.939043,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.8e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000486,
+      "\u001bkvirtualenv\u001b\\"
+    ],
+    [
+      0.031656,
+      "New python executable in /home/lijiaping/tutorial/Install/SNAP/.env/bin/python\r\n"
+    ],
+    [
+      0.041816,
+      "Installing setuptools, pip, wheel..."
+    ],
+    [
+      2.0,
+      "done.\r\n"
+    ],
+    [
+      0.005653,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000234,
+      "\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.007913,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s"
+    ],
+    [
+      0.081738,
+      "\bso"
+    ],
+    [
+      0.10074,
+      "u"
+    ],
+    [
+      0.068901,
+      "r"
+    ],
+    [
+      0.133232,
+      "ce\u001b[1m \u001b[0m"
+    ],
+    [
+      0.788658,
+      "\b\u001b[0m ."
+    ],
+    [
+      0.060121,
+      "e"
+    ],
+    [
+      0.103112,
+      "n"
+    ],
+    [
+      0.124978,
+      "v\u001b[1m/\u001b[0m"
+    ],
+    [
+      0.986029,
+      "\b\u001b[0m/b"
+    ],
+    [
+      0.096243,
+      "i"
+    ],
+    [
+      0.102234,
+      "n"
+    ],
+    [
+      0.187883,
+      "\u001b[1m/\u001b[0m"
+    ],
+    [
+      0.397907,
+      "\b\u001b[0m/a"
+    ],
+    [
+      0.215529,
+      "c"
+    ],
+    [
+      0.235279,
+      "tivate"
+    ],
+    [
+      0.479319,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      7.9e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.0005,
+      "\u001bksource\u001b\\"
+    ],
+    [
+      0.003434,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000369,
+      "\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.013,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J(.env) \u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K"
+    ],
+    [
+      2.5e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      0.000215,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "p"
+    ],
+    [
+      0.072163,
+      "\bpi"
+    ],
+    [
+      0.174775,
+      "p"
+    ],
+    [
+      0.314218,
+      " "
+    ],
+    [
+      0.158759,
+      "i"
+    ],
+    [
+      0.159535,
+      "n"
+    ],
+    [
+      0.136411,
+      "s"
+    ],
+    [
+      0.145485,
+      "t"
+    ],
+    [
+      0.09772,
+      "a"
+    ],
+    [
+      0.118394,
+      "l"
+    ],
+    [
+      0.151053,
+      "l"
+    ],
+    [
+      0.080582,
+      " "
+    ],
+    [
+      0.393989,
+      "-"
+    ],
+    [
+      0.116776,
+      "r"
+    ],
+    [
+      0.199764,
+      " "
+    ],
+    [
+      0.354628,
+      "r"
+    ],
+    [
+      0.045133,
+      "e"
+    ],
+    [
+      0.437897,
+      "\u0007"
+    ],
+    [
+      0.00061,
+      "\r\r\n\u001b[J\u001b[0mREADME.md         \u001b[Jrequirements.txt\u001b[J\u001bM\u001b[0m\u001b[23m\u001b[24m\r\u001b[28Cpip install -r re\u001b[K"
+    ],
+    [
+      0.981347,
+      "\b\bREADME.md"
+    ],
+    [
+      0.000127,
+      "\r\r\n\u001b[J\u001b[7mREADME.md       \u001b[0m  \u001b[Jrequirements.txt\u001b[J\u001bM\u001b[0m\u001b[23m\u001b[24m\r\u001b[28Cpip install -r README.md\u001b[K"
+    ],
+    [
+      0.197781,
+      "\r\r\n"
+    ],
+    [
+      6.5e-05,
+      "\u001b[7mREADME.md       \u001b[0m  \r\u001b[7mREADME.md       \u001b[0m  \r\u001bM\u001b[0m\u001b[23m\u001b[24m\r\u001b[28Cpip install -r README.md\u001b[K"
+    ],
+    [
+      5.9e-05,
+      "\u001b[9Drequirements.txt"
+    ],
+    [
+      7.9e-05,
+      "\r\r\n\u001b[18C\u001b[7mrequirements.txt\u001b[0m\rREADME.md         \r\u001bM\u001b[0m\u001b[23m\u001b[24m\r\u001b[28Cpip install -r requirements.txt\u001b[K"
+    ],
+    [
+      0.393922,
+      "\r\r\n\u001b[J\u001bM\u001b[59C\u001b[1m \u001b[0m"
+    ],
+    [
+      0.558316,
+      "\b\u001b[0m \b"
+    ],
+    [
+      0.000133,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n\u001b[J"
+    ],
+    [
+      0.000551,
+      "\u001bkpip\u001b\\"
+    ],
+    [
+      0.321227,
+      "Collecting batchcompute==2.0.8a13 (from -r requirements.txt (line 1))\r\n"
+    ],
+    [
+      0.228302,
+      "Collecting Jinja2==2.8 (from -r requirements.txt (line 2))\r\n"
+    ],
+    [
+      0.024905,
+      "  Downloading http://mirrors.aliyun.com/pypi/packages/96/a1/c56bc4d99dc2663514a8481511e80eba8994133ae75eebdadfc91a5597d9/Jinja2-2.8-py2.py3-none-any.whl (263kB)\r\n"
+    ],
+    [
+      0.00041,
+      "\u001b[?25l\r\u001b[K    3% |█▎                              | 10kB 28.0MB/s eta 0:00:01"
+    ],
+    [
+      0.000836,
+      "\r\u001b[K    7% |██▌                             | 20kB 16.9MB/s eta 0:00:01"
+    ],
+    [
+      0.000193,
+      "\r\u001b[K    11% |███▊                            | 30kB 21.3MB/s eta 0:00:01"
+    ],
+    [
+      0.001595,
+      "\r\u001b[K    15% |█████                           | 40kB 13.6MB/s eta 0:00:01"
+    ],
+    [
+      0.000179,
+      "\r\u001b[K    19% |██████▏                         | 51kB 16.0MB/s eta 0:00:01"
+    ],
+    [
+      0.000174,
+      "\r\u001b[K    23% |███████▌                        | 61kB 18.1MB/s eta 0:00:01"
+    ],
+    [
+      0.001428,
+      "\r\u001b[K    27% |████████▊                       | 71kB 15.0MB/s eta 0:00:01"
+    ],
+    [
+      0.000221,
+      "\r\u001b[K    31% |██████████                      | 81kB 16.3MB/s eta 0:00:01"
+    ],
+    [
+      0.000208,
+      "\r\u001b[K    34% |███████████▏                    | 92kB 17.6MB/s eta 0:00:01"
+    ],
+    [
+      0.0013,
+      "\r\u001b[K    38% |████████████▍                   | 102kB 15.7MB/s eta 0:00:01"
+    ],
+    [
+      0.000609,
+      "\r\u001b[K    42% |█████████████▋                  | 112kB 15.8MB/s eta 0:00:01\r\u001b[K    46% |███████████████                 | 122kB 17.4MB/s eta 0:00:01"
+    ],
+    [
+      0.001349,
+      "\r\u001b[K    50% |████████████████▏               | 133kB 14.6MB/s eta 0:00:01"
+    ],
+    [
+      0.00022,
+      "\r\u001b[K    54% |█████████████████▍              | 143kB 18.0MB/s eta 0:00:01"
+    ],
+    [
+      0.00014,
+      "\r\u001b[K    58% |██████████████████▋             | 153kB 18.1MB/s eta 0:00:01"
+    ],
+    [
+      0.000146,
+      "\r\u001b[K    62% |███████████████████▉            | 163kB 18.3MB/s eta 0:00:01"
+    ],
+    [
+      0.000163,
+      "\r\u001b[K    65% |█████████████████████           | 174kB 23.5MB/s eta 0:00:01"
+    ],
+    [
+      0.001195,
+      "\r\u001b[K    69% |██████████████████████▍         | 184kB 19.3MB/s eta 0:00:01"
+    ],
+    [
+      0.000265,
+      "\r\u001b[K    73% |███████████████████████▋        | 194kB 19.1MB/s eta 0:00:01"
+    ],
+    [
+      0.000142,
+      "\r\u001b[K    77% |████████████████████████▉       | 204kB 24.2MB/s eta 0:00:01"
+    ],
+    [
+      0.00013,
+      "\r\u001b[K    81% |██████████████████████████      | 215kB 25.3MB/s eta 0:00:01"
+    ],
+    [
+      0.000139,
+      "\r\u001b[K    85% |███████████████████████████▎    | 225kB 26.0MB/s eta 0:00:01"
+    ],
+    [
+      0.000163,
+      "\r\u001b[K    89% |████████████████████████████▋   | 235kB 37.6MB/s eta 0:00:01"
+    ],
+    [
+      0.000916,
+      "\r\u001b[K    93% |█████████████████████████████▉  | 245kB 30.2MB/s eta 0:00:01"
+    ],
+    [
+      0.000154,
+      "\r\u001b[K    97% |███████████████████████████████ | 256kB 30.0MB/s eta 0:00:01"
+    ],
+    [
+      0.000283,
+      "\r\u001b[K    100% |████████████████████████████████| 266kB 29.3MB/s "
+    ],
+    [
+      2.9e-05,
+      "\r\n"
+    ],
+    [
+      0.056207,
+      "\u001b[?25hCollecting MarkupSafe==0.23 (from -r requirements.txt (line 3))\r\n"
+    ],
+    [
+      0.059594,
+      "Collecting PyYAML==3.11 (from -r requirements.txt (line 4))\r\n"
+    ],
+    [
+      0.061284,
+      "Collecting SQLAlchemy==1.1.15 (from -r requirements.txt (line 5))\r\n"
+    ],
+    [
+      0.119691,
+      "Installing collected packages: batchcompute, MarkupSafe, Jinja2, PyYAML, SQLAlchemy\r\n"
+    ],
+    [
+      0.612044,
+      "Successfully installed Jinja2-2.8 MarkupSafe-0.23 PyYAML-3.11 SQLAlchemy-1.1.15 batchcompute-2.0.8a13\r\n"
+    ],
+    [
+      0.057562,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3e-05,
+      "\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.012048,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J(.env) \u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K"
+    ],
+    [
+      2.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "d"
+    ],
+    [
+      0.159501,
+      "\bde"
+    ],
+    [
+      0.308511,
+      "a"
+    ],
+    [
+      0.083105,
+      "c"
+    ],
+    [
+      0.281799,
+      "tivate\u001b[1m \u001b[0m"
+    ],
+    [
+      0.81538,
+      "\b\u001b[0m \b"
+    ],
+    [
+      0.000155,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000487,
+      "\u001bkdeactivate\u001b\\"
+    ],
+    [
+      0.000535,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.01472,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      0.000189,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "l"
+    ],
+    [
+      0.165494,
+      "\bls"
+    ],
+    [
+      0.18653,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n\u001bkls\u001b\\"
+    ],
+    [
+      0.001231,
+      "\u001b[0m\u001b[01;34mcore\u001b[0m  LICENSE  README.md  requirements.txt  \u001b[01;32msnap\u001b[0m  snap.py  \u001b[01;34mtest\u001b[0m\r\n"
+    ],
+    [
+      0.000489,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.008012,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.281131,
+      "."
+    ],
+    [
+      0.186686,
+      "\b./"
+    ],
+    [
+      0.240708,
+      "s"
+    ],
+    [
+      0.127644,
+      "n"
+    ],
+    [
+      0.426088,
+      "a"
+    ],
+    [
+      0.141662,
+      "p"
+    ],
+    [
+      0.330327,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n\u001bk./snap\u001b\\"
+    ],
+    [
+      0.080555,
+      "usage: snap.py [-h] [-v] {app,pipe} ...\r\n\r\nSNAP is Not A Pipeline.\r\n\r\npositional arguments:\r\n  {app,pipe}\r\n    app          Operations of APP.\r\n    pipe         Operations of PIPE.\r\n\r\noptional arguments:\r\n  -h, --help     show this help message and exit\r\n  -v, --version  show program's version number and exit\r\n"
+    ],
+    [
+      0.001282,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      7.4e-05,
+      "\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.008634,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K"
+    ],
+    [
+      2.4e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "w"
+    ],
+    [
+      0.167494,
+      "\bwh"
+    ],
+    [
+      0.074028,
+      "i"
+    ],
+    [
+      0.140656,
+      "c"
+    ],
+    [
+      0.06729,
+      "h"
+    ],
+    [
+      0.118706,
+      " "
+    ],
+    [
+      0.473994,
+      "s"
+    ],
+    [
+      0.15838,
+      "n"
+    ],
+    [
+      0.082055,
+      "a"
+    ],
+    [
+      0.143665,
+      "p"
+    ],
+    [
+      0.310217,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.6e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000493,
+      "\u001bkwhich\u001b\\"
+    ],
+    [
+      1.5e-05,
+      "snap: aliased to ~/SNAP/snap\r\n"
+    ],
+    [
+      0.000488,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.008129,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m "
+    ],
+    [
+      7.6e-05,
+      "\u001b[K"
+    ],
+    [
+      1.2e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      4.1e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s"
+    ],
+    [
+      0.136626,
+      "\bsn"
+    ],
+    [
+      0.079487,
+      "a"
+    ],
+    [
+      0.136232,
+      "p"
+    ],
+    [
+      0.545912,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.9e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000522,
+      "\u001bksnap\u001b\\"
+    ],
+    [
+      0.340782,
+      "usage: snap.py [-h] [-v] {app,pipe,bcs,task} ...\r\n\r\nSNAP is Not A Pipeline.\r\n\r\npositional arguments:\r\n  {app,pipe,bcs,task}\r\n    app                Operations of APP.\r\n    pipe               Operations of PIPE.\r\n    bcs                Operations of BCS.\r\n    task               Operations of tasks\r\n"
+    ],
+    [
+      0.000288,
+      "\r\noptional arguments:\r\n  -h, --help           show this help message and exit\r\n  -v, --version        show program's version number and exit\r\n"
+    ],
+    [
+      0.00233,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000239,
+      "\u001bk../Install/SNAP\u001b\\"
+    ],
+    [
+      0.010886,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[J\u001b[01;32m➜  \u001b[36mSNAP\u001b[00m \u001b[01;34mgit:(\u001b[31mmaster\u001b[34m)\u001b[00m \u001b[K"
+    ],
+    [
+      2.3e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.773174,
+      "d"
+    ],
+    [
+      0.166303,
+      "\bde"
+    ],
+    [
+      0.169553,
+      "a"
+    ],
+    [
+      0.854941,
+      "\b \b"
+    ],
+    [
+      0.192385,
+      "\b\bd \b"
+    ],
+    [
+      0.174282,
+      "\b \b"
+    ],
+    [
+      2.0,
+      "e"
+    ],
+    [
+      0.166351,
+      "\bex"
+    ],
+    [
+      0.142896,
+      "i"
+    ],
+    [
+      0.127059,
+      "t"
+    ],
+    [
+      0.169556,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n\u001bkexit\u001b\\"
+    ]
+  ]
+}
