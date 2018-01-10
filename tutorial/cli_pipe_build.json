@@ -1,0 +1,1738 @@
+{
+  "duration": 143.075144,
+  "stdout": [
+    [
+      0.048948,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.6e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 生成项目脚本用到的是pipe build"
+    ],
+    [
+      1.172381,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000116,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap pipe build -h"
+    ],
+    [
+      0.885687,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000244,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.334451,
+      "usage: snap pipe build [-h] [-pipe_path PIPE_PATH] [-proj_name PROJ_NAME]\r\n                       [-param PARAM] [-pymonitor_path PYMONITOR_PATH]\r\n                       [-priority PRIORITY] [-queue QUEUE] [-out OUT]\r\n\r\nThis command render all app config.yaml into *.sh with parameters.conf. Build dependencies and everything needed to run a pipe\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -pipe_path PIPE_PATH  the path to the pipeline\r\n  -proj_name PROJ_NAME  the name of project\r\n  -param PARAM          render from parameter.yaml file. default will be use if not specified.\r\n  -pymonitor_path PYMONITOR_PATH\r\n                        path to pymonitor\r\n  -priority PRIORITY    priority of qsub\r\n  -queue QUEUE          queue of qsub\r\n  -out OUT              output everything needed for a project\r\n"
+    ],
+    [
+      0.023326,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.3e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      0.000242,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# -pipe_path和-param是必须的两个参数"
+    ],
+    [
+      1.407939,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# pipe_path指定流程路径"
+    ],
+    [
+      1.590306,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "tree /home/lijiaping/BCS/"
+    ],
+    [
+      2.0,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001327,
+      "\u001b[01;34m/home/lijiaping/BCS/\u001b[00m\r\n"
+    ],
+    [
+      2e-05,
+      "├── \u001b[01;34mFilter\u001b[00m\r\n"
+    ],
+    [
+      0.000125,
+      "│   ├── \u001b[01;34mcat\u001b[00m\r\n│   │   ├── \u001b[01;34mbin\u001b[00m\r\n│   │   │   ├── xxx.pl\r\n│   │   │   └── xxx.R\r\n│   │   └── config.yaml\r\n│   ├── dependencies.yaml\r\n│   ├── \u001b[01;34mls\u001b[00m\r\n│   │   └── config.yaml\r\n│   └── \u001b[01;34mwc\u001b[00m\r\n│       └── config.yaml\r\n"
+    ],
+    [
+      5.5e-05,
+      "├── \u001b[01;34mPack\u001b[00m\r\n│   ├── dependencies.yaml\r\n│   └── \u001b[01;34mgzip\u001b[00m\r\n│       └── config.yaml\r\n├── parameter.conf\r\n└── \u001b[01;34msamples\u001b[00m\r\n"
+    ],
+    [
+      0.000156,
+      "    ├── NB_A_1.fq\r\n    ├── NB_A_2.fq\r\n    ├── NB_B_1.fq\r\n    ├── NB_B_2.fq\r\n    ├── NB_S1_1.fq\r\n    ├── NB_S1_2.fq\r\n    ├── NB_S2_1.fq\r\n    └── NB_S2_2.fq\r\n\r\n8 directories, 17 files\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000132,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# param指定配置文件路径"
+    ],
+    [
+      1.261796,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.9e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000241,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "vim /home/lijiaping/BCS/parameter.conf"
+    ],
+    [
+      1.543225,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.4e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.024328,
+      "\u001b[?1049h\u001b[?1h\u001b="
+    ],
+    [
+      0.00058,
+      "\u001b[1;45r\u001b[34l\u001b[34h\u001b[?25h\u001b[23m\u001b[24m\u001b[0m\u001b[H\u001b[J\u001b[?25l\u001b[45;1H\"~/BCS/parameter.conf\""
+    ],
+    [
+      0.00023,
+      " [dos] 52L, 1343C"
+    ],
+    [
+      0.001567,
+      "\u001b[1;1HSamples:\r\n- sample_name: NB_A\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_A_1.fq\u001b[5;7Hfq2: /home/lijiaping/BCS/samples/NB_A_2.fq\u001b[6;7Hseq_type: Hiseq\r\n- sample_name: NB_B\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_B_1.fq\u001b[10;7Hfq2: /home/lijiaping/BCS/samples/NB_B_2.fq\u001b[11;7Hseq_type: Hiseq\r\n- sample_name: NB_S1\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_S1_1.fq\u001b[15;7Hfq2: /home/lijiaping/BCS/samples/NB_S1_2.fq\u001b[16;7Hseq_type: Hiseq\r\n- sample_name: NB_S2\r\n  data:\r\n    - fq1: /home/lijiaping/BCS/samples/NB_S2_1.fq\u001b[20;7Hfq2: /home/lijiaping/BCS/samples/NB_S2_2.fq\u001b[21;7Hseq_type: Hiseq\r\n\r\nCommonParameters:\r\n  APP_PATH: /home/lijiaping/BCS/\r\n  DEBUG: 'YES'\r\n  ENV_PATH: /data/local/\r\n  ON_GENEDOCK: 'NO'\r\n  SOFT_PATH: /data/software/\r\n  WORKSPACE: /home/lijiaping/snap_test/result/\r\n  NGS: 'YES'    #### Next Generation Sequencing, YES/NO\r\n  Logo: 'YES' #### Report add logo, YES/NO\r\n  project_description: '测试报告'\r\n  ContractID: BYHKTW00320170-test\r\n  ContactEmail: pm@igenecode."
+    ],
+    [
+      2.1e-05,
+      "com\r\n  part_args: 2\r\n  shell_num: 1..2  #Consistent with part_args\r\n  diamond_Args: blastx -e 1e-5 -k 5 -p 8 -f 5\r\n  #PCoA_Group: 'A:A-1,A-2;B:B-1,B-2'\r\n\r\n\r\nCommonData:\r\n  yaml: /home/lijiaping/BCS/parameter.conf\r\n\r\nFilter:\u001b[45;164H1,1\u001b[11CTop\u001b[1;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      1.773879,
+      "\u001b[?25l\u001b[45;164H2\u001b[2;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.251148,
+      "\u001b[?25l\u001b[45;164H3\u001b[3;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.034144,
+      "\u001b[?25l\u001b[45;164H4\u001b[4;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.040559,
+      "\u001b[?25l\u001b[45;164H5\u001b[5;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.032588,
+      "\u001b[?25l\u001b[45;164H6\u001b[6;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.034374,
+      "\u001b[?25l\u001b[45;164H7\u001b[7;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.032646,
+      "\u001b[?25l\u001b[45;164H8\u001b[8;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.033747,
+      "\u001b[?25l\u001b[45;164H9\u001b[9;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.032331,
+      "\u001b[?25l\u001b[45;164H10,1\u001b[10;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.033954,
+      "\u001b[?25l\u001b[45;165H1\u001b[11;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.033137,
+      "\u001b[?25l\u001b[45;165H2\u001b[12;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.034779,
+      "\u001b[?25l\u001b[45;165H3\u001b[13;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.032672,
+      "\u001b[?25l\u001b[45;165H4\u001b[14;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.033663,
+      "\u001b[?25l\u001b[45;165H5\u001b[15;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.033996,
+      "\u001b[?25l\u001b[45;165H6\u001b[16;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.03304,
+      "\u001b[?25l\u001b[45;165H7\u001b[17;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.041065,
+      "\u001b[?25l\u001b[45;165H8\u001b[18;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.169344,
+      "\u001b[?25l\u001b[45;165H9\u001b[19;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.017347,
+      "\u001b[?25l\u001b[45;164H20\u001b[20;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.002064,
+      "\u001b[?25l\u001b[45;165H1\u001b[21;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.001981,
+      "\u001b[?25l\u001b[45;165H2,0-1\u001b[22;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.137375,
+      "\u001b[?25l\u001b[45;165H3,1  \u001b[23;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.191189,
+      "\u001b[?25l\u001b[45;165H4\u001b[24;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.183216,
+      "\u001b[?25l\u001b[45;165H5\u001b[25;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.176232,
+      "\u001b[?25l\u001b[45;165H6\u001b[26;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.175826,
+      "\u001b[?25l\u001b[45;165H7\u001b[27;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.169055,
+      "\u001b[?25l\u001b[45;165H8\u001b[28;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.231734,
+      "\u001b[?25l\u001b[45;165H9\u001b[29;1H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.176131,
+      "\u001b[?25l\u001b[45;167H2\u001b[29;2H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.367601,
+      "\u001b[?25l\u001b[45;167H3\u001b[29;3H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.409435,
+      "\u001b[?25l"
+    ],
+    [
+      3.5e-05,
+      "\u001b[45;1H\u001b[1m-- VISUAL --\u001b[0m\u001b[45;13H\u001b[K\u001b[45;164H29,3\u001b[10CTop\u001b[29;3H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.353244,
+      "\u001b[?25l\u001b[47mW\u001b[0m\u001b[45;167H4\u001b[29;4H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.182094,
+      "\u001b[?25l\u001b[47mO\u001b[0m\u001b[45;167H5\u001b[29;5H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.173242,
+      "\u001b[?25l\u001b[47mR\u001b[0m\u001b[45;167H6\u001b[29;6H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.163481,
+      "\u001b[?25l\u001b[47mK\u001b[0m\u001b[45;167H7\u001b[29;7H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.166287,
+      "\u001b[?25l\u001b[47mS\u001b[0m\u001b[45;167H8\u001b[29;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.160345,
+      "\u001b[?25l\u001b[47mP\u001b[0m\u001b[45;167H9\u001b[29;9H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.153743,
+      "\u001b[?25l\u001b[47mA\u001b[0m\u001b[45;167H10\u001b[29;10H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.157956,
+      "\u001b[?25l\u001b[47mC\u001b[0m\u001b[45;168H1\u001b[29;11H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.152787,
+      "\u001b[?25l\u001b[47mE\u001b[0m\u001b[45;168H2\u001b[29;12H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.921472,
+      "\u001b[?25l\bE\u001b[45;168H1\u001b[29;11H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.18987,
+      "\u001b[?25l\bC\u001b[45;168H0\u001b[29;10H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.352275,
+      "\u001b[?25l\bA\u001b[45;167H9 \u001b[29;9H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.264347,
+      "\u001b[?25l\bP\u001b[45;167H8\u001b[29;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      1.463968,
+      "\u001b[?25l\r  WORKS\u001b[45;1H\u001b[K\u001b[45;164H29,8\u001b[10CTop\u001b[29;8H\u001b[34h\u001b[?25h\u0007\u001b[?25l\u001b[45;164H30\u001b[30;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.587628,
+      "\u001b[?25l\u001b[45;165H1\u001b[31;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.268532,
+      "\u001b[?25l\u001b[45;165H2\u001b[32;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.256722,
+      "\u001b[?25l\u001b[45;165H3\u001b[33;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.215202,
+      "\u001b[?25l\u001b[45;167H7\u001b[33;7H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.192188,
+      "\u001b[?25l\u001b[45;167H6\u001b[33;6H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.186311,
+      "\u001b[?25l\u001b[45;167H5\u001b[33;5H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.164534,
+      "\u001b[?25l\u001b[45;167H4\u001b[33;4H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.218255,
+      "\u001b[?25l\u001b[45;167H3\u001b[33;3H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.486876,
+      "\u001b[?25l\u001b[45;1H\u001b[1m-- VISUAL --\u001b[0m\u001b[45;164H\u001b[K\u001b[45;164H33,3\u001b[10CTop\u001b[33;3H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.200568,
+      "\u001b[?25l\u001b[47mC\u001b[0m\u001b[45;167H4\u001b[33;4H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.183776,
+      "\u001b[?25l\u001b[47mo\u001b[0m\u001b[45;167H5\u001b[33;5H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.159532,
+      "\u001b[?25l\u001b[47mn\u001b[0m\u001b[45;167H6\u001b[33;6H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.154415,
+      "\u001b[?25l\u001b[47mt\u001b[0m\u001b[45;167H7\u001b[33;7H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.151004,
+      "\u001b[?25l\u001b[47mr\u001b[0m\u001b[45;167H8\u001b[33;8H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.161863,
+      "\u001b[?25l\u001b[47ma\u001b[0m\u001b[45;167H9\u001b[33;9H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.164439,
+      "\u001b[?25l\u001b[47mc\u001b[0m\u001b[45;167H10\u001b[33;10H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.167741,
+      "\u001b[?25l\u001b[47mt\u001b[0m\u001b[45;168H1\u001b[33;11H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.177107,
+      "\u001b[?25l\u001b[47mI\u001b[0m\u001b[45;168H2\u001b[33;12H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.279517,
+      "\u001b[?25l\u001b[47mD\u001b[0m\u001b[45;168H3\u001b[33;13H\u001b[34h\u001b[?25h"
+    ],
+    [
+      2.0,
+      "\u001b[?25l\r  ContractID\u001b[45;1H\u001b[K\u001b[45;164H33,13\u001b[9CTop\u001b[33;13H\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.500767,
+      "\u0007"
+    ],
+    [
+      0.506318,
+      "\u0007\u001b[?25l\u001b[45;164H\u001b[K\u001b[45;1H:\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.670755,
+      "q\u001b[?25l\u001b[34h\u001b[?25h"
+    ],
+    [
+      0.735948,
+      "\r"
+    ],
+    [
+      0.000436,
+      "\u001b[?25l"
+    ],
+    [
+      0.000757,
+      "\u001b[45;1H\u001b[K\u001b[45;1H\u001b[?1l\u001b>\u001b[34h\u001b[?25h\u001b[?1049l\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# ContractID是标示项目的唯一标志，与任务相关的每个命令都会用到"
+    ],
+    [
+      1.803924,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000152,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 输出路径参数-out对应parameter.conf中的WORKSPACE参数"
+    ],
+    [
+      1.453331,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.7e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000237,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 如果要在阿里上跑两者必须一致，建议直接在parameter.conf中写，避免用-out参数"
+    ],
+    [
+      1.70087,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.3e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000187,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 下面是生成项目脚本的命令"
+    ],
+    [
+      1.757672,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.7e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000179,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap pipe build -pipe_path /home/lijiaping/BCS/ -param /home/lijiaping/BCS/parameter.conf"
+    ],
+    [
+      1.281658,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000217,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.38863,
+      "\u001b[93mWarning: ls_merge:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      0.000179,
+      "\u001b[93mWarning: ls_merge:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      0.002009,
+      "\u001b[93mls_merge.ls_file: /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls not found\u001b[0m\r\n"
+    ],
+    [
+      0.025312,
+      "\u001b[93mWarning: ls:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      3.1e-05,
+      "\u001b[93mWarning: ls:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      0.017804,
+      "\u001b[93mcat.line_stat: /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt not found\u001b[0m\r\n"
+    ],
+    [
+      3.3e-05,
+      "\u001b[93mcat.line_stat: /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt not found\u001b[0m\r\n\u001b[93mcat.line_stat: /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt not found\u001b[0m\r\n\u001b[93mcat.line_stat: /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt not found\u001b[0m\r\n"
+    ],
+    [
+      0.002452,
+      "\u001b[93mAuto Guess OSS Path\tFilter.cat.yaml: /home/lijiaping/BCS/parameter.conf => oss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\u001b[0m\r\n"
+    ],
+    [
+      0.025668,
+      "\u001b[93mWarning: ls:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      2.8e-05,
+      "\u001b[93mWarning: ls:outputs.line_stat has empty default\u001b[0m\r\n"
+    ],
+    [
+      1.265089,
+      "\u001b[91mWarning: /home/lijiaping/BCS/parameter.conf(1343) size differ from oss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf(1508)\u001b[0m\r\n"
+    ],
+    [
+      0.035805,
+      "uploadData2OSS.sh: 8 files(0 GB) to upload\r\n"
+    ],
+    [
+      0.069854,
+      "uploadScripts2OSS.sh: 18 files to upload\r\n"
+    ],
+    [
+      0.034375,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.1e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000234,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 生成脚本的过程中会检查输入输出文件是否存在，对于不存在的输入文件，可以无视警告"
+    ],
+    [
+      1.544025,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 如果输入文件生成的脚本与云上对应的大小不同，会提醒用户需要重新上传，并生成对应的上传脚本"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.3e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000194,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "c"
+    ],
+    [
+      0.174786,
+      "\bcd"
+    ],
+    [
+      0.168227,
+      " "
+    ],
+    [
+      0.913837,
+      "s"
+    ],
+    [
+      0.197279,
+      "n"
+    ],
+    [
+      0.251012,
+      "a"
+    ],
+    [
+      0.452663,
+      "p_test\u001b[1m/\u001b[0m"
+    ],
+    [
+      1.171435,
+      "\b\u001b[0m/r"
+    ],
+    [
+      0.086617,
+      "e"
+    ],
+    [
+      0.143425,
+      "s"
+    ],
+    [
+      0.224187,
+      "ult\u001b[1m/\u001b[0m"
+    ],
+    [
+      0.504411,
+      "\b\u001b[0m \b"
+    ],
+    [
+      4e-05,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000237,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      2.2e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000253,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.848715,
+      "l"
+    ],
+    [
+      0.127342,
+      "\bls"
+    ],
+    [
+      0.887971,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.6e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.00168,
+      "monitor.conf  pymonitor.sh  shell  snap.db  uploadData2OSS.sh  uploadScript2OSS.sh\r\n"
+    ],
+    [
+      0.000297,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000166,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      2e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "head uploadData2OSS.sh uploadScript2OSS.sh"
+    ],
+    [
+      1.360061,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.6e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001204,
+      "==> uploadData2OSS.sh <==\r\n"
+    ],
+    [
+      0.000121,
+      "set -ex\r\nossutil cp /home/lijiaping/BCS/samples/NB_B_2.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_2.fq\r\nossutil cp /home/lijiaping/BCS/samples/NB_A_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\r\nossutil cp /home/lijiaping/BCS/samples/NB_S2_2.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_2.fq\r\nossutil cp /home/lijiaping/BCS/samples/NB_S2_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_1.fq\r\nossutil cp /home/lijiaping/BCS/samples/NB_B_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_1.fq\r\nossutil cp /home/lijiaping/BCS/samples/NB_A_2.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_2.fq\r\nossutil cp /home/lijiaping/BCS/parameter.conf oss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\r\nossutil cp /home/lijiaping/BCS/samples/NB_S1_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_1.fq\r\nossutil cp /home/lijiaping/BCS/samples/NB_S1_2.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S"
+    ],
+    [
+      1.2e-05,
+      "1_2.fq\r\n==> uploadScript2OSS.sh <==\r\nset -ex\r\nossutil cp /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S1_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S1_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_B_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_B_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_A_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_A_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S2_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S2_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_"
+    ],
+    [
+      1.2e-05,
+      "merge.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_merge.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Filter/wc_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_B_Hiseq.sh\r\nossutil cp /home/lijiaping/snap_test/result/shell/Filter/cat_wc.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh\r\n"
+    ],
+    [
+      0.000217,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 执行项目前，要先上传数据和脚本"
+    ],
+    [
+      0.903356,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.00036,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000326,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000186,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      7.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "sh uploadData2OSS.sh"
+    ],
+    [
+      1.941834,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.7e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001099,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_B_2.fq"
+    ],
+    [
+      0.000106,
+      " oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_2.fq\r\n"
+    ],
+    [
+      0.007538,
+      "\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.036066,
+      "\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 15,994, Progress: 53%\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 24,186, Progress: 81%"
+    ],
+    [
+      5.6e-05,
+      "\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 29,784, Progress: 100%"
+    ],
+    [
+      0.010631,
+      "\r                                                                           \rSucceed: Total num: 1, size: 29,784. OK num: 1(upload 1 files).\r\n0.048584(s) elapsed\r\n"
+    ],
+    [
+      2.9e-05,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_A_1.fq"
+    ],
+    [
+      1.5e-05,
+      " oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\r\n"
+    ],
+    [
+      0.007521,
+      "\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.013043,
+      "\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 11,898, Progress: 37%\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 24,186, Progress: 76%"
+    ],
+    [
+      0.000297,
+      "\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 31,584, Progress: 100%\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 31,584, Progress: 100%"
+    ],
+    [
+      0.009387,
+      "\r                                                                           \rSucceed: Total num: 1, size: 31,584. OK num: 1(upload 1 files)."
+    ],
+    [
+      3.1e-05,
+      "\r\n"
+    ],
+    [
+      8.9e-05,
+      "0.025000(s) elapsed"
+    ],
+    [
+      1.6e-05,
+      "\r\n"
+    ],
+    [
+      0.000748,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_S2_2.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_2.fq\r\n"
+    ],
+    [
+      0.007289,
+      "\rTotal num: 1, size: 29,844. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.013582,
+      "\rTotal num: 1, size: 29,844. Dealed num: 0, OK size: 11,896, Progress: 39%\rTotal num: 1, size: 29,844. Dealed num: 0, OK size: 24,184, Progress: 81%"
+    ],
+    [
+      0.00025,
+      "\rTotal num: 1, size: 29,844. Dealed num: 0, OK size: 29,844, Progress: 100%\rTotal num: 1, size: 29,844. Dealed num: 0, OK size: 29,844, Progress: 100%"
+    ],
+    [
+      0.016182,
+      "\r                                                                           \rSucceed: Total num: 1, size: 29,844. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.3e-05,
+      "0.032310(s) elapsed\r\n"
+    ],
+    [
+      0.000808,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_S2_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_1.fq\r\n"
+    ],
+    [
+      0.007679,
+      "\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.033647,
+      "\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 3,704, Progress: 11%\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 7,800, Progress: 24%"
+    ],
+    [
+      0.000313,
+      "\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 15,992, Progress: 50%\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 15,992, Progress: 50%"
+    ],
+    [
+      0.000225,
+      "\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 31,644, Progress: 100%\rTotal num: 1, size: 31,644. Dealed num: 0, OK size: 31,644, Progress: 100%"
+    ],
+    [
+      0.012322,
+      "\r                                                                           \rSucceed: Total num: 1, size: 31,644. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.5e-05,
+      "0.049088(s) elapsed\r\n"
+    ],
+    [
+      0.000767,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_B_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_1.fq\r\n"
+    ],
+    [
+      0.007903,
+      "\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.036337,
+      "\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 20,090, Progress: 63%"
+    ],
+    [
+      0.000313,
+      "\rTotal num: 1, size: 31,584. Dealed num: 0, OK size: 31,584, Progress: 100%"
+    ],
+    [
+      0.011783,
+      "\r                                                                           \rSucceed: Total num: 1, size: 31,584. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.4e-05,
+      "0.050980(s) elapsed"
+    ],
+    [
+      0.000195,
+      "\r\n"
+    ],
+    [
+      0.000703,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_A_2.fq"
+    ],
+    [
+      0.000133,
+      " oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_2.fq\r\n"
+    ],
+    [
+      0.008044,
+      "\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.013615,
+      "\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 11,898, Progress: 39%\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 20,090, Progress: 67%"
+    ],
+    [
+      4.2e-05,
+      "\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 29,784, Progress: 100%\rTotal num: 1, size: 29,784. Dealed num: 0, OK size: 29,784, Progress: 100%"
+    ],
+    [
+      0.010256,
+      "\r                                                                           \rSucceed: Total num: 1, size: 29,784. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      0.000245,
+      "0.026296(s) elapsed\r\n"
+    ],
+    [
+      0.000586,
+      "+ ossutil cp /home/lijiaping/BCS/parameter.conf oss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\r\n"
+    ],
+    [
+      0.008416,
+      "\rTotal num: 1, size: 1,343. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.014817,
+      "\rcp: overwrite \"oss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\"(y or N)? "
+    ],
+    [
+      2.0,
+      "y"
+    ],
+    [
+      1.200126,
+      "\r\n"
+    ],
+    [
+      0.003775,
+      "\r                                                                                                     \rTotal num: 1, size: 1,343. Dealed num: 0, OK size: 1,343, Progress: 100%"
+    ],
+    [
+      0.041065,
+      "\r                                                                                                     \rSucceed: Total num: 1, size: 1,343. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      3.4e-05,
+      "4.408801(s) elapsed\r\n"
+    ],
+    [
+      0.000662,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_S1_1.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_1.fq\r\n"
+    ],
+    [
+      0.007577,
+      "\rTotal num: 1, size: 31,624. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.031118,
+      "\rTotal num: 1, size: 31,624. Dealed num: 0, OK size: 31,624, Progress: 100%\rTotal num: 1, size: 31,624. Dealed num: 0, OK size: 31,624, Progress: 100%"
+    ],
+    [
+      0.009482,
+      "\r                                                                           \rSucceed: Total num: 1, size: 31,624. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.6e-05,
+      "0.042874(s) elapsed"
+    ],
+    [
+      0.000218,
+      "\r\n"
+    ],
+    [
+      0.000625,
+      "+ ossutil cp /home/lijiaping/BCS/samples/NB_S1_2.fq oss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_2.fq\r\n"
+    ],
+    [
+      0.009542,
+      "\rTotal num: 1, size: 29,824. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.092308,
+      "\rTotal num: 1, size: 29,824. Dealed num: 0, OK size: 7,800, Progress: 26%\rTotal num: 1, size: 29,824. Dealed num: 0, OK size: 24,184, Progress: 81%"
+    ],
+    [
+      0.000111,
+      "\rTotal num: 1, size: 29,824. Dealed num: 0, OK size: 29,824, Progress: 100%\rTotal num: 1, size: 29,824. Dealed num: 0, OK size: 29,824, Progress: 100%"
+    ],
+    [
+      0.010755,
+      "\r                                                                           \rSucceed: Total num: 1, size: 29,824. OK num: 1(upload 1 files).\r\n0.106751(s) elapsed\r\n"
+    ],
+    [
+      0.000923,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      1.9e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      0.000213,
+      "\u001b[K"
+    ],
+    [
+      8e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      3.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "sh uploadScript2OSS.sh"
+    ],
+    [
+      2.0,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000928,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S1_Hiseq.sh"
+    ],
+    [
+      0.000168,
+      " oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S1_Hiseq.sh\r\n"
+    ],
+    [
+      0.008408,
+      "\rTotal num: 1, size: 256. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.024841,
+      "\rTotal num: 1, size: 256. Dealed num: 0, OK size: 256, Progress: 100%"
+    ],
+    [
+      0.009187,
+      "\r                                                                     \rSucceed: Total num: 1, size: 256. OK num: 1(upload 1 files)."
+    ],
+    [
+      0.000155,
+      "\r\n0.036750(s) elapsed\r\n"
+    ],
+    [
+      0.000689,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_B_Hiseq.sh\r\n"
+    ],
+    [
+      0.009408,
+      "\rTotal num: 1, size: 78. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.038078,
+      "\rTotal num: 1, size: 78. Dealed num: 0, OK size: 78, Progress: 100%"
+    ],
+    [
+      0.008534,
+      "\r                                                                   \rSucceed: Total num: 1, size: 78. OK num: 1(upload 1 files)."
+    ],
+    [
+      4.4e-05,
+      "\r\n"
+    ],
+    [
+      0.000112,
+      "0.049349(s) elapsed"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      0.000779,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh"
+    ],
+    [
+      1.6e-05,
+      "\r\n"
+    ],
+    [
+      0.007784,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.025647,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 79, Progress: 100%"
+    ],
+    [
+      0.007989,
+      "\r                                                                   \rSucceed: Total num: 1, size: 79. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      3.2e-05,
+      "0.036042(s) elapsed\r\n"
+    ],
+    [
+      0.000521,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_B_Hiseq.sh\r\n"
+    ],
+    [
+      0.009218,
+      "\rTotal num: 1, size: 245. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.022134,
+      "\rTotal num: 1, size: 245. Dealed num: 0, OK size: 245, Progress: 100%"
+    ],
+    [
+      0.00797,
+      "\r                                                                     \rSucceed: Total num: 1, size: 245. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.2e-05,
+      "0.034157(s) elapsed\r\n"
+    ],
+    [
+      0.00198,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_A_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_A_Hiseq.sh\r\n"
+    ],
+    [
+      0.007334,
+      "\rTotal num: 1, size: 245. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.026993,
+      "\rTotal num: 1, size: 245. Dealed num: 0, OK size: 245, Progress: 100%"
+    ],
+    [
+      0.011781,
+      "\r                                                                     \rSucceed: Total num: 1, size: 245. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      3.3e-05,
+      "0.041086(s) elapsed\r\n"
+    ],
+    [
+      0.000919,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S2_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S2_Hiseq.sh\r\n"
+    ],
+    [
+      0.009744,
+      "\rTotal num: 1, size: 248. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.036254,
+      "\rTotal num: 1, size: 248. Dealed num: 0, OK size: 248, Progress: 100%"
+    ],
+    [
+      0.008714,
+      "\r                                                                     \rSucceed: Total num: 1, size: 248. OK num: 1(upload 1 files)."
+    ],
+    [
+      3.6e-05,
+      "\r\n"
+    ],
+    [
+      9.6e-05,
+      "0.047680(s) elapsed"
+    ],
+    [
+      2.7e-05,
+      "\r\n"
+    ],
+    [
+      0.00073,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_merge.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_merge.sh\r\n"
+    ],
+    [
+      0.00828,
+      "\rTotal num: 1, size: 75. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.023638,
+      "\rTotal num: 1, size: 75. Dealed num: 0, OK size: 75, Progress: 100%"
+    ],
+    [
+      0.011502,
+      "\r                                                                   \rSucceed: Total num: 1, size: 75. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      4.1e-05,
+      "0.037766(s) elapsed\r\n"
+    ],
+    [
+      0.000635,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/wc_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_B_Hiseq.sh\r\n"
+    ],
+    [
+      0.008358,
+      "\rTotal num: 1, size: 252. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.020247,
+      "\rTotal num: 1, size: 252. Dealed num: 0, OK size: 252, Progress: 100%"
+    ],
+    [
+      0.007953,
+      "\r                                                                     \rSucceed: Total num: 1, size: 252. OK num: 1(upload 1 files)."
+    ],
+    [
+      1.8e-05,
+      "\r\n0.030921(s) elapsed"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      0.000874,
+      "+ "
+    ],
+    [
+      3.3e-05,
+      "ossutil"
+    ],
+    [
+      5.1e-05,
+      " cp"
+    ],
+    [
+      6.9e-05,
+      " /home/lijiaping/snap_test/result/shell/Filter/cat_wc.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      0.008364,
+      "\rTotal num: 1, size: 438. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.075391,
+      "\rTotal num: 1, size: 438. Dealed num: 0, OK size: 438, Progress: 100%"
+    ],
+    [
+      0.008853,
+      "\r                                                                     \rSucceed: Total num: 1, size: 438. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      0.000104,
+      "0.086906(s) elapsed\r\n"
+    ],
+    [
+      0.000711,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/ls_NB_B_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_B_Hiseq.sh\r\n"
+    ],
+    [
+      0.008822,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.032644,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 79, Progress: 100%"
+    ],
+    [
+      0.007807,
+      "\r                                                                   \rSucceed: Total num: 1, size: 79. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      0.000203,
+      "0.043307(s) elapsed\r\n"
+    ],
+    [
+      0.000782,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S1_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S1_Hiseq.sh\r\n"
+    ],
+    [
+      0.009855,
+      "\rTotal num: 1, size: 80. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.023273,
+      "\rTotal num: 1, size: 80. Dealed num: 0, OK size: 80, Progress: 100%"
+    ],
+    [
+      0.008924,
+      "\r                                                                   \rSucceed: Total num: 1, size: 80. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      0.000146,
+      "0.034703(s) elapsed\r\n"
+    ],
+    [
+      0.00091,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S1_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S1_Hiseq.sh\r\n"
+    ],
+    [
+      0.008463,
+      "\rTotal num: 1, size: 248. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.012357,
+      "\rTotal num: 1, size: 248. Dealed num: 0, OK size: 248, Progress: 100%"
+    ],
+    [
+      0.007687,
+      "\r                                                                     \rSucceed: Total num: 1, size: 248. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      3.7e-05,
+      "0.022538(s) elapsed\r\n"
+    ],
+    [
+      0.002178,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_NB_S1_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_S1_Hiseq.sh\r\n"
+    ],
+    [
+      0.009027,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.025696,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 79, Progress: 100%"
+    ],
+    [
+      0.010675,
+      "\r                                                                   \rSucceed: Total num: 1, size: 79. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      0.000156,
+      "0.038434(s) elapsed\r\n+ ossutil cp /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S2_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S2_Hiseq.sh\r\n"
+    ],
+    [
+      0.008056,
+      "\rTotal num: 1, size: 80. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.033563,
+      "\rTotal num: 1, size: 80. Dealed num: 0, OK size: 80, Progress: 100%"
+    ],
+    [
+      0.009105,
+      "\r                                                                   \rSucceed: Total num: 1, size: 80. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      3.2e-05,
+      "0.045074(s) elapsed\r\n"
+    ],
+    [
+      0.000548,
+      "+ "
+    ],
+    [
+      1.5e-05,
+      "ossutil cp"
+    ],
+    [
+      1.1e-05,
+      " /home/lijiaping/snap_test/result/shell/Filter/wc_NB_A_Hiseq.sh"
+    ],
+    [
+      1.3e-05,
+      " oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\r\n"
+    ],
+    [
+      0.009029,
+      "\rTotal num: 1, size: 252. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.040261,
+      "\rTotal num: 1, size: 252. Dealed num: 0, OK size: 252, Progress: 100%"
+    ],
+    [
+      0.01028,
+      "\r                                                                     \rSucceed: Total num: 1, size: 252. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.5e-05,
+      "0.053098(s) elapsed\r\n"
+    ],
+    [
+      0.000648,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_NB_S2_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_S2_Hiseq.sh\r\n"
+    ],
+    [
+      0.01049,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.025319,
+      "\rTotal num: 1, size: 79. Dealed num: 0, OK size: 79, Progress: 100%"
+    ],
+    [
+      0.008687,
+      "\r                                                                   \rSucceed: Total num: 1, size: 79. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      2.5e-05,
+      "0.038605(s) elapsed\r\n"
+    ],
+    [
+      0.000856,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/ls_NB_A_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_A_Hiseq.sh\r\n"
+    ],
+    [
+      0.00888,
+      "\rTotal num: 1, size: 78. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.021081,
+      "\rTotal num: 1, size: 78. Dealed num: 0, OK size: 78, Progress: 100%"
+    ],
+    [
+      0.008625,
+      "\r                                                                   \rSucceed: Total num: 1, size: 78. OK num: 1(upload 1 files).\r\n"
+    ],
+    [
+      3.4e-05,
+      "0.032690(s) elapsed\r\n"
+    ],
+    [
+      0.000845,
+      "+ ossutil cp /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S2_Hiseq.sh oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S2_Hiseq.sh\r\n"
+    ],
+    [
+      0.006974,
+      "\rTotal num: 1, size: 256. Dealed num: 0, OK size: 0, Progress: 0%"
+    ],
+    [
+      0.02549,
+      "\rTotal num: 1, size: 256. Dealed num: 0, OK size: 256, Progress: 100%"
+    ],
+    [
+      0.008348,
+      "\r                                                                     \rSucceed: Total num: 1, size: 256. OK num: 1(upload 1 files).\r\n0.035783(s) elapsed\r\n"
+    ],
+    [
+      0.001025,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      4.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# snap.db为项目数据库"
+    ],
+    [
+      1.053784,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.2e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      1.4e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.2e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      2.5e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "ls snap.db"
+    ],
+    [
+      2.0,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.9e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001432,
+      "snap.db\r\n"
+    ],
+    [
+      0.000366,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      2.3e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      1.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 查看项目情况"
+    ],
+    [
+      0.926848,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s"
+    ],
+    [
+      0.166991,
+      "\bsn"
+    ],
+    [
+      0.088531,
+      "a"
+    ],
+    [
+      0.111279,
+      "p"
+    ],
+    [
+      0.192984,
+      " "
+    ],
+    [
+      0.223604,
+      "b"
+    ],
+    [
+      0.128786,
+      "c"
+    ],
+    [
+      0.102955,
+      "s"
+    ],
+    [
+      0.393404,
+      " "
+    ],
+    [
+      0.158747,
+      "s"
+    ],
+    [
+      0.184527,
+      "t"
+    ],
+    [
+      0.085651,
+      "a"
+    ],
+    [
+      0.105488,
+      "t"
+    ],
+    [
+      0.434716,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.38252,
+      "+---------------------+---------+-------------+---------+\r\n"
+    ],
+    [
+      0.000211,
+      "|       project       | created | progress(%) | elapsed |\r\n+---------------------+---------+-------------+---------+\r\n| BYHKTW00320170-test |    18   |     0.0     |   None  |\r\n+---------------------+---------+-------------+---------+\r\n"
+    ],
+    [
+      0.038082,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.6e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.00021,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 将项目添加至计划任务即可执行项目"
+    ],
+    [
+      1.03962,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000117,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap bcs cron -p BYHKTW00320170-test -add"
+    ],
+    [
+      2.0,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.330069,
+      "cron job BYHKTW00320170-test added."
+    ],
+    [
+      4.6e-05,
+      "\r\n"
+    ],
+    [
+      0.00626,
+      "cron job BYHKTW00320170-test updated.\r\n"
+    ],
+    [
+      0.034569,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      7.3e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 对于在本地执行的项目而言"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.2e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000443,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# pymonitor_path参数用于设置本地pymonitor路径"
+    ],
+    [
+      1.416054,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000242,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# queue参数用于设置SGE队列"
+    ],
+    [
+      1.261685,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      5.3e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      8.1e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 通常使用默认值即可"
+    ],
+    [
+      1.316219,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.7e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.00012,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 执行pymonitor.sh即可在本地执行任务"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "cat pymonitor.sh"
+    ],
+    [
+      1.646522,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      2.6e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001122,
+      "/data/pipeline/RNA_pipeline/RNA_ref/RNA_ref_v1.0/software/monitor taskmonitor -q all.q -P RD_test -p  -i /home/lijiaping/snap_test/result/monitor.conf"
+    ],
+    [
+      0.000216,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      1.9e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "version": 1,
+  "height": 45,
+  "env": {
+    "TERM": "screen-256color",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "title": "snap pipe build",
+  "width": 181,
+  "command": null
+}
