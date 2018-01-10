@@ -2,7 +2,7 @@
 ## build
 直接将App渲染成脚本，主要用于测试App是否编写正确。
 [![asciicast](https://asciinema.org/a/pxDkCMSgDEpx2wYuj2APVEN55.png)](https://asciinema.org/a/pxDkCMSgDEpx2wYuj2APVEN55)
-```
+```bash
 # -name App路径，`.`为当前路径
 snap app build -name .
 # 也可以直接设置config文件的路径
