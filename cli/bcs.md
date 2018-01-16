@@ -19,16 +19,46 @@ snap bcs config -accesskey_id xxxxxxxxxxxxxxxx -accesskey_secret xxxxxxxxxxxxxxx
 ## stat
 项目相关的宏观统计。包括项目执行进度，运行时间，存储占用，成本的统计。
 
-[![asciicast](https://asciinema.org/a/1FWFZ5ddyUCG6KDy3uvO6ucGL.png)](https://asciinema.org/a/1FWFZ5ddyUCG6KDy3uvO6ucGL)
+[![asciicast](https://asciinema.org/a/bdXMGH3k9EvRhg2d8MRuMp6T5.png)](https://asciinema.org/a/bdXMGH3k9EvRhg2d8MRuMp6T5)
 
 ```bash
 snap bcs stat -h
 # 不加任何参数，显示所有项目的进度
 snap bcs stat
+# 查看指定项目的进度
+snap bcs stat -p BYHKTW00320170-test
 # size参数统计项目存储大小，当文件数量多时速度会较慢
 snap bcs stat -size
 # cost参数统计项目成本，需要先导入详单
 snap bcs stat -cost
 # 将存储成本一起统计
 snap bcs stat -size -cost
+```
+
+## show
+查看指定项目相关的详细信息。
+- name：项目ID
+- description：项目说明
+- owner：项目属主
+- status：项目状态
+- type：项目类型
+- pipe：流程路径
+- path：项目路径
+- max_job：最大同时运行项目数
+- run_cnt：运行次数
+- create_date：项目创建时间
+- start_date：项目启动时间
+- finish_date：项目结束时间
+- discount：实例价格折扣
+- email：分析人员邮箱
+- mns：阿里消息通知服务接口
+- cluster：预建的集群ID
+- task num：任务数量
+- elapsed：项目耗时
+
+[![asciicast](https://asciinema.org/a/034dUGsgazAC5DqzOfrtlAr3C.png)](https://asciinema.org/a/034dUGsgazAC5DqzOfrtlAr3C)
+
+```bash
+# -p 参数是必须的，每次只能查看一个项目
+snap bcs show -p BYHKTW00320170-test
 ```
