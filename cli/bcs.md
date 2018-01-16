@@ -139,12 +139,10 @@ snap bcs clean -p BYHKTW00320170-test -all_files
 
 ## cost
 项目执行完毕后，或执行过程中统计项目的开销核算。由于阿里详单是每天统计前一天的数据，所以要精确计算成本必须等项目完成后一天。详单要事先准备好，阿里的机子上每天会将详单下载至`/home/lijiaping/costs/`。`bcs stat`和`task list`子命令中的`-cost`参数需要先用此命令核算才能计算出正确的成本。
-```bash
-snap bcs cost -h
-# 阿里详单
-ls ~/costs/
-ls ~/costs/2018-01-16/
 
+[![asciicast](https://asciinema.org/a/obum0fuQO2a13jcwvF3HebODm.png)](https://asciinema.org/a/obum0fuQO2a13jcwvF3HebODm)
+
+```bash
 # 对账
 snap bcs cost -p BYHKTW00320170-test -bill ~/costs/
 # 默认以模块级别统计
