@@ -76,6 +76,8 @@ snap bcs show -p BYHKTW00320170-test
 - mns：阿里消息通知服务接口
 - cluster：预建的集群ID
 
+[![asciicast](https://asciinema.org/a/mOUuoGZ7sV3NWcAUbQ7GGRds1.png)](https://asciinema.org/a/mOUuoGZ7sV3NWcAUbQ7GGRds1)
+
 ```bash
 snap bcs update -h
 snap bcs show -p BYHKTW00320170-test
