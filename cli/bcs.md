@@ -1,4 +1,5 @@
 # Bcs
+与阿里云上运行项目相关的子命令。
 ## config
 在阿里上调度任务之前，需要先配置相关参数。包括：
 - 授权：`accesskey_id`，`accesskey_secret`，阿里云身份认证使用，需要保管好
@@ -13,4 +14,21 @@
 # 必须配置的参数
 snap bcs config -accesskey_id xxxxxxxxxxxxxxxx -accesskey_secret xxxxxxxxxxxxxxx -bucket igenecode-bcs -region cn-hangzhou
 #snap bcs config -accesskey_id xxxxxxxxxxxxxxxx -accesskey_secret xxxxxxxxxxxxxxx -bucket igenecode-bcs -region cn-hangzhou -registry_path docker-images -image img-ubuntu
+```
+
+## stat
+项目相关的宏观统计。包括项目执行进度，运行时间，存储占用，成本的统计。
+
+[![asciicast](https://asciinema.org/a/1FWFZ5ddyUCG6KDy3uvO6ucGL.png)](https://asciinema.org/a/1FWFZ5ddyUCG6KDy3uvO6ucGL)
+
+```bash
+snap bcs stat -h
+# 不加任何参数，显示所有项目的进度
+snap bcs stat
+# size参数统计项目存储大小，当文件数量多时速度会较慢
+snap bcs stat -size
+# cost参数统计项目成本，需要先导入详单
+snap bcs stat -cost
+# 将存储成本一起统计
+snap bcs stat -size -cost
 ```
