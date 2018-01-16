@@ -1135,7 +1135,7 @@
     ]
   ],
   "version": 1,
-  "title": "snap pipe build",
+  "title": "snap bcs config",
   "command": null,
   "env": {
     "TERM": "screen-256color",
