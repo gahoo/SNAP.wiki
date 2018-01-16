@@ -62,3 +62,39 @@ snap bcs stat -size -cost
 # -p 参数是必须的，每次只能查看一个项目
 snap bcs show -p BYHKTW00320170-test
 ```
+
+## update
+修改项目的信息。
+- name：项目ID
+- description：项目说明
+- owner：项目属主
+- status：项目状态
+- path：项目路径
+- max_job：最大同时运行项目数
+- discount：实例价格折扣
+- email：分析人员邮箱
+- mns：阿里消息通知服务接口
+- cluster：预建的集群ID
+
+```bash
+snap bcs update -h
+snap bcs show -p BYHKTW00320170-test
+# 修改项目ID
+snap bcs update -p BYHKTW00320170-test -name BYHKTW00320170-TEST
+snap bcs stat -p BYHKTW00320170-test
+# ID已经改变，原来的ID失效
+# 使用新的ID
+snap bcs stat -p BYHKTW00320170-TEST
+
+# 修改最大任务数
+sanp bcs update -p BYHKTW00320170-TEST -max_job 30
+snap bcs show -p BYHKTW00320170-TEST
+# 从50变为30
+
+# 修改折扣
+sanp bcs update -p BYHKTW00320170-TEST -discount 0.2
+snap bcs show -p BYHKTW00320170-TEST
+# 从0.1变为0.2
+
+# 其他信息都是类似的修改方法
+```
