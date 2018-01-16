@@ -79,7 +79,6 @@ snap bcs show -p BYHKTW00320170-test
 [![asciicast](https://asciinema.org/a/mOUuoGZ7sV3NWcAUbQ7GGRds1.png)](https://asciinema.org/a/mOUuoGZ7sV3NWcAUbQ7GGRds1)
 
 ```bash
-snap bcs update -h
 snap bcs show -p BYHKTW00320170-test
 # 修改项目ID
 snap bcs update -p BYHKTW00320170-test -name BYHKTW00320170-TEST
@@ -99,4 +98,31 @@ snap bcs show -p BYHKTW00320170-TEST
 # 从0.1变为0.2
 
 # 其他信息都是类似的修改方法
+```
+
+## sync
+与阿里同步任务状态。通常无需手动执行，因为cron命令会将该命令加入计划任务定时执行。
+
+```bash
+snap bcs sync -p BYHKTW00320170-test
+```
+
+## cron
+设置计划任务。项目脚本与数据均上传至阿里后执行该命令，即可设置同步任务状态的计划任务。
+
+[![asciicast](https://asciinema.org/a/plHd1fydiqIaSnS4e0PE8lX79.png)](https://asciinema.org/a/plHd1fydiqIaSnS4e0PE8lX79)
+
+```bash
+snap bcs cron -h
+# 添加项目计划任务
+snap bcs cron -p BYHKTW00320170-test -add
+
+# 查看项目计划任务
+snap bcs cron
+
+# 修改计划任务间隔时间，单位是分钟。不能小于10分钟
+snap bcs cron -p BYHKTW00320170-test -add -interval 20
+
+# 删除项目计划任务
+snap bcs cron -p BYHKTW00320170-test -delete
 ```
