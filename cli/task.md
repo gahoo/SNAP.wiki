@@ -22,7 +22,7 @@
 ![status transition](status_transition.png)
 
 ## list
-列出符合符合要求的任务。该子命令特有的参数主要与文件映射的筛选有关，包括：
+列出符合要求的任务。该子命令特有的参数主要与文件映射的筛选有关，包括：
 - source：本地输入输出文件路径，支持模糊查询
 - destination：阿里上输入输出文件路径，支持模糊查询
 - is_write：是输出文件
@@ -61,4 +61,32 @@ snap task list -p BYHKTW00320170-test -source LineSummary.xls -is_not_write
 snap task list -p BYHKTW00320170-test -source LineSummary.xls -is_write -is_immediate
 # 列出Filter模块中每个任务的开销，需要先对账
 snap task list -p BYHKTW00320170-test -module Filter -cost
+```
+
+## show
+查看符合要求的任务详细信息，筛选方式与前述一致，但推荐先用`list`筛选再根据id一个个任务查看。可以查看的内容除了基础的实例信息外，还包括：
+- jobs：阿里上的的作业（job），一个任务（task）可能会有多个job
+- instance：需配合`jobs`参数使用，添加每次作业的实例信息
+- mappings：文件映射关系表，包括容器内/本地与OSS上文件的对应关系，以及是否输出文件和是否中间文件的信息。OSS上的文件用颜色说明是否存在，绿色为存在，红色为不存在
+- depends：任务的依赖关系，即当前任务被哪些任务依赖，又依赖于哪些任务
+- script：任务的脚本内容
+
+[![asciicast](https://asciinema.org/a/W2vTNAiIyANAGHcOXMWmgM6y7.png)](https://asciinema.org/a/W2vTNAiIyANAGHcOXMWmgM6y7)
+
+```bash
+snap task show -h
+# 查看任务ID为2、3的任务详情
+snap task show -p BYHKTW00320170-test -id 2 3
+# 查看任务ID为2的任务在阿里云上的作业
+snap task show -p BYHKTW00320170-test -id 2 -jobs
+# 查看每个作业所使用的实例信息
+snap task show -p BYHKTW00320170-test -id 2 -jobs -instance
+# 查看任务的文件映射关系
+snap task show -p BYHKTW00320170-test -id 2 -mappings
+# 查看任务的依赖关系
+snap task show -p BYHKTW00320170-test -id 2 -depends
+# 查看任务的脚本内容
+snap task show -p BYHKTW00320170-test -id 2 -script
+# 查看任务的所有信息
+snap task show -p BYHKTW00320170-test -id 2 -script -depends -mappings -jobs -instance
 ```

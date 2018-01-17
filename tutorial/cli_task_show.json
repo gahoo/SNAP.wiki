@@ -1,0 +1,994 @@
+{
+  "version": 1,
+  "height": 45,
+  "stdout": [
+    [
+      0.055939,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.8e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.643662,
+      "s"
+    ],
+    [
+      0.09507,
+      "\bsn"
+    ],
+    [
+      0.210083,
+      "ap"
+    ],
+    [
+      0.15744,
+      " "
+    ],
+    [
+      0.424399,
+      "t"
+    ],
+    [
+      0.087692,
+      "a"
+    ],
+    [
+      0.071914,
+      "s"
+    ],
+    [
+      0.247037,
+      "k "
+    ],
+    [
+      0.128859,
+      "s"
+    ],
+    [
+      0.103911,
+      "h"
+    ],
+    [
+      0.064811,
+      "o"
+    ],
+    [
+      0.023522,
+      "w"
+    ],
+    [
+      0.144254,
+      " "
+    ],
+    [
+      0.255947,
+      "-"
+    ],
+    [
+      0.280477,
+      "h"
+    ],
+    [
+      0.19989,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00015,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.95423,
+      "usage: snap task show [-h] -project PROJECT [-id [ID [ID ...]]] [-shell SHELL]\r\n                      [-status [STATUS [STATUS ...]]] [-app APP]\r\n                      [-module MODULE] [-yes] [-jobs] [-instance] [-mappings]\r\n                      [-depends] [-script]\r\n\r\nThis command will print task detail\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -project PROJECT      ContractID or ProjectID\r\n  -id [ID [ID ...]]     Task id\r\n  -shell SHELL          Task shell\r\n  -status [STATUS [STATUS ...]]\r\n                        Task status\r\n"
+    ],
+    [
+      0.000702,
+      "  -app APP              Task app\r\n  -module MODULE        Task module\r\n  -yes                  Don't ask.\r\n  -jobs                 Show jobs or not\r\n  -instance             Show instance detail or not\r\n  -mappings             Show mappings or not\r\n  -depends              Show depends or not\r\n  -script               Show script on oss\r\n"
+    ],
+    [
+      0.865388,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.7e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      0.000411,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 查看任务ID为2、3的任务详情"
+    ],
+    [
+      0.462959,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000131,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      2e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      0.000301,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -h"
+    ],
+    [
+      0.480668,
+      "\b \b"
+    ],
+    [
+      0.510491,
+      "p"
+    ],
+    [
+      0.039939,
+      " "
+    ],
+    [
+      0.240112,
+      "BYHKTW00320170-test"
+    ],
+    [
+      0.361978,
+      " "
+    ],
+    [
+      0.347455,
+      "-"
+    ],
+    [
+      0.10748,
+      "i"
+    ],
+    [
+      0.087592,
+      "d"
+    ],
+    [
+      0.128009,
+      " "
+    ],
+    [
+      0.176019,
+      "2"
+    ],
+    [
+      0.256402,
+      " "
+    ],
+    [
+      0.244636,
+      "3"
+    ],
+    [
+      0.345142,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3.7e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.006015,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n+-----------+-----------------------+\r\n"
+    ],
+    [
+      4e-05,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.00287,
+      "+-----------+------------------+\r\n|     id    |        3         |\r\n|    name   | wc_NB_A_Hiseq.sh |\r\n|   status  |     \u001b[92mfinished\u001b[0m     |\r\n|   module  |      Filter      |\r\n|    app    |        wc        |\r\n|  instance |  ecs.sn1.medium  |\r\n|    cpu    |        1         |\r\n|    mem    |       0.5        |\r\n| disk_type | system.cloud_ssd |\r\n| disk_size |    0.09765625    |\r\n+-----------+------------------+\r\n"
+    ],
+    [
+      0.036357,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.5e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      1.7e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.755086,
+      "# 查看任务ID为2的任务在阿里云上的作业"
+    ],
+    [
+      0.551902,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.6e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.3e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      8.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 2 3"
+    ],
+    [
+      0.7391,
+      "\b \b"
+    ],
+    [
+      0.473528,
+      "-"
+    ],
+    [
+      0.367291,
+      "j"
+    ],
+    [
+      0.087049,
+      "o"
+    ],
+    [
+      0.078107,
+      "b"
+    ],
+    [
+      0.089691,
+      "s"
+    ],
+    [
+      1.097332,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.005812,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n+-----------+-----------------------+\r\n"
+    ],
+    [
+      0.002463,
+      "\u001b[92mJobs on bcs:\u001b[0m\r\n"
+    ],
+    [
+      0.001469,
+      "+--------------------------------------+--------+--------+---------------------+------------------+---------+\r\n|                  id                  |  name  | status |        create       |      waited      | elapsed |\r\n+--------------------------------------+--------+--------+---------------------+------------------+---------+\r\n| job-000000005A54818500004A8700018132 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 17:15:01 | 6 days, 23:44:22 |   None  |\r\n| job-000000005A54818500004A8700017D15 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 17:00:01 | 6 days, 23:59:22 |   None  |\r\n| job-000000005A54818500004A87000178E8 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 16:45:01 | 7 days, 0:14:22  |   None  |\r\n+--------------------------------------+--------+--------+---------------------+------------------+---------+\r\n"
+    ],
+    [
+      0.03715,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.9e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      0.000368,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 查看每个作业所使用的实例信息"
+    ],
+    [
+      0.497788,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000123,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      1.8e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 2 -jobs"
+    ],
+    [
+      0.979975,
+      " "
+    ],
+    [
+      0.148944,
+      "-"
+    ],
+    [
+      0.455596,
+      "i"
+    ],
+    [
+      0.119488,
+      "n"
+    ],
+    [
+      0.27593,
+      "s"
+    ],
+    [
+      0.18784,
+      "t"
+    ],
+    [
+      0.079753,
+      "a"
+    ],
+    [
+      0.134504,
+      "n"
+    ],
+    [
+      0.145777,
+      "c"
+    ],
+    [
+      0.184038,
+      "e"
+    ],
+    [
+      0.269206,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.007195,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n"
+    ],
+    [
+      3.3e-05,
+      "+-----------+-----------------------+\r\n"
+    ],
+    [
+      0.003138,
+      "\u001b[92mJobs on bcs:\u001b[0m\r\n"
+    ],
+    [
+      0.0024,
+      "+--------------------------------------+--------+--------+---------------------+------------------+---------+--------------+-----+-----+----------------+------------+\r\n|                  id                  |  name  | status |        create       |      waited      | elapsed |   instance   | cpu | mem | instance price | spot price |\r\n+--------------------------------------+--------+--------+---------------------+------------------+---------+--------------+-----+-----+----------------+------------+\r\n| job-000000005A54818500004A8700018132 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 17:15:01 | 6 days, 23:45:30 |   None  | bcs.a2.large |  4  |  8  |      0.4       |    0.0     |\r\n| job-000000005A54818500004A8700017D15 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 17:00:01 | 7 days, 0:00:30  |   None  | bcs.a2.large |  4  |  8  |      0.4       |    0.0     |\r\n| job-000000005A54818500004A87000178E8 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 16:45:01 | 7 days, 0:15:30  |   None  | bcs.a2.large |  4  |  8  |      0.4       |    "
+    ],
+    [
+      2.1e-05,
+      "0.0     |\r\n"
+    ],
+    [
+      2.4e-05,
+      "+--------------------------------------+--------+--------+---------------------+------------------+---------+--------------+-----+-----+----------------+------------+\r\n"
+    ],
+    [
+      0.048967,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.4e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000332,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000267,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.514883,
+      "# 查看任务的文件映射关系，绿色为OSS上存在，红色为不存在"
+    ],
+    [
+      0.484865,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 2 -jobs -instance"
+    ],
+    [
+      0.641291,
+      "\u001b[9D         \u001b[10D"
+    ],
+    [
+      0.649827,
+      "\b \b"
+    ],
+    [
+      0.199808,
+      "\b \b"
+    ],
+    [
+      0.174845,
+      "\b \b"
+    ],
+    [
+      0.288547,
+      "\b \b"
+    ],
+    [
+      0.352265,
+      "m"
+    ],
+    [
+      0.113545,
+      "a"
+    ],
+    [
+      0.469759,
+      "p"
+    ],
+    [
+      0.089749,
+      "p"
+    ],
+    [
+      0.134169,
+      "i"
+    ],
+    [
+      0.112394,
+      "n"
+    ],
+    [
+      0.096408,
+      "g"
+    ],
+    [
+      0.119052,
+      "s"
+    ],
+    [
+      0.224982,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000507,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.005649,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n"
+    ],
+    [
+      2.6e-05,
+      "+-----------+-----------------------+\r\n"
+    ],
+    [
+      0.001764,
+      "\u001b[92mFile Mappings:\u001b[0m\r\n"
+    ],
+    [
+      1.158229,
+      "+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+\r\n| id |    name    |                                source                               |                                    destination                                     | is_write | is_immediate |\r\n+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+\r\n| 3  |     sh     |       /home/lijiaping/snap_test/result/shell/Filter/cat_wc.sh       |       \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh\u001b[0m       |  False   |    False     |\r\n| 4  |    yaml    |                  /home/lijiaping/BCS/parameter.conf                 |    \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\u001b[0m     |  False   |    False    "
+    ],
+    [
+      2.5e-05,
+      " |\r\n| 5  | line_stat  |  /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |  False   |     True     |\r\n| 6  | line_stat  |  /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |  False   |     True     |\r\n| 7  | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |  False   |     True     |\r\n| 8  | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |  False   |     True     |\r\n| 9  | merge_stat |   /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls   |   \u001b[91moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/LineSummary.xls\u001b"
+    ],
+    [
+      1.2e-05,
+      "[0m   |   True   |     True     |\r\n"
+    ],
+    [
+      2.5e-05,
+      "+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+\r\n"
+    ],
+    [
+      0.040005,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000145,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.968802,
+      "# 查看任务的依赖关系"
+    ],
+    [
+      0.808938,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 2 -mappings"
+    ],
+    [
+      0.850159,
+      "\b \b"
+    ],
+    [
+      0.167616,
+      "\b \b"
+    ],
+    [
+      0.16792,
+      "\b \b"
+    ],
+    [
+      0.135948,
+      "\b \b"
+    ],
+    [
+      0.143909,
+      "\b \b"
+    ],
+    [
+      0.152726,
+      "\b \b"
+    ],
+    [
+      0.175436,
+      "\b \b"
+    ],
+    [
+      0.200043,
+      "\b \b"
+    ],
+    [
+      0.224092,
+      "d"
+    ],
+    [
+      0.13602,
+      "e"
+    ],
+    [
+      0.31283,
+      "p"
+    ],
+    [
+      0.118995,
+      "e"
+    ],
+    [
+      0.088917,
+      "n"
+    ],
+    [
+      0.103614,
+      "d"
+    ],
+    [
+      0.103247,
+      "s"
+    ],
+    [
+      0.273886,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.005897,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n+-----------+-----------------------+\r\n"
+    ],
+    [
+      0.001554,
+      "\u001b[92mDepends on:\u001b[0m\r\n"
+    ],
+    [
+      0.861945,
+      "+----+-------------------+----------+--------+--------+-----+----------------+---------------------+---------+---------+\r\n| id |        name       |  status  | failed | module | app |    instance    |        create       |  waited | elapsed |\r\n+----+-------------------+----------+--------+--------+-----+----------------+---------------------+---------+---------+\r\n| 3  |  wc_NB_A_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:36 | 0:00:39 |\r\n| 4  |  wc_NB_B_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:37 | 0:00:38 |\r\n| 5  | wc_NB_S1_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:10 | 0:00:38 |\r\n| 6  | wc_NB_S2_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:08 | 0:00:39 |\r\n"
+    ],
+    [
+      4.1e-05,
+      "+----+-------------------+----------+--------+--------+-----+----------------+---------------------+---------+---------+\r\n"
+    ],
+    [
+      0.001443,
+      "\u001b[92mDepends by:\u001b[0m\r\n"
+    ],
+    [
+      0.00316,
+      "+----+-------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n| id |     name    |  status | failed | module |   app    |    instance    |        create       | waited | elapsed |\r\n+----+-------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n| 1  | ls_merge.sh | \u001b[94mpending\u001b[0m |   0    | Filter | ls_merge | ecs.sn1.medium | 2018-01-10 16:13:26 |  None  |   None  |\r\n+----+-------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n"
+    ],
+    [
+      0.038344,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.4e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000389,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.35948,
+      "# 查看任务的脚本内容"
+    ],
+    [
+      0.640907,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 2 -depends"
+    ],
+    [
+      0.924496,
+      "\b \b"
+    ],
+    [
+      0.05297,
+      "\b \b"
+    ],
+    [
+      0.159894,
+      "\b \b"
+    ],
+    [
+      0.153138,
+      "\b \b"
+    ],
+    [
+      0.142743,
+      "\b \b"
+    ],
+    [
+      0.168597,
+      "\b \b"
+    ],
+    [
+      0.463574,
+      "\b \b"
+    ],
+    [
+      0.207819,
+      "s"
+    ],
+    [
+      0.19611,
+      "c"
+    ],
+    [
+      0.204259,
+      "r"
+    ],
+    [
+      0.246682,
+      "ip"
+    ],
+    [
+      0.017404,
+      "t"
+    ],
+    [
+      0.37709,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      3e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.005816,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n+-----------+-----------------------+\r\n"
+    ],
+    [
+      0.116457,
+      "\u001b[92mTask Script: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh\u001b[0m\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls)\"\r\ncat /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  > /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls\r\n"
+    ],
+    [
+      0.038975,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.5e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000356,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000398,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.552117,
+      "# 查看任务的所有信息"
+    ],
+    [
+      0.583855,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 2 -script"
+    ],
+    [
+      0.666488,
+      " "
+    ],
+    [
+      0.19089,
+      "-"
+    ],
+    [
+      0.557935,
+      "d"
+    ],
+    [
+      0.026997,
+      "e"
+    ],
+    [
+      0.558651,
+      "p"
+    ],
+    [
+      0.120034,
+      "e"
+    ],
+    [
+      0.298012,
+      "n"
+    ],
+    [
+      0.000106,
+      "d"
+    ],
+    [
+      0.037769,
+      "s"
+    ],
+    [
+      0.448723,
+      " "
+    ],
+    [
+      0.282954,
+      "-"
+    ],
+    [
+      0.294373,
+      "m"
+    ],
+    [
+      0.151261,
+      "a"
+    ],
+    [
+      0.10299,
+      "p"
+    ],
+    [
+      0.144196,
+      "p"
+    ],
+    [
+      0.112298,
+      "i"
+    ],
+    [
+      0.13532,
+      "n"
+    ],
+    [
+      0.056333,
+      "g"
+    ],
+    [
+      0.236128,
+      "s"
+    ],
+    [
+      0.108332,
+      " "
+    ],
+    [
+      0.295717,
+      "-"
+    ],
+    [
+      0.320681,
+      "j"
+    ],
+    [
+      0.086826,
+      "o"
+    ],
+    [
+      0.181259,
+      "b"
+    ],
+    [
+      0.075539,
+      "s"
+    ],
+    [
+      0.223379,
+      " "
+    ],
+    [
+      0.280339,
+      "-"
+    ],
+    [
+      0.42075,
+      "in"
+    ],
+    [
+      0.115713,
+      "s"
+    ],
+    [
+      0.18619,
+      "t"
+    ],
+    [
+      0.085196,
+      "a"
+    ],
+    [
+      0.464589,
+      "n"
+    ],
+    [
+      0.155939,
+      "c"
+    ],
+    [
+      0.179446,
+      "e"
+    ],
+    [
+      0.961985,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.005814,
+      "+-----------+-----------------------+\r\n|     id    |           2           |\r\n|    name   |       cat_wc.sh       |\r\n|   status  |         \u001b[91mfailed\u001b[0m        |\r\n|   module  |         Filter        |\r\n|    app    |          cat          |\r\n|  instance |      bcs.a2.large     |\r\n|    cpu    |           1           |\r\n|    mem    |          0.1          |\r\n| disk_type | data.cloud_efficiency |\r\n| disk_size |          20.0         |\r\n+-----------+-----------------------+\r\n"
+    ],
+    [
+      0.002497,
+      "\u001b[92mJobs on bcs:\u001b[0m\r\n"
+    ],
+    [
+      0.002363,
+      "+--------------------------------------+--------+--------+---------------------+------------------+---------+--------------+-----+-----+----------------+------------+\r\n|                  id                  |  name  | status |        create       |      waited      | elapsed |   instance   | cpu | mem | instance price | spot price |\r\n+--------------------------------------+--------+--------+---------------------+------------------+---------+--------------+-----+-----+----------------+------------+\r\n| job-000000005A54818500004A8700018132 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 17:15:01 | 6 days, 23:47:08 |   None  | bcs.a2.large |  4  |  8  |      0.4       |    0.0     |\r\n| job-000000005A54818500004A8700017D15 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 17:00:01 | 7 days, 0:02:08  |   None  | bcs.a2.large |  4  |  8  |      0.4       |    0.0     |\r\n| job-000000005A54818500004A87000178E8 | cat_wc | \u001b[91mfailed\u001b[0m | 2018-01-10 16:45:01 | 7 days, 0:17:08  |   None  | bcs.a2.large |  4  |  8  |      0.4       |    "
+    ],
+    [
+      1.6e-05,
+      "0.0     |\r\n+--------------------------------------+--------+--------+---------------------+------------------+---------+--------------+-----+-----+----------------+------------+\r\n"
+    ],
+    [
+      0.001762,
+      "\u001b[92mFile Mappings:\u001b[0m\r\n"
+    ],
+    [
+      0.300733,
+      "+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+\r\n| id |    name    |                                source                               |                                    destination                                     | is_write | is_immediate |\r\n+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+\r\n| 3  |     sh     |       /home/lijiaping/snap_test/result/shell/Filter/cat_wc.sh       |       \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh\u001b[0m       |  False   |    False     |\r\n| 4  |    yaml    |                  /home/lijiaping/BCS/parameter.conf                 |    \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\u001b[0m     |  False   |    False    "
+    ],
+    [
+      3.2e-05,
+      " |\r\n| 5  | line_stat  |  /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |  False   |     True     |\r\n| 6  | line_stat  |  /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |  False   |     True     |\r\n| 7  | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |  False   |     True     |\r\n| 8  | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |  False   |     True     |\r\n| 9  | merge_stat |   /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls   |   \u001b[91moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/LineSummary.xls\u001b"
+    ],
+    [
+      1.2e-05,
+      "[0m   |   True   |     True     |\r\n"
+    ],
+    [
+      0.001624,
+      "+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+\r\n"
+    ],
+    [
+      0.000348,
+      "\u001b[92mDepends on:\u001b[0m\r\n"
+    ],
+    [
+      0.009228,
+      "+----+-------------------+----------+--------+--------+-----+----------------+---------------------+---------+---------+\r\n| id |        name       |  status  | failed | module | app |    instance    |        create       |  waited | elapsed |\r\n+----+-------------------+----------+--------+--------+-----+----------------+---------------------+---------+---------+\r\n| 3  |  wc_NB_A_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:36 | 0:00:39 |\r\n| 4  |  wc_NB_B_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:37 | 0:00:38 |\r\n| 5  | wc_NB_S1_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:10 | 0:00:38 |\r\n| 6  | wc_NB_S2_Hiseq.sh | \u001b[92mfinished\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-01-10 16:30:01 | 0:06:08 | 0:00:39 |\r\n+----+-------------------+----------+--------+--------+-----+----------------+---------------------+---------+---------+\r\n"
+    ],
+    [
+      0.001565,
+      "\u001b[92mDepends by:\u001b[0m\r\n"
+    ],
+    [
+      0.002988,
+      "+----+-------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n| id |     name    |  status | failed | module |   app    |    instance    |        create       | waited | elapsed |\r\n+----+-------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n| 1  | ls_merge.sh | \u001b[94mpending\u001b[0m |   0    | Filter | ls_merge | ecs.sn1.medium | 2018-01-10 16:13:26 |  None  |   None  |\r\n+----+-------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n"
+    ],
+    [
+      0.066854,
+      "\u001b[92mTask Script: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh\u001b[0m\r\nset -ex;\r\nmkdir -p \"$(dirname /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls)\"\r\ncat /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  > /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls\r\n"
+    ],
+    [
+      0.586928,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      9.6e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      5e-05,
+      "\u001b[K"
+    ],
+    [
+      0.000102,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      4.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "duration": 91.757054,
+  "width": 210,
+  "title": "snap task show",
+  "env": {
+    "SHELL": "/usr/bin/zsh",
+    "TERM": "screen-256color"
+  },
+  "command": null
+}
