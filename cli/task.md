@@ -19,4 +19,6 @@
 | clean | stopped finished failed | cleaned |
 | submit | 任意 | pending |
 
+![status transition](status_transition.png)
+
 ## list
