@@ -113,7 +113,6 @@ snap bcs sync -p BYHKTW00320170-test
 [![asciicast](https://asciinema.org/a/plHd1fydiqIaSnS4e0PE8lX79.png)](https://asciinema.org/a/plHd1fydiqIaSnS4e0PE8lX79)
 
 ```bash
-snap bcs cron -h
 # 添加项目计划任务
 snap bcs cron -p BYHKTW00320170-test -add
 
@@ -144,12 +143,35 @@ snap bcs clean -p BYHKTW00320170-test -all_files
 
 ```bash
 # 对账
-snap bcs cost -p BYHKTW00320170-test -bill ~/costs/
 # 默认以模块级别统计
+snap bcs cost -p BYHKTW00320170-test -bill ~/costs/
 
 # 改为按App级别统计成本
 snap bcs cost -p BYHKTW00320170-test -mode app
 
 # 或task层级
 snap bcs cost -p BYHKTW00320170-test -mode task
+```
+
+## instance
+查询可用的实例及其配置价格等信息。需要**至少有一个项目存在**才能查询。可以根据以下方式进行筛选：
+- name：实例名，支持模糊查询
+- cpu：实例CPU数量
+- mem：实例内存大小
+- disk_type：实例本地磁盘类型，可选项为HDD、SSD
+- disk_size：实例本地磁盘大小
+- price：价格为原价，正常可以竞价打折到2折左右。
+
+[![asciicast](https://asciinema.org/a/KKeWmOCL0ixhyp7I0pg4BoFeq.png)](https://asciinema.org/a/KKeWmOCL0ixhyp7I0pg4BoFeq)
+
+```bash
+# 根据CPU查询
+snap bcs instance -proj BYHKTW00320170-test -cpu 64
+# 项目ID可以省略
+snap bcs instance -cpu 64
+# 支持多参数同时筛选
+snap bcs instance -cpu 64 -mem 512
+# 实例名支持模糊查询
+snap bcs instance -name se1
+snap bcs instance -name se1.
 ```
