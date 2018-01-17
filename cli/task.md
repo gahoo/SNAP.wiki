@@ -22,3 +22,43 @@
 ![status transition](status_transition.png)
 
 ## list
+列出符合符合要求的任务。该子命令特有的参数主要与文件映射的筛选有关，包括：
+- source：本地输入输出文件路径，支持模糊查询
+- destination：阿里上输入输出文件路径，支持模糊查询
+- is_write：是输出文件
+- is_not_write：不是输出文件
+- is_immediate：是中间文件，即同时是输出也是输入文件
+- is_not_immediate：不是中间文件，即只是输出或输入文件中的一种
+- cost：输出每个任务的成本，需要先调用`bcs cost`子命令加`-bill`参数对账
+
+这些参数可以方便地筛选出与某些文件相关的任务。
+
+[![asciicast](https://asciinema.org/a/iY1MhmC0xd0nGJSeabGOmGjv9.png)](https://asciinema.org/a/iY1MhmC0xd0nGJSeabGOmGjv9)
+
+```bash
+# 列出所有任务，任务数量多的时候尽量避免
+snap task list -p BYHKTW00320170-test
+# 列出任务ID为2和3的任务
+snap task list -p BYHKTW00320170-test -id 2 3
+# 列出状态为failed的任务
+snap task list -p BYHKTW00320170-test -status failed
+# 列出App名为cat的任务
+snap task list -p BYHKTW00320170-test -app cat
+# 列出模块名为Filter的任务
+snap task list -p BYHKTW00320170-test -module Filter
+# 列出Filter模块中状态为pending的任务
+snap task list -p BYHKTW00320170-test -module Filter -status pending
+# 列出脚本路径中包含样品名“NB_A”的任务
+snap task list -p BYHKTW00320170-test -shell NB_A
+
+# 列出与LineSummary.xls文件有关的任务
+snap task list -p BYHKTW00320170-test -source LineSummary.xls
+# 列出输出LineSummary.xls文件的任务
+snap task list -p BYHKTW00320170-test -source LineSummary.xls -is_write
+# 列出输入LineSummary.xls文件的任务
+snap task list -p BYHKTW00320170-test -source LineSummary.xls -is_not_write
+# 列出输出LineSummary.xls文件且文件有被其他任务读入的任务
+snap task list -p BYHKTW00320170-test -source LineSummary.xls -is_write -is_immediate
+# 列出Filter模块中每个任务的开销，需要先对账
+snap task list -p BYHKTW00320170-test -module Filter -cost
+```
