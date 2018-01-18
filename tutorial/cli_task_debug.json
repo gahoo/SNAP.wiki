@@ -1,0 +1,1214 @@
+{
+  "height": 45,
+  "command": null,
+  "width": 181,
+  "env": {
+    "TERM": "screen-256color",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "stdout": [
+    [
+      0.055016,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000145,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      7.8e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      4.5e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      1.302446,
+      "s"
+    ],
+    [
+      0.089166,
+      "\bsn"
+    ],
+    [
+      0.132104,
+      "a"
+    ],
+    [
+      0.026927,
+      "p"
+    ],
+    [
+      0.118433,
+      " "
+    ],
+    [
+      0.169192,
+      "t"
+    ],
+    [
+      0.119826,
+      "a"
+    ],
+    [
+      0.048232,
+      "s"
+    ],
+    [
+      0.175809,
+      "k"
+    ],
+    [
+      0.200489,
+      " "
+    ],
+    [
+      0.239718,
+      "d"
+    ],
+    [
+      0.383951,
+      "e"
+    ],
+    [
+      0.256908,
+      "b"
+    ],
+    [
+      0.127051,
+      "u"
+    ],
+    [
+      0.07236,
+      "g"
+    ],
+    [
+      0.311871,
+      " "
+    ],
+    [
+      0.159734,
+      "-"
+    ],
+    [
+      0.248831,
+      "h"
+    ],
+    [
+      0.191252,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      8.5e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.416783,
+      "usage: snap task debug [-h] -project PROJECT [-id [ID [ID ...]]]\r\n                       [-shell SHELL] [-status [STATUS [STATUS ...]]]\r\n                       [-app APP] [-module MODULE] [-yes] [-json] [-job JOB]\r\n                       [-no-cache]\r\n\r\nThis command will print task logs and related messages.\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -project PROJECT      ContractID or ProjectID\r\n  -id [ID [ID ...]]     Task id\r\n  -shell SHELL          Task shell\r\n  -status [STATUS [STATUS ...]]\r\n                        Task status\r\n  -app APP              Task app\r\n  -module MODULE        Task module\r\n  -yes                  Don't ask.\r\n  -json                 Show job json\r\n  -job JOB              Bcs job id want to check\r\n  -no-cache             use cache or not.\r\n"
+    ],
+    [
+      0.024944,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.4e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.00018,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.542673,
+      "# 查看任务15的脚本内容"
+    ],
+    [
+      0.579093,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000141,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s\bsn"
+    ],
+    [
+      0.00035,
+      "ap t"
+    ],
+    [
+      0.080757,
+      "a"
+    ],
+    [
+      0.080228,
+      "s"
+    ],
+    [
+      0.135517,
+      "k"
+    ],
+    [
+      0.096204,
+      " "
+    ],
+    [
+      0.096215,
+      "s"
+    ],
+    [
+      0.142986,
+      "h"
+    ],
+    [
+      0.08985,
+      "o"
+    ],
+    [
+      0.039035,
+      "w"
+    ],
+    [
+      0.19204,
+      " "
+    ],
+    [
+      0.328916,
+      "-"
+    ],
+    [
+      0.30286,
+      "p"
+    ],
+    [
+      0.432441,
+      " "
+    ],
+    [
+      2.0,
+      "BYHKTW00320170-test"
+    ],
+    [
+      0.300234,
+      " "
+    ],
+    [
+      0.380329,
+      "-"
+    ],
+    [
+      0.259285,
+      "i"
+    ],
+    [
+      0.129476,
+      "d"
+    ],
+    [
+      0.377754,
+      " "
+    ],
+    [
+      0.21526,
+      "1"
+    ],
+    [
+      0.384869,
+      "5"
+    ],
+    [
+      0.895551,
+      " "
+    ],
+    [
+      0.343764,
+      "-"
+    ],
+    [
+      0.290283,
+      "s"
+    ],
+    [
+      0.211583,
+      "c"
+    ],
+    [
+      0.152062,
+      "r"
+    ],
+    [
+      0.12433,
+      "i"
+    ],
+    [
+      0.059599,
+      "p"
+    ],
+    [
+      0.143291,
+      "t"
+    ],
+    [
+      0.545952,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000546,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.47651,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.00577,
+      "+-----------+------------------+\r\n|     id    |        15        |\r\n|    name   | ls_NB_A_Hiseq.sh |\r\n|   status  |     \u001b[94mwaiting\u001b[0m      |\r\n|   module  |       Pack       |\r\n|    app    |        ls        |\r\n|  instance |  ecs.sn1.medium  |\r\n|    cpu    |        1         |\r\n|    mem    |       0.5        |\r\n| disk_type |       None       |\r\n| disk_size |    0.09765625    |\r\n+-----------+------------------+\r\n"
+    ],
+    [
+      0.037698,
+      "\u001b[92mTask Script: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\u001b[0m\r\nset -ex;\r\nls /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n"
+    ],
+    [
+      0.042756,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      3.6e-05,
+      "\u001b[K"
+    ],
+    [
+      0.000113,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 查看任务15的日志信息"
+    ],
+    [
+      0.758384,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.5e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000277,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 15 -script"
+    ],
+    [
+      0.472711,
+      "\u001b[42Ddebug -h                                  \u001b[34D"
+    ],
+    [
+      0.904759,
+      "\b \b"
+    ],
+    [
+      0.892464,
+      "p"
+    ],
+    [
+      2.0,
+      " "
+    ],
+    [
+      0.892204,
+      "BYHKTW00320170-test"
+    ],
+    [
+      0.539186,
+      " "
+    ],
+    [
+      0.139849,
+      "-"
+    ],
+    [
+      0.392896,
+      "i"
+    ],
+    [
+      0.111974,
+      "d"
+    ],
+    [
+      0.190432,
+      " "
+    ],
+    [
+      0.241891,
+      "1"
+    ],
+    [
+      0.286177,
+      "5"
+    ],
+    [
+      2.0,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.474929,
+      "\u001b[94mTask id: 15\u001b[0m\r\n\u001b[94mJob id: job-000000005A54818500004A87000D3701\u001b[0m\r\n"
+    ],
+    [
+      3.5e-05,
+      "stdout: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stdout.job-000000005A54818500004A87000D3701.ls_NB_A_Hiseq.0\r\n\u001b[92m[2018-01-18 11:03:10] MountOSSSuccess, InputMapping: [{'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_11_02_27/app_worker_token-000000005A54818500004A87000D3873_1516244586.08/mounts/volume_1/NB_A.line_stat.txt.gz'}, {'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_11_02_27/app_worker_token-000000005A54818500004A87000D3873_1516244586.08/mounts/volume_0/ls_NB_A_Hiseq.sh'}]\r\n[2018-01-18 11:03:10] PrepareEnvSuccess\r\n[2018-01-18 11:03:42] StartApp\r\n*************** STDOUT ***************\r\n\r\n/home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n[2018-01-18 11:03:42] \r\n************"
+    ],
+    [
+      1.9e-05,
+      "***** END *****************\r\n\r\n\u001b[0m\r\n--------------------------------------------------------------------------------\r\nstderr: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stderr.job-000000005A54818500004A87000D3701.ls_NB_A_Hiseq.0\r\n\u001b[93m+ ls /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.349203,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.5e-05,
+      "\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.7e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      3.6e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.8e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.7e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      0.324013,
+      "# 刷新任务15的日志信息"
+    ],
+    [
+      0.731468,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.9e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000219,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task debug -p BYHKTW00320170-test -id 15"
+    ],
+    [
+      0.678503,
+      " "
+    ],
+    [
+      0.124096,
+      "-"
+    ],
+    [
+      0.51169,
+      "n"
+    ],
+    [
+      0.071278,
+      "o"
+    ],
+    [
+      0.407365,
+      "-"
+    ],
+    [
+      0.231902,
+      "c"
+    ],
+    [
+      0.143811,
+      "a"
+    ],
+    [
+      0.239975,
+      "c"
+    ],
+    [
+      0.139311,
+      "h"
+    ],
+    [
+      0.14885,
+      "e"
+    ],
+    [
+      0.199616,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000226,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.471266,
+      "\u001b[94mTask id: 15\u001b[0m\r\n\u001b[94mJob id: job-000000005A54818500004A87000D3701\u001b[0m\r\n"
+    ],
+    [
+      0.13572,
+      "stdout: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stdout.job-000000005A54818500004A87000D3701.ls_NB_A_Hiseq.0\r\n\u001b[92m[2018-01-18 11:03:10] MountOSSSuccess, InputMapping: [{'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_11_02_27/app_worker_token-000000005A54818500004A87000D3873_1516244586.08/mounts/volume_1/NB_A.line_stat.txt.gz'}, {'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_11_02_27/app_worker_token-000000005A54818500004A87000D3873_1516244586.08/mounts/volume_0/ls_NB_A_Hiseq.sh'}]\r\n[2018-01-18 11:03:10] PrepareEnvSuccess\r\n[2018-01-18 11:03:42] StartApp\r\n*************** STDOUT ***************\r\n\r\n/home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n[2018-01-18 11:03:42] \r\n************"
+    ],
+    [
+      3.7e-05,
+      "***** END *****************\r\n\r\n\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.023383,
+      "stderr: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stderr.job-000000005A54818500004A87000D3701.ls_NB_A_Hiseq.0\r\n\u001b[93m+ ls /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.372393,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.6e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      8.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.7e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000101,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.409004,
+      "# 查看任务15的作业信息"
+    ],
+    [
+      0.842757,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      6e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      2.9e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      3.5e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task debug -p BYHKTW00320170-test -id 15 -no-cache"
+    ],
+    [
+      0.418687,
+      "\u001b[9D         \u001b[10D"
+    ],
+    [
+      0.741856,
+      "\u001b[35Dshow\u001b[P\u001b[30C -script"
+    ],
+    [
+      2.0,
+      "\b\b\b\b\b\b\b       \b\b\b\b\b\b\b"
+    ],
+    [
+      2.0,
+      "-j"
+    ],
+    [
+      3.7e-05,
+      "obs"
+    ],
+    [
+      0.000203,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.475719,
+      "\u001b[92mTask Details:\u001b[0m\r\n"
+    ],
+    [
+      0.006053,
+      "+-----------+------------------+\r\n|     id    |        15        |\r\n|    name   | ls_NB_A_Hiseq.sh |\r\n|   status  |     \u001b[94mwaiting\u001b[0m      |\r\n|   module  |       Pack       |\r\n|    app    |        ls        |\r\n|  instance |  ecs.sn1.medium  |\r\n|    cpu    |        1         |\r\n|    mem    |       0.5        |\r\n| disk_type |       None       |\r\n| disk_size |    0.09765625    |\r\n+-----------+------------------+\r\n"
+    ],
+    [
+      0.00193,
+      "\u001b[92mJobs on bcs:\u001b[0m\r\n"
+    ],
+    [
+      0.001525,
+      "+--------------------------------------+---------------+--------------+---------------------+---------+---------+\r\n|                  id                  |      name     |    status    |        create       |  waited | elapsed |\r\n+--------------------------------------+---------------+--------------+---------------------+---------+---------+\r\n| job-000000005A54818500004A87000D3701 | ls_NB_A_Hiseq |   \u001b[94mwaiting\u001b[0m    | 2018-01-18 10:57:55 | 0:24:58 |   None  |\r\n| job-000000005A54818500004A87000D2C35 | ls_NB_A_Hiseq |   \u001b[92mfinished\u001b[0m   | 2018-01-18 10:17:36 | 0:05:24 | 0:00:37 |\r\n| job-000000005A54818500004A8700017D16 | ls_NB_A_Hiseq | \u001b[92mfinished\u001b[0m (D) | 2018-01-10 17:00:01 | 0:06:19 | 0:00:36 |\r\n+--------------------------------------+---------------+--------------+---------------------+---------+---------+\r\n"
+    ],
+    [
+      0.03991,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.1e-05,
+      "\u001b[K"
+    ],
+    [
+      1.7e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      5.7e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 查看任务15指定作业的日志信息"
+    ],
+    [
+      0.690582,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task show -p BYHKTW00320170-test -id 15 -jobs"
+    ],
+    [
+      0.629918,
+      "\u001b[40Ddebug -p BYHKTW00320170-test -id 15 -no-cache"
+    ],
+    [
+      1.243881,
+      "\u001b[9D         \u001b[9D"
+    ],
+    [
+      1.451246,
+      "-"
+    ],
+    [
+      0.333512,
+      "j"
+    ],
+    [
+      0.090319,
+      "o"
+    ],
+    [
+      0.094361,
+      "b"
+    ],
+    [
+      0.229696,
+      " "
+    ],
+    [
+      0.217371,
+      "job-000000005A54818500004A87000D2C35"
+    ],
+    [
+      0.8731,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00051,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.525627,
+      "\u001b[94mTask id: 15\u001b[0m\r\n\u001b[94mJob id: job-000000005A54818500004A87000D2C35\u001b[0m\r\n"
+    ],
+    [
+      4.2e-05,
+      "stdout: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stdout.job-000000005A54818500004A87000D2C35.ls_NB_A_Hiseq.0\r\n\u001b[92m[2018-01-18 10:23:05] MountOSSSuccess, InputMapping: [{'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_10_22_21/app_worker_token-000000005A54818500004A87000D2DA7_1516242180.94/mounts/volume_0/ls_NB_A_Hiseq.sh'}, {'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_10_22_21/app_worker_token-000000005A54818500004A87000D2DA7_1516242180.94/mounts/volume_1/NB_A.line_stat.txt.gz'}]\r\n[2018-01-18 10:23:05] PrepareEnvSuccess\r\n[2018-01-18 10:23:37] StartApp\r\n*************** STDOUT ***************\r\n\r\n/home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n[2018-01-18 10:23:37] \r\n************"
+    ],
+    [
+      3e-05,
+      "***** END *****************\r\n\r\n\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      2.4e-05,
+      "stderr: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stderr.job-000000005A54818500004A87000D2C35.ls_NB_A_Hiseq.0\r\n\u001b[93m+ ls /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\r\n"
+    ],
+    [
+      1.4e-05,
+      "\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.156546,
+      "\u001b[91mHTTP Status: 404, Code: InvalidResource.NotFound, RequestID: 5B07CAA0-C77D-49B0-8AE0-FCFD9E03D2D7, Message: Specified resource is not found..\u001b[0m\r\n"
+    ],
+    [
+      0.147434,
+      "\u001b[91mHTTP Status: 404, Code: InvalidResource.NotFound, RequestID: 4524FC3B-17A4-4C86-A800-789D0FCECE1D, Message: Specified resource is not found..\u001b[0m\r\n"
+    ],
+    [
+      0.044389,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      3.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 由于作业job-000000005A54818500004A87000D2C35在阿里上已经被清除，所以某些信息查询不到，出现404错误属于正常现象"
+    ],
+    [
+      0.670824,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.00018,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.470231,
+      "# 查看任务15的日志信息以及bcs作业的json描述"
+    ],
+    [
+      0.93489,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      5.9e-05,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.1e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task debug -p BYHKTW00320170-test -id 15 -job job-000000005A54818500004A87000D2C35"
+    ],
+    [
+      1.764742,
+      "\u001b[36D                                    \u001b[36D"
+    ],
+    [
+      1.382515,
+      "\b\b\b\b\b    \b\b\b\b"
+    ],
+    [
+      0.464654,
+      "-"
+    ],
+    [
+      0.310898,
+      "j"
+    ],
+    [
+      0.167309,
+      "s"
+    ],
+    [
+      0.066526,
+      "o"
+    ],
+    [
+      0.118555,
+      "n"
+    ],
+    [
+      1.377142,
+      " "
+    ],
+    [
+      0.614588,
+      "|"
+    ],
+    [
+      0.271739,
+      "l"
+    ],
+    [
+      0.119238,
+      "e"
+    ],
+    [
+      0.187405,
+      "s"
+    ],
+    [
+      0.14976,
+      "s"
+    ],
+    [
+      0.633444,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      4.9e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.001919,
+      "\u001b[?1049h\u001b[?1h\u001b=\r"
+    ],
+    [
+      0.800132,
+      "\u001b[94mTask id: 15\u001b[0m\u001b[m"
+    ],
+    [
+      5.5e-05,
+      "\r\n"
+    ],
+    [
+      0.000116,
+      "\u001b[94mJob id: job-000000005A54818500004A87000D3701\u001b[0m\u001b[m"
+    ],
+    [
+      0.000121,
+      "\r\n"
+    ],
+    [
+      6.1e-05,
+      "stdout: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stdout.job-000000005A54818500004A87000D3701.ls_NB_A_Hiseq.0\u001b[m"
+    ],
+    [
+      0.000201,
+      "\r\n"
+    ],
+    [
+      2.4e-05,
+      "\u001b[92m[2018-01-18 11:03:10] MountOSSSuccess, InputMapping: [{'Source': u'oss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz', 'WriteSupport': False, 'Desti\u001b[m \b\u001b[92mnation': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_11_02_27/app_worker_token-000000005A54818500004A87000D3873_1516244586.08/mounts/volume_1/NB_A.line_stat.txt.gz'}, {'S\u001b[m \b\u001b[92mource': u'oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh', 'WriteSupport': False, 'Destination': u'/root/batch_compute_agent_loader/bc_agent_2018_01_18_\u001b[m \b\u001b[92m11_02_27/app_worker_token-000000005A54818500004A87000D3873_1516244586.08/mounts/volume_0/ls_NB_A_Hiseq.sh'}]\u001b[m"
+    ],
+    [
+      1.8e-05,
+      "\r\n"
+    ],
+    [
+      3.4e-05,
+      "[2018-01-18 11:03:10] PrepareEnvSuccess\u001b[m"
+    ],
+    [
+      1.9e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "[2018-01-18 11:03:42] StartApp\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      2.6e-05,
+      "*************** STDOUT ****"
+    ],
+    [
+      0.000213,
+      "***********\u001b[m"
+    ],
+    [
+      0.000193,
+      "\r\n"
+    ],
+    [
+      1.9e-05,
+      "\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.8e-05,
+      "/home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "[2018-01-18 11:03:42] \u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "***************** END *****************\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "\u001b[0m\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.8e-05,
+      "--------------------------------------------------------------------------------\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.8e-05,
+      "stderr: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/stderr.job-000000005A54818500004A87000D3701.ls_NB_A_Hiseq.0\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "\u001b[93m+ ls /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "\u001b[0m\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      2.1e-05,
+      "--------------------------------------------------------------------------------\u001b[m"
+    ],
+    [
+      4.2e-05,
+      "\r\n{\u001b[m"
+    ],
+    [
+      0.000238,
+      "\r\n    \"DAG\": {\u001b[m\r\n        \"Dependencies\": {}, \u001b[m\r\n        \"Tasks\": {\u001b[m\r\n            \"ls_NB_A_Hiseq\": {\u001b[m\r\n                \"WriteSupport\": true, \u001b[m\r\n                \"InstanceCount\": 1, \u001b[m\r\n                \"LogMapping\": {}, \u001b[m\r\n                \"AutoCluster\": {\u001b[m\r\n                    \"UserData\": {}, \u001b[m\r\n                    \"ResourceType\": \"Spot\", \u001b[m\r\n                    \"ReserveOnFail\": false, \u001b[m"
+    ],
+    [
+      1.5e-05,
+      "\r\n                    \"ImageId\": \"img-ubuntu\", \u001b[m"
+    ],
+    [
+      0.000547,
+      "\r\n"
+    ],
+    [
+      3.5e-05,
+      "                    \"SpotPriceLimit\": 0.1368, \u001b[m"
+    ],
+    [
+      2.2e-05,
+      "\r\n"
+    ],
+    [
+      2e-05,
+      "                    \"SpotStrategy\": \"\", \u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "                    \"ECSImageId\": \"\", \u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "                    \"Configs\": {\u001b[m"
+    ],
+    [
+      1.7e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "                        \"Mounts\": {\u001b[m"
+    ],
+    [
+      2.2e-05,
+      "\r\n"
+    ],
+    [
+      1.7e-05,
+      "                            \"CacheTotalSize\": 536870912, \u001b[m"
+    ],
+    [
+      3.8e-05,
+      "\r\n                            \"Locale\": \"\", \u001b[m\r\n                            \"Lock\": false, \u001b[m\r\n"
+    ],
+    [
+      1.2e-05,
+      "                            \"OSS\": {\u001b[m\r\n                                \"AccessKeySecret\": \"\", \u001b[m\r\n:\u001b[K"
+    ],
+    [
+      1.982908,
+      "\r\u001b[K"
+    ],
+    [
+      0.000464,
+      "                                \"SecurityToken\": \"\", \u001b[m\r\n                                \"AccessKeyId\": \"\"\u001b[m\r\n                            }, \u001b[m\r\n                            \"CacheBlockSize\": 262144, \u001b[m\r\n                            \"CacheSupport\": true, \u001b[m\r\n                            \"NAS\": {\u001b[m\r\n                                \"AccessGroup\": [], \u001b[m\r\n                                \"FileSystem\": []\u001b[m\r\n                            }, \u001b[m\r\n                            \"Entries\": []\u001b[m\r\n                        }, \u001b[m\r\n                        \"Disks\": {\u001b[m\r\n                            \"SystemDisk\": {\u001b[m\r\n                                \"Size\": 40\u001b[m\r\n                            }, \u001b[m\r\n                            \"DataDisk\": {\u001b[m\r\n                                \"Size\": 0\u001b[m\r\n                            }\u001b[m\r\n                        }, \u001b[m\r\n                        \"Networks\": {\u001b[m\r\n                            \"VPC\": {\u001b[m\r\n                                \"OppositeRegionId\": \"\", \u001b[m\r\n                          "
+    ],
+    [
+      1.9e-05,
+      "      \"OppositeInterf"
+    ],
+    [
+      0.000352,
+      "aceId\": \"\", \u001b[m\r\n                                \"OppositeAccessPointId\": \"\", \u001b[m\r\n                                \"OppositeRouterId\": \"\", \u001b[m\r\n                                \"CidrBlock\": \"\", \u001b[m\r\n                                \"ExpressConnectSpec\": \"\", \u001b[m\r\n                                \"OppositeRouterType\": \"\"\u001b[m\r\n                            }, \u001b[m\r\n                            \"Classic\": {\u001b[m\r\n                                \"AllowSecurityGroup\": [], \u001b[m\r\n                                \"AllowIpAddressEgress\": [], \u001b[m\r\n                                \"AllowIpAddress\": [], \u001b[m\r\n                                \"AllowSecurityGroupEgress\": []\u001b[m\r\n                            }\u001b[m\r\n                        }\u001b[m\r\n                    }, \u001b[m\r\n                    \"InstanceType\": \"ecs.sn1.medium\"\u001b[m\r\n                }, \u001b[m\r\n"
+    ],
+    [
+      0.000113,
+      "                \"ClusterId\": \"\", \u001b[m\r\n                \"Parameters\": {\u001b[m\r\n                    \"Command\": {\u001b[m\r\n                        \"EnvVars\": {\u001b[m\r\n                            \"BATCH_COMPUTE_DOCKER_IMAGE\": \"localhost:5000/diamond:v0.9.13-s\", \u001b[m\r\n:\u001b[K"
+    ],
+    [
+      0.16043,
+      "\r\u001b[K                            \"BATCH_COMPUTE_DOCKER_REGISTRY_OSS_PATH\": \"oss://igenecode-bcs/docker-images/\"\u001b[m\r\n                        }, \u001b[m\r\n                        \"CommandLine\": \"sh /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh\", \u001b[m\r\n                        \"PackagePath\": \"\"\u001b[m\r\n                    }, \u001b[m\r\n                    \"InputMappingConfig\": {\u001b[m\r\n                        \"Locale\": \"GBK\", \u001b[m\r\n                        \"Lock\": false\u001b[m\r\n                    }, \u001b[m\r\n                    \"StdoutRedirectPath\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/\", \u001b[m\r\n                    \"StderrRedirectPath\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/\"\u001b[m\r\n                }, \u001b[m\r\n                \"OutputMapping\": {}, \u001b[m\r\n                \"MaxRetryCount\": 0, \u001b[m\r\n                \"Timeout\": 259200, \u001b[m\r\n                \"Mounts\": {\u001b[m\r\n                    \"CacheTotalSize\": 536870912, \u001b[m\r\n                    \"Locale\": \"\", \u001b[m\r\n  "
+    ],
+    [
+      4.4e-05,
+      "                  \"Lock\": false, \u001b[m\r\n                    \"OSS\": {\u001b[m\r\n                        \"AccessKeySecret\": \"\", \u001b[m\r\n                        \"SecurityToken\": \"\", \u001b[m\r\n                        \"AccessKeyId\": \"\"\u001b[m\r\n                    }, \u001b[m\r\n                    \"CacheBlockSize\": 262144, \u001b[m\r\n                    \"CacheSupport\": true, \u001b[m\r\n                    \"NAS\": {\u001b[m\r\n                        \"AccessGroup\": [], \u001b[m\r\n                        \"FileSystem\": []\u001b[m\r\n                    }, \u001b[m\r\n                    \"Entries\": [\u001b[m\r\n                        {\u001b[m\r\n                            \"Source\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\", \u001b[m\r\n                            \"WriteSupport\": false, \u001b[m\r\n                            \"Destination\": \"/home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\"\u001b[m\r\n                        }, \u001b[m\r\n                        {\u001b[m\r\n                            \"Source\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/P"
+    ],
+    [
+      2.5e-05,
+      "ack/ls_NB_A_Hiseq.sh\", \u001b[m\r\n                            \"WriteSupport\": false, \u001b[m\r\n                            \"Destination\": \"/home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh\"\u001b[m\r\n                        }\u001b[m\r\n                    ]\u001b[m\r\n                }, \u001b[m\r\n                \"InputMapping\": {}\u001b[m\r\n:\u001b[K"
+    ],
+    [
+      0.680269,
+      "\r\u001b[K\u001b[H\u001bM                            \"BATCH_COMPUTE_DOCKER_IMAGE\": \"localhost:5000/diamond:v0.9.13-s\", \u001b[m\r\n\u001b[H\u001bM                        \"EnvVars\": {\u001b[m\r\n\u001b[H\u001bM                    \"Command\": {\u001b[m\r\n\u001b[H\u001bM                \"Parameters\": {\u001b[m\r\n\u001b[H\u001bM                \"ClusterId\": \"\", \u001b[m\r\n\u001b[H\u001bM                }, \u001b[m\r\n\u001b[H\u001bM                    \"InstanceType\": \"ecs.sn1.medium\"\u001b[m\r\n\u001b[H\u001bM                    }, \u001b[m\r\n\u001b[H\u001bM                        }\u001b[m\r\n\u001b[H\u001bM                            }\u001b[m\r\n\u001b[H\u001bM                                \"AllowSecurityGroupEgress\": []\u001b[m\r\n\u001b[H\u001bM                                \"AllowIpAddress\": [], \u001b[m\r\n\u001b[H\u001bM                                \"AllowIpAddressEgress\": [], \u001b[m\r\n\u001b[H\u001bM                                \"AllowSecurityGroup\": [], \u001b[m\r\n\u001b[H\u001bM                            \"Classic\": {\u001b[m\r\n\u001b[H\u001bM                            }, \u001b[m\r\n\u001b[H\u001bM                                \"OppositeRouterType\": \"\"\u001b[m\r\n\u001b[H\u001bM                                \"ExpressConnectSpec\": \"\", \u001b[m\r\n\u001b[H\u001bM                                \"CidrBlock"
+    ],
+    [
+      3.1e-05,
+      "\": \"\", \u001b[m\r\n\u001b[H\u001bM                                \"OppositeRouterId\": \"\", \u001b[m\r\n\u001b[H\u001bM                                \"OppositeAccessPointId\": \"\", \u001b[m\r\n\u001b[H\u001bM                                \"OppositeInterfaceId\": \"\", \u001b[m\r\n\u001b[H\u001bM                                \"OppositeRegionId\": \"\", \u001b[m\r\n\u001b[H\u001bM                            \"VPC\": {\u001b[m\r\n\u001b[H\u001bM                        \"Networks\": {\u001b[m\r\n\u001b[H\u001bM                        }, \u001b[m\r\n\u001b[H\u001bM                            }\u001b[m\r\n\u001b[H\u001bM                                \"Size\": 0\u001b[m\r\n\u001b[H\u001bM                            \"DataDisk\": {\u001b[m\r\n\u001b[H\u001bM                            }, \u001b[m\r\n\u001b[H\u001bM                                \"Size\": 40\u001b[m\r\n\u001b[H\u001bM                            \"SystemDisk\": {\u001b[m\r\n\u001b[H\u001bM                        \"Disks\": {\u001b[m\r\n\u001b[H\u001bM                        }, \u001b[m\r\n\u001b[H\u001bM                            \"Entries\": []\u001b[m\r\n\u001b[H\u001bM                            }, \u001b[m\r\n\u001b[H\u001bM                                \"FileSystem\": []\u001b[m\r\n\u001b[H\u001bM                                \"AccessGroup\": [], \u001b[m\r\n\u001b[H\u001bM                          "
+    ],
+    [
+      2.3e-05,
+      "  \"NAS\": {\u001b[m\r\n\u001b[H\u001bM                            \"CacheSupport\": true, \u001b[m\r\n\u001b[H\u001bM                            \"CacheBlockSize\": 262144, \u001b[m\r\n\u001b[H\u001bM                            }, \u001b[m\r\n\u001b[H\u001bM                                \"AccessKeyId\": \"\"\u001b[m\r\n\u001b[H\u001bM                                \"SecurityToken\": \"\", \u001b[m\r\n\u001b[45;1H\r\u001b[K:\u001b[K"
+    ],
+    [
+      0.929193,
+      "\r\u001b[K"
+    ],
+    [
+      0.000297,
+      "                            \"BATCH_COMPUTE_DOCKER_REGISTRY_OSS_PATH\": \"oss://igenecode-bcs/docker-images/\"\u001b[m\r\n                        }, \u001b[m\r\n                        \"CommandLine\": \"sh /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh\", \u001b[m\r\n                        \"PackagePath\": \"\"\u001b[m\r\n                    }, \u001b[m\r\n                    \"InputMappingConfig\": {\u001b[m\r\n                        \"Locale\": \"GBK\", \u001b[m\r\n                        \"Lock\": false\u001b[m\r\n                    }, \u001b[m\r\n                    \"StdoutRedirectPath\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/\", \u001b[m\r\n                    \"StderrRedirectPath\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq_log/\"\u001b[m\r\n                }, \u001b[m\r\n                \"OutputMapping\": {}, \u001b[m\r\n                \"MaxRetryCount\": 0, \u001b[m\r\n                \"Timeout\": 259200, \u001b[m\r\n                \"Mounts\": {\u001b[m\r\n                    \"CacheTotalSize\": 536870912, \u001b[m\r\n                    \"Locale\": \"\", \u001b[m\r\n      "
+    ],
+    [
+      3.2e-05,
+      "              \"Lo"
+    ],
+    [
+      0.000408,
+      "ck\": false, \u001b[m\r\n                    \"OSS\": {\u001b[m\r\n                        \"AccessKeySecret\": \"\", \u001b[m\r\n                        \"SecurityToken\": \"\", \u001b[m\r\n"
+    ],
+    [
+      3.4e-05,
+      "                        \"AccessKeyId\": \"\"\u001b[m\r\n                    }, \u001b[m\r\n                    \"CacheBlockSize\": 262144, \u001b[m\r\n                    \"CacheSupport\": true, \u001b[m\r\n                    \"NAS\": {\u001b[m\r\n                        \"AccessGroup\": [], \u001b[m\r\n                        \"FileSystem\": []\u001b[m\r\n"
+    ],
+    [
+      2.1e-05,
+      "                    }, \u001b[m\r\n                    \"Entries\": [\u001b[m\r\n                        {\u001b[m\r\n                            \"Source\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\", \u001b[m\r\n                            \"WriteSupport\": false, \u001b[m\r\n                            \"Destination\": \"/home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz\"\u001b[m\r\n                        }, \u001b[m\r\n"
+    ],
+    [
+      2.3e-05,
+      "                        {\u001b[m\r\n                            \"Source\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\", \u001b[m\r\n            "
+    ],
+    [
+      9.1e-05,
+      "                \"WriteSupport\": false, \u001b[m\r\n                            \"Destination\": \"/home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh\"\u001b[m\r\n"
+    ],
+    [
+      3.1e-05,
+      "                        }\u001b[m\r\n                    ]\u001b[m\r\n                }, \u001b[m\r\n                \"InputMapping\": {}\u001b[m\r\n:\u001b[K"
+    ],
+    [
+      0.493439,
+      "\r\u001b[K"
+    ],
+    [
+      0.000161,
+      "            }\u001b[m\r\n        }\u001b[m\r\n    }, \u001b[m\r\n    \"Name\": \"BYHKTW00320170-test-ls_NB_A_Hiseq\", \u001b[m\r\n    \"Notification\": {\u001b[m\r\n        \"Topic\": {\u001b[m\r\n            \"Endpoint\": \"\", \u001b[m\r\n            \"Events\": [], \u001b[m\r\n            \"Name\": \"\"\u001b[m\r\n        }\u001b[m\r\n    }, \u001b[m\r\n    \"AutoRelease\": false, \u001b[m\r\n    \"Priority\": 100, \u001b[m\r\n    \"JobFailOnInstanceFail\": true, \u001b[m\r\n    \"Type\": \"DAG\", \u001b[m\r\n    \"Description\": \"oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\"\u001b[m\r\n}\u001b[m\r\n"
+    ],
+    [
+      6.2e-05,
+      "\u001b[3m(END)\u001b[23m\u001b[K"
+    ],
+    [
+      1.20084,
+      "\r\u001b[K\u001b[?1l\u001b>\u001b[?1049l"
+    ],
+    [
+      0.000419,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      4.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000191,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.435636,
+      "# 查看任务2的日志信息"
+    ],
+    [
+      0.579248,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000167,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap task debug -p BYHKTW00320170-test -id 15 -json |less"
+    ],
+    [
+      1.461191,
+      "\b\b\b\b    \b\b\b\b"
+    ],
+    [
+      0.455673,
+      "\b\b\b\b\b\b\b       \b\b\b\b\b\b\b"
+    ],
+    [
+      0.65288,
+      "\b"
+    ],
+    [
+      0.228533,
+      "\b \b"
+    ],
+    [
+      0.514046,
+      "\b \b"
+    ],
+    [
+      0.273216,
+      "2"
+    ],
+    [
+      1.145558,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.516928,
+      "\u001b[94mTask id: 2\u001b[0m\r\n\u001b[94mJob id: job-000000005A54818500004A8700018132\u001b[0m\r\n"
+    ],
+    [
+      0.058936,
+      "\u001b[93mproject/BYHKTW00320170-test/shell/Filter/cat_wc_log/stdout.job-000000005A54818500004A8700018132.cat_wc.0 not found.\u001b[0m\r\n"
+    ],
+    [
+      3.8e-05,
+      "stdout: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc_log/stdout.job-000000005A54818500004A8700018132.cat_wc.0\r\n\u001b[92m\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.00607,
+      "\u001b[93mproject/BYHKTW00320170-test/shell/Filter/cat_wc_log/stderr.job-000000005A54818500004A8700018132.cat_wc.0 not found.\u001b[0m\r\nstderr: oss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc_log/stderr.job-000000005A54818500004A8700018132.cat_wc.0\r\n"
+    ],
+    [
+      2.8e-05,
+      "\u001b[93m\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.149734,
+      "\u001b[91mkInvalidArgument:call 10.153.175.191:55483 packet_id:305567690 CreateCluster::ClusterService failure: kNotSupported:DiskType:DiskType (cloud_efficiency) is not supported by this InstanceType (bcs.a2.large). (err:1064) TraceInfo:c_start=1515575718265993,c_write=1515575718266051,s_recv=0,s_processstart=0,s_processend=0,s_respond=0,c_recv=1515575718281945,c_end=1515575718281968\u001b[0m\r\n--------------------------------------------------------------------------------\r\n"
+    ],
+    [
+      0.040983,
+      "\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      2.6e-05,
+      "\u001b[K"
+    ],
+    [
+      3.4e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      5e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 错误提示bcs.a2.large实例不支持cloud_efficiency磁盘类型"
+    ],
+    [
+      0.82058,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[3m%\u001b[23m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[23m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "title": "snap task debug",
+  "version": 1,
+  "duration": 101.957412
+}

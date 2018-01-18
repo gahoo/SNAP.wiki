@@ -90,3 +90,46 @@ snap task show -p BYHKTW00320170-test -id 2 -script
 # 查看任务的所有信息
 snap task show -p BYHKTW00320170-test -id 2 -script -depends -mappings -jobs -instance
 ```
+
+## debug
+查看符合要求的任务日志等可以帮助debug的信息，如stdout、stderr、bcs结果与错误信息。当stdout或stderr文件太大时，只会输出文件末尾的信息。有以下参数可用：
+- json：显示bcs作业的json描述
+- job：当一个任务跑了多个作业时，默认只显示最后一个作业的结果。该参数通过指定作业ID来显示对应作业的结果。
+- no-cache：为节约带宽提高速度，默认会将查询过的作业日志缓存在本地。当任务还未运行结束时，有可能获取到的不是最新的日志。通过指定该参数可以强制刷新本地的缓存。
+
+[![asciicast](https://asciinema.org/a/a77qeseLD8Re5CQIrJarK1n9r.png)](https://asciinema.org/a/a77qeseLD8Re5CQIrJarK1n9r)
+
+```bash
+# 查看任务15的作业信息以及脚本内容
+snap task show -p BYHKTW00320170-test -id 15 -jobs -script
+
+# 查看任务15的日志信息
+snap task debug -p BYHKTW00320170-test -id 15
+
+# 刷新任务15的日志信息
+snap task debug -p BYHKTW00320170-test -id 15 -no-cache
+
+# 查看任务15指定作业的日志信息
+snap task debug -p BYHKTW00320170-test -id 15 -job job-000000005A54818500004A87000D2C35
+# 由于作业job-000000005A54818500004A87000D2C35在阿里上已经被清除，所以某些信息查询不到，出现404错误属于正常现象
+
+# 查看任务15的日志信息以及bcs作业的json描述
+snap task debug -p BYHKTW00320170-test -id 15 -json|less
+
+# 查看任务2的日志信息
+snap task debug -p BYHKTW00320170-test -id 2
+# 错误提示bcs.a2.large实例不支持cloud_efficiency磁盘类型
+```
+
+## update
+修改任务的信息。可以修改的内容包括：
+- instance：实例类型
+- cpu：CPU核数
+- mem：内存大小
+- disk_type：磁盘类型
+- disk_size：磁盘大小，单位是G
+- state：任务状态，不建议直接修改。仅测试时使用
+- mappings：映射关系的增删改
+
+```bash
+```
