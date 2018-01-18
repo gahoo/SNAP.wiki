@@ -142,8 +142,7 @@ snap bcs clean -p BYHKTW00320170-test -all_files
 [![asciicast](https://asciinema.org/a/obum0fuQO2a13jcwvF3HebODm.png)](https://asciinema.org/a/obum0fuQO2a13jcwvF3HebODm)
 
 ```bash
-# 对账
-# 默认以模块级别统计
+# 对账，同时默认以模块级别统计成本
 snap bcs cost -p BYHKTW00320170-test -bill ~/costs/
 
 # 改为按App级别统计成本
