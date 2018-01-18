@@ -131,5 +131,30 @@ snap task debug -p BYHKTW00320170-test -id 2
 - state：任务状态，不建议直接修改。仅测试时使用
 - mappings：映射关系的增删改
 
+[![asciicast](https://asciinema.org/a/sDhKrZ7Q8dRVWrgavA2ihrByF.png)](https://asciinema.org/a/sDhKrZ7Q8dRVWrgavA2ihrByF)
+
 ```bash
+# 修改实例类型
+snap task update -p BYHKTW00320170-test -id 2 -instance bcs.a2.xlarge
+
+# 修改CPU和内存
+snap task update -p BYHKTW00320170-test -id 2 -cpu 2 -mem 0.5
+
+# 清除磁盘类型的设置，修改磁盘占用为10G
+snap task update -p BYHKTW00320170-test -id 2 -disk_type None -disk_size 10
+
+# 修改任务状态，除了调试不建议使用
+# snap task update -p BYHKTW00320170-test -id 2 -state finished
+
+# 修改映射关系，支持同时处理多个，空格隔开
+# 格式为mapping_id,name,source,destination,is_write,is_immediate
+
+# 增加映射关系，不加mapping_id即添加
+snap task update -p BYHKTW00320170-test -id 2 -mappings ,test,/home/lijiaping/snap_test/result/process/Filter/test,oss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/test,True,True
+
+# 修改映射关系，需要指定mapping_id
+snap task update -p BYHKTW00320170-test -id 2 -mappings 54,new,/home/lijiaping/snap_test/result/process/Filter/test,oss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/test,True,False
+
+# 删除映射关系，需要指定mapping_id，然后name、source、destination中的任意一个为空
+snap task update -p BYHKTW00320170-test -id 2 -mappings 54,,,,,
 ```
