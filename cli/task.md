@@ -158,3 +158,76 @@ snap task update -p BYHKTW00320170-test -id 2 -mappings 54,new,/home/lijiaping/s
 # 删除映射关系，需要指定mapping_id，然后name、source、destination中的任意一个为空
 snap task update -p BYHKTW00320170-test -id 2 -mappings 54,,,,,
 ```
+
+## 任务操作
+`restart`、`retry`、`redo`、`stop`、`clean`、`submit`操作逻辑是相同的，都是对符合要求的任务执行相应的操作。当批量操作时，可以用`-yes`参数自动确认。
+
+```bash
+# 查看失败的任务
+snap task list -p BYHKTW00320170-test -status failed
+# 失败后会自动重试，3次失败就停止重试，需要人工干预
+
+# 查看任务2失败的原因
+snap task debug -p BYHKTW00320170-test -id 2
+# bcs.a2.large实例不支持cloud_efficiency磁盘类型
+
+# 修改磁盘类型，使用默认设置
+snap task update -p BYHKTW00320170-test -id 2 -disk_type None
+
+# 重试修正设置后的任务
+snap task retry -p BYHKTW00320170-test -id 2
+snap task list -p BYHKTW00320170-test -id 2
+
+# 停止任务2的执行
+snap task stop -p BYHKTW00320170-test -id 2
+snap task list -p BYHKTW00320170-test -id 2
+
+# 重启任务2的执行
+snap task restart -p BYHKTW00320170-test -id 2
+snap task list -p BYHKTW00320170-test -id 2
+
+
+# 重做已完成的任务
+# 查看任务11的依赖关系
+snap task show -p BYHKTW00320170-test -id 11 -depends
+# 重新执行已完成的任务11
+snap task redo -p BYHKTW00320170-test -id 11
+# 依赖于任务11的任务15状态变为pending，即依赖关系链会自动更新
+snap task show -p BYHKTW00320170-test -id 11 -depends
+
+# 清理模块Pack中stopped，finished，failed的任务及其相关文件
+snap task clean -p BYHKTW00320170-test -module Pack
+# 涉及多个任务时会列出id以供确认，可以加-yes参数自动确认
+# snap task clean -p BYHKTW00320170-test -module Pack -yes
+
+# 无视任务1的pending状态，直接提交
+# snap task submit -p BYHKTW00320170-test -id 1
+```
+
+## cyto
+以网络图展示所选任务间的依赖关系以及项目执行进度。执行命令后，在浏览器中输入相应的IP和端口号即可查看。
+- mode：节点代表什么，有module，app，task三个层级
+- layout：网络布局，可选项有cose, cose-bilkent, breadthfirst, dagre, klay, circle, random, grid, concentric等cytoscape.js支持的layout。默认为`breadthfirst`，app层级推荐`cose-bilkent`、`klay`。`cose-bilkent`针对有`compound`网络图有优化；`klay`是专为流程图设计的布局。
+- compound：是否将同属一个app的task，同属一个module的app分组展示。选项有all、module、app、none
+- size：将节点大小的映射，默认为运行时间，可选项还有cpu、内存、数据量。即elapsed, cpu, mem, data
+
+```bash
+snap task cyto -h
+# 显示整个项目的任务依赖关系与进度
+snap task cyto -proj BYHKTW00320170-test
+
+# 修改默认端口为8080
+snap task cyto -proj BYHKTW00320170-test -port 8080
+
+# 采用klay布局，以app层级展示整个项目的任务
+snap task cyto -proj BYHKTW00320170-test -mode app -layout klay
+
+# 节点不按模块分组
+snap task cyto -proj BYHKTW00320170-test -mode app -layout klay -compound none
+
+# 显示模块Pack的依赖关系，同时将节点大小映射为数据量
+snap task cyto -proj BYHKTW00320170-test -module Pack -size data
+
+# 显示与样品NB_A相关的任务依赖关系
+snap task cyto -proj BYHKTW00320170-test -shell NB_A
+```
