@@ -28,7 +28,7 @@ app:
       network: true
       port: []
       disk: 100m # 单位支持M/G
-      disk_type: system.cloud_ssd # 配置实例磁盘类型。格式为：磁盘类型(system/data).磁盘类型(cloud/cloud_ssd/cloud_efficiency/ephemeral/ephemeral_ssd)
+      disk_type: system.cloud_ssd # 配置实例磁盘类型。格式为：磁盘类型(system/data).磁盘类型(cloud/cloud_ssd/cloud_efficiency/ephemeral/ephemeral_ssd)。高IO的尽量采用cloud_ssd提高性能，数据量大于50G的可以考虑采用data类型。
   inputs: # 输入文件
     fq1: # 模板、parameter.conf、dependencies.yaml中标示该文件的名字
       hint: 'sample reads1' # Genedock配置
