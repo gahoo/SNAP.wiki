@@ -131,7 +131,7 @@ snap task debug -p BYHKTW00320170-test -id 2
 - state：任务状态，不建议直接修改。仅测试时使用
 - mappings：映射关系的增删改
 
-[![asciicast](https://asciinema.org/a/sDhKrZ7Q8dRVWrgavA2ihrByF.png)](https://asciinema.org/a/sDhKrZ7Q8dRVWrgavA2ihrByF)
+[![asciicast](https://asciinema.org/a/qeHxWvMpMXnNVZNelJm0ptEqN.png)](https://asciinema.org/a/qeHxWvMpMXnNVZNelJm0ptEqN)
 
 ```bash
 # 修改实例类型
