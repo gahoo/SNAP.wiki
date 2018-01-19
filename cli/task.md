@@ -131,7 +131,7 @@ snap task debug -p BYHKTW00320170-test -id 2
 - state：任务状态，不建议直接修改。仅测试时使用
 - mappings：映射关系的增删改
 
-[![asciicast](https://asciinema.org/a/qeHxWvMpMXnNVZNelJm0ptEqN.png)](https://asciinema.org/a/qeHxWvMpMXnNVZNelJm0ptEqN)
+[![asciicast](https://asciinema.org/a/k0f9Jrz5smjJylbiqtN6e2JeG.png)](https://asciinema.org/a/k0f9Jrz5smjJylbiqtN6e2JeG)
 
 ```bash
 # 修改实例类型
@@ -211,7 +211,6 @@ snap task clean -p BYHKTW00320170-test -module Pack
 - compound：是否将同属一个app的task，同属一个module的app分组展示。选项有all、module、app、none
 - size：将节点大小的映射，默认为运行时间，可选项还有cpu、内存、数据量。即elapsed, cpu, mem, data
 
-![cyto.all](cyto.all.png)
 ```bash
 snap task cyto -h
 # 显示整个项目的任务依赖关系与进度
@@ -220,23 +219,24 @@ snap task cyto -proj BYHKTW00320170-test
 # 修改默认端口为8080
 snap task cyto -proj BYHKTW00320170-test -port 8080
 ```
-![cyto.app.klay](cyto.app.klay.png)
+![cyto.all](cyto.all.png)
 ```bash
 # 采用klay布局，以app层级展示整个项目的任务
 snap task cyto -proj BYHKTW00320170-test -mode app -layout klay
 ```
-![cyto.app.klay.no-compound](cyto.app.klay.no-compound.png)
+![cyto.app.klay](cyto.app.klay.png)
 ```bash
 # 节点不按模块分组
 snap task cyto -proj BYHKTW00320170-test -mode app -layout klay -compound none
 ```
-![cyto.Pack.data](cyto.Pack.data.png)
+![cyto.app.klay.no-compound](cyto.app.klay.no-compound.png)
 ```bash
 # 显示模块Pack的依赖关系，同时将节点大小映射为数据量
 snap task cyto -proj BYHKTW00320170-test -module Pack -size data
 ```
-![cyto.shell.NB_A](cyto.shell.NB_A.png)
+![cyto.Pack.data](cyto.Pack.data.png)
 ```bash
 # 显示与样品NB_A相关的任务依赖关系
 snap task cyto -proj BYHKTW00320170-test -shell NB_A
 ```
+![cyto.shell.NB_A](cyto.shell.NB_A.png)
