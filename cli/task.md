@@ -162,16 +162,21 @@ snap task update -p BYHKTW00320170-test -id 2 -mappings 54,,,,,
 ## 任务操作
 `restart`、`retry`、`redo`、`stop`、`clean`、`submit`操作逻辑是相同的，都是对符合要求的任务执行相应的操作。当批量操作时，可以用`-yes`参数自动确认。
 
+[![asciicast](https://asciinema.org/a/VXZ1sHW15LlTNutqhOHjqDtmN.png)](https://asciinema.org/a/VXZ1sHW15LlTNutqhOHjqDtmN)
+
 ```bash
 # 查看失败的任务
 snap task list -p BYHKTW00320170-test -status failed
-# 失败后会自动重试，3次失败就停止重试，需要人工干预
+# 失败后会自动重试，但3次失败就停止重试，需要人工干预
 
 # 查看任务2失败的原因
 snap task debug -p BYHKTW00320170-test -id 2
 # bcs.a2.large实例不支持cloud_efficiency磁盘类型
 
-# 修改磁盘类型，使用默认设置
+# 查看任务2详细信息
+snap task show -p BYHKTW00320170-test -id 2 -jobs
+
+# 修改磁盘类型，改用默认设置
 snap task update -p BYHKTW00320170-test -id 2 -disk_type None
 
 # 重试修正设置后的任务
@@ -197,11 +202,13 @@ snap task show -p BYHKTW00320170-test -id 11 -depends
 
 # 清理模块Pack中stopped，finished，failed的任务及其相关文件
 snap task clean -p BYHKTW00320170-test -module Pack
-# 涉及多个任务时会列出id以供确认，可以加-yes参数自动确认
+# 涉及多个任务时会列出id以供确认
+snap task list -p BYHKTW00320170-test -id 12 13 14 16 17 18
+# 加-yes参数可以自动确认
 # snap task clean -p BYHKTW00320170-test -module Pack -yes
 
-# 无视任务1的pending状态，直接提交
-# snap task submit -p BYHKTW00320170-test -id 1
+# 无视任务15的pending状态，直接提交
+# snap task submit -p BYHKTW00320170-test -id 15
 ```
 
 ## cyto
