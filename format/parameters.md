@@ -60,3 +60,20 @@ Annotation:
   Split_fa:
     shell_num: 1..10 # 生成1到10的序列列表
 ```
+
+## 引用
+支持引用外部文件或内部已定义过的任意内容，以达到简化parameter.conf文件的效果。
+### 外部文件
+将外部指定`yaml`文件插入作为`parameter.conf`的一部分。
+```yaml
+Samples: !include samples.yaml
+```
+### 内部引用
+引用内部已经定义过的内容，实现一次定义多次使用。默认以`.`分隔key。
+```yaml
+CommonParameters:
+  ContactEmail: pm@igenecode.com
+OSS:
+  upload:
+    Email: !refer CommonParameters.ContactEmail
+```
