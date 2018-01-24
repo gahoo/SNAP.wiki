@@ -129,6 +129,8 @@ snap bcs cron -p BYHKTW00320170-test -delete
 ## clean
 项目执行完毕后，**务必清理**阿里云上的**临时文件**以及**失败的任务**。
 
+[![asciicast](https://asciinema.org/a/Q06lA9RnBCV6ru8A3ftcs82p4.png)](https://asciinema.org/a/Q06lA9RnBCV6ru8A3ftcs82p4)
+
 ```bash
 # 删除中间文件
 snap bcs clean -p BYHKTW00320170-test

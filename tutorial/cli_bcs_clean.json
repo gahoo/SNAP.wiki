@@ -1,0 +1,414 @@
+{
+  "env": {
+    "TERM": "xterm",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "duration": 29.849242,
+  "version": 1,
+  "title": "snap bcs clean",
+  "width": 181,
+  "stdout": [
+    [
+      0.04992,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000124,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.7e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s"
+    ],
+    [
+      0.09706,
+      "\bsn"
+    ],
+    [
+      0.085426,
+      "a"
+    ],
+    [
+      0.071636,
+      "p"
+    ],
+    [
+      0.12171,
+      " "
+    ],
+    [
+      0.214936,
+      "b"
+    ],
+    [
+      0.008343,
+      "c"
+    ],
+    [
+      0.114933,
+      "s"
+    ],
+    [
+      0.174177,
+      " "
+    ],
+    [
+      0.98268,
+      "c"
+    ],
+    [
+      0.135776,
+      "l"
+    ],
+    [
+      0.07967,
+      "e"
+    ],
+    [
+      0.113783,
+      "a"
+    ],
+    [
+      0.065747,
+      "n"
+    ],
+    [
+      0.109972,
+      " "
+    ],
+    [
+      0.735951,
+      "-"
+    ],
+    [
+      0.295213,
+      "h"
+    ],
+    [
+      0.264265,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      8.7e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.406419,
+      "usage: snap bcs clean [-h] -project PROJECT [-all_files]\r\n\r\nThis command will clean files and jobs on Aliyun BCS\r\n\r\noptional arguments:\r\n  -h, --help        show this help message and exit\r\n  -project PROJECT  ContractID or ProjectID you want to clean\r\n  -all_files        Delete all output files or just immediate files\r\n"
+    ],
+    [
+      0.021999,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      7.4e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      2.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 删除中间文件"
+    ],
+    [
+      0.622465,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.07319,
+      "s"
+    ],
+    [
+      0.134051,
+      "\bsn"
+    ],
+    [
+      0.074356,
+      "a"
+    ],
+    [
+      0.070666,
+      "p"
+    ],
+    [
+      0.135307,
+      " "
+    ],
+    [
+      0.849223,
+      "b"
+    ],
+    [
+      0.007919,
+      "c"
+    ],
+    [
+      0.21495,
+      "s"
+    ],
+    [
+      0.722307,
+      " "
+    ],
+    [
+      0.28702,
+      "c"
+    ],
+    [
+      0.134476,
+      "l"
+    ],
+    [
+      0.067889,
+      "e"
+    ],
+    [
+      0.08389,
+      "a"
+    ],
+    [
+      0.105509,
+      "n"
+    ],
+    [
+      0.111103,
+      " "
+    ],
+    [
+      0.248067,
+      "-"
+    ],
+    [
+      0.304323,
+      "p"
+    ],
+    [
+      0.120129,
+      " "
+    ],
+    [
+      2.0,
+      "BYHKTW00320170-test"
+    ],
+    [
+      0.649303,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.549016,
+      "9 files(0.0G) deleted.\r\n"
+    ],
+    [
+      0.064917,
+      "Task 1 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.01385,
+      "Task 2 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.012531,
+      "Task 3 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008825,
+      "Task 4 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008565,
+      "Task 5 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.03034,
+      "Task 6 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008741,
+      "Task 7 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008974,
+      "Task 8 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008942,
+      "Task 9 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.009297,
+      "Task 10 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.013381,
+      "Task 11 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008233,
+      "Task 12 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008546,
+      "Task 13 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008561,
+      "Task 14 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008431,
+      "Task 15 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008128,
+      "Task 16 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.008522,
+      "Task 17 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.009264,
+      "Task 18 updated: (aasm_state finished => cleaned)\r\n"
+    ],
+    [
+      0.000219,
+      "1 jobs deleted.\r\n"
+    ],
+    [
+      0.032889,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.9e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.5e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      3.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 删除所有文件"
+    ],
+    [
+      0.887039,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000188,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap bcs clean -p BYHKTW00320170-test"
+    ],
+    [
+      2.0,
+      " "
+    ],
+    [
+      0.457554,
+      "-"
+    ],
+    [
+      0.535251,
+      "a"
+    ],
+    [
+      0.15319,
+      "l"
+    ],
+    [
+      0.127991,
+      "l"
+    ],
+    [
+      0.336119,
+      "_"
+    ],
+    [
+      0.263457,
+      "f"
+    ],
+    [
+      0.092711,
+      "i"
+    ],
+    [
+      0.064216,
+      "j"
+    ],
+    [
+      0.674375,
+      "\b \b"
+    ],
+    [
+      0.246142,
+      "l"
+    ],
+    [
+      0.064141,
+      "e"
+    ],
+    [
+      0.153494,
+      "s"
+    ],
+    [
+      0.272252,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000319,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.486095,
+      "9 files(0.0G) deleted."
+    ],
+    [
+      0.000152,
+      "\r\n"
+    ],
+    [
+      0.006168,
+      "0 jobs deleted.\r\n"
+    ],
+    [
+      0.031157,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.3e-05,
+      "\u001b[K"
+    ],
+    [
+      0.00013,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      2.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "command": null,
+  "height": 46
+}
