@@ -1,0 +1,1674 @@
+{
+  "duration": 180.834738,
+  "height": 61,
+  "version": 1,
+  "env": {
+    "TERM": "xterm",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "stdout": [
+    [
+      0.053315,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      4.5e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.054974,
+      "s"
+    ],
+    [
+      0.12019,
+      "\bsn"
+    ],
+    [
+      0.104482,
+      "a"
+    ],
+    [
+      0.078967,
+      "p"
+    ],
+    [
+      0.209193,
+      " "
+    ],
+    [
+      0.191053,
+      "m"
+    ],
+    [
+      0.120842,
+      "a"
+    ],
+    [
+      0.104462,
+      "p"
+    ],
+    [
+      0.151842,
+      "p"
+    ],
+    [
+      0.102224,
+      "i"
+    ],
+    [
+      0.119523,
+      "n"
+    ],
+    [
+      0.072675,
+      "g"
+    ],
+    [
+      0.143404,
+      " "
+    ],
+    [
+      0.178585,
+      "l"
+    ],
+    [
+      0.081091,
+      "i"
+    ],
+    [
+      0.093304,
+      "s"
+    ],
+    [
+      0.16767,
+      "t"
+    ],
+    [
+      0.111605,
+      " "
+    ],
+    [
+      0.466492,
+      "-"
+    ],
+    [
+      0.254653,
+      "h"
+    ],
+    [
+      0.78073,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.986415,
+      "usage: snap mapping list [-h] -project PROJECT [-id [ID [ID ...]]]\r\n                         [-name NAME] [-source SOURCE]\r\n                         [-destination DESTINATION] [-is_write]\r\n                         [-is_not_write] [-is_immediate] [-is_not_immediate]\r\n                         [-is_required] [-is_not_required] [-yes]\r\n                         [-task [TASK [TASK ...]]] [-shell SHELL]\r\n                         [-status [STATUS [STATUS ...]]] [-app APP]\r\n                         [-module MODULE] [-size] [-fuzzy]\r\n                         [-sort {id,name,source,destination,size}]\r\n\r\nThis command will list mappings.\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -project PROJECT      ContractID or ProjectID\r\n  -id [ID [ID ...]]     Mapping id\r\n  -name NAME            Mapping name\r\n  -source SOURCE        Task with source mapping\r\n  -destination DESTINATION\r\n                        Task with destination mapping\r\n  -is_write             This is a writable mapping\r\n  "
+    ],
+    [
+      3.9e-05,
+      "-is_not_write         This is not a writable mapping"
+    ],
+    [
+      6.7e-05,
+      "\r\n  -is_immediate         This is a immediate mapping\r\n  -is_not_immediate     This is not a immediate mapping\r\n  -is_required          This is a required mapping\r\n  -is_not_required      This is not a required mapping\r\n  -yes                  Don't ask.\r\n  -task [TASK [TASK ...]]\r\n                        Task id\r\n  -shell SHELL          Task shell\r\n  -status [STATUS [STATUS ...]]\r\n                        Task status\r\n  -app APP              Task app\r\n  -module MODULE        Task module\r\n  -size                 Show size of mapping\r\n  -fuzzy                Fuzzy search source and destination\r\n  -sort {id,name,source,destination,size}\r\n                        Fuzzy search source and destination\r\n"
+    ],
+    [
+      0.066003,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.4e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出所有映射"
+    ],
+    [
+      0.810402,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -h"
+    ],
+    [
+      0.985481,
+      "\b \b"
+    ],
+    [
+      0.455295,
+      "p"
+    ],
+    [
+      0.193705,
+      " "
+    ],
+    [
+      0.294158,
+      "1"
+    ],
+    [
+      0.381386,
+      "70"
+    ],
+    [
+      0.813309,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000101,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name    | source                                                               | destination                                                                         | is_write | is_immediate | is_required |\r\n+----+------------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 7  |    fq1     | /home/lijiaping/BCS/samples/NB_A_1.fq                                | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\u001b[0m                        |  False   |    False     |     True    |\r\n| 5  |    fq2     | /home/lijiaping/BCS/samples/NB_A_2.fq                                | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/N"
+    ],
+    [
+      6.5e-05,
+      "B_A/NB_A_2.fq\u001b[0m                        |  False   |    False     |     True    |\r\n| 13 |    fq1     | /home/lijiaping/BCS/samples/NB_B_1.fq                                | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_1.fq\u001b[0m                        |  False   |    False     |     True    |\r\n| 12 |    fq2     | /home/lijiaping/BCS/samples/NB_B_2.fq                                | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_2.fq\u001b[0m                        |  False   |    False     |     True    |\r\n| 17 |    fq1     | /home/lijiaping/BCS/samples/NB_S1_1.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_1.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 16 |    fq2     | /home/lijiaping/BCS/samples/NB_S1_2.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_2.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 21 |    fq1     | /home/lijiap"
+    ],
+    [
+      4.3e-05,
+      "ing/BCS/samples/NB_S2_1.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_1.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 20 |    fq2     | /home/lijiaping/BCS/samples/NB_S2_2.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_2.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 8  |   R_LIB    | /usr/local/lib/R/site-libaray/                                       | \u001b[92moss://igenecode-bcs/library/R/3.4.0/\u001b[0m                                                |  False   |     True     |     True    |\r\n| 6  | PYTHON_LIB | /usr/local/lib/python2.7/                                            | \u001b[92moss://igenecode-bcs/library/python/2.7/\u001b[0m                                             |  False   |     True     |     True    |\r\n| 37 |  APP_PATH  | /home/lijiaping/BCS/Filter/cat/                                      | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/cat/\u001b[0m    "
+    ],
+    [
+      4.1e-05,
+      "                                    |  False   |    False     |     True    |\r\n| 2  |  APP_PATH  | /home/lijiaping/BCS/Filter/ls/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m                                         |  False   |    False     |     True    |\r\n| 9  |  APP_PATH  | /home/lijiaping/BCS/Filter/wc/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/wc/\u001b[0m                                         |  False   |    False     |     True    |\r\n| 41 |  APP_PATH  | /home/lijiaping/BCS/Pack/gzip/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Pack/gzip/\u001b[0m                                         |  False   |    False     |     True    |\r\n| 32 |    yaml    | /home/lijiaping/BCS/parameter.conf                                   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/database/BCS/parameter.conf\u001b[0m         |  False   |    False     |     True    |\r\n| 3  |  ls_file   | /home/lijiaping/s"
+    ],
+    [
+      3.9e-05,
+      "nap_test/result/process/Filter/LineSummary.xls      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/LineSummary.xls\u001b[0m      |  False   |     True     |     True    |\r\n| 38 | merge_stat | /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/LineSummary.xls\u001b[0m      |   True   |     True     |     True    |\r\n| 10 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m   |   True   |     True     |     True    |\r\n| 24 |  ls_file   | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 33 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/F"
+    ],
+    [
+      4.1e-05,
+      "ilter/NB_A.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 40 |    raw     | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 14 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m   |   True   |     True     |     True    |\r\n| 26 |  ls_file   | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 34 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 44 |    raw     | /home/lijiaping/snap_t"
+    ],
+    [
+      3.8e-05,
+      "est/result/process/Filter/NB_B.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 18 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 28 |  ls_file   | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 35 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 47 |    raw     | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter"
+    ],
+    [
+      3.9e-05,
+      "/NB_S1.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 22 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 30 |  ls_file   | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 36 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 50 |    raw     | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 42 |   gziped   | /home/lijiaping/snap_test/r"
+    ],
+    [
+      4.1e-05,
+      "esult/process/Pack/NB_A.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\u001b[0m  |   True   |     True     |     True    |\r\n| 53 |  ls_file   | /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\u001b[0m  |  False   |     True     |     True    |\r\n| 45 |   gziped   | /home/lijiaping/snap_test/result/process/Pack/NB_B.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_B.line_stat.txt.gz\u001b[0m  |   True   |     True     |     True    |\r\n| 55 |  ls_file   | /home/lijiaping/snap_test/result/process/Pack/NB_B.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_B.line_stat.txt.gz\u001b[0m  |  False   |     True     |     True    |\r\n| 48 |   gziped   | /home/lijiaping/snap_test/result/process/Pack/NB_S1.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S1."
+    ],
+    [
+      4e-05,
+      "line_stat.txt.gz\u001b[0m |   True   |     True     |     True    |\r\n| 57 |  ls_file   | /home/lijiaping/snap_test/result/process/Pack/NB_S1.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S1.line_stat.txt.gz\u001b[0m |  False   |     True     |     True    |\r\n| 51 |   gziped   | /home/lijiaping/snap_test/result/process/Pack/NB_S2.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S2.line_stat.txt.gz\u001b[0m |   True   |     True     |     True    |\r\n| 59 |  ls_file   | /home/lijiaping/snap_test/result/process/Pack/NB_S2.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S2.line_stat.txt.gz\u001b[0m |  False   |     True     |     True    |\r\n| 31 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/cat_wc.sh              | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/cat_wc.sh\u001b[0m              |  False   |    False     |     True    |\r\n| 23 |     sh     | /home/lijiaping/snap_test/result"
+    ],
+    [
+      5.2e-05,
+      "/shell/Filter/ls_NB_A_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_A_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 25 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/ls_NB_B_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_B_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 27 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/ls_NB_S1_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_S1_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 29 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/ls_NB_S2_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_NB_S2_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 1  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/ls_merge.sh            | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/ls_merge.sh"
+    ],
+    [
+      3.7e-05,
+      "\u001b[0m            |  False   |    False     |     True    |\r\n| 4  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_A_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 11 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_B_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_B_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 15 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S1_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S1_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 19 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S2_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S2_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 39 |     sh     | /home/lijiaping/snap_test/result/shel"
+    ],
+    [
+      3.1e-05,
+      "l/Pack/gzip_NB_A_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_A_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 43 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_B_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_B_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 46 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S1_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S1_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 49 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S2_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S2_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 52 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh         | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\u001b["
+    ],
+    [
+      3.1e-05,
+      "0m         |  False   |    False     |     True    |\r\n| 54 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_B_Hiseq.sh         | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_B_Hiseq.sh\u001b[0m         |  False   |    False     |     True    |\r\n| 56 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S1_Hiseq.sh        | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S1_Hiseq.sh\u001b[0m        |  False   |    False     |     True    |\r\n| 58 |     sh     | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S2_Hiseq.sh        | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S2_Hiseq.sh\u001b[0m        |  False   |    False     |     True    |\r\n+----+------------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.066134,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      3.6e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出映射ID为2和3的任务"
+    ],
+    [
+      1.268009,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000124,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170"
+    ],
+    [
+      1.543476,
+      " "
+    ],
+    [
+      0.192925,
+      "-"
+    ],
+    [
+      0.282083,
+      "i"
+    ],
+    [
+      0.189029,
+      "d"
+    ],
+    [
+      0.289381,
+      " "
+    ],
+    [
+      0.215664,
+      "2"
+    ],
+    [
+      0.174828,
+      " "
+    ],
+    [
+      0.223818,
+      "3"
+    ],
+    [
+      0.608796,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000542,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.970942,
+      "+----+----------+-----------------------------------------------------------------+--------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |   name   | source                                                          | destination                                                                    | is_write | is_immediate | is_required |\r\n+----+----------+-----------------------------------------------------------------+--------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 2  | APP_PATH | /home/lijiaping/BCS/Filter/ls/                                  | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m                                    |  False   |    False     |     True    |\r\n| 3  | ls_file  | /home/lijiaping/snap_test/result/process/Filter/LineSummary.xls | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/LineSummary.xls\u001b[0m |  False   |     Tr"
+    ],
+    [
+      3e-05,
+      "ue     |     True    |\r\n+----+----------+-----------------------------------------------------------------+--------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.056238,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.7e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000201,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出名字为line_stat的映射"
+    ],
+    [
+      0.782171,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000237,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -id 2 3"
+    ],
+    [
+      1.136364,
+      "\b \b"
+    ],
+    [
+      0.14987,
+      "\b"
+    ],
+    [
+      0.152446,
+      "\b \b"
+    ],
+    [
+      0.151091,
+      "\b"
+    ],
+    [
+      0.209883,
+      "\b \b"
+    ],
+    [
+      0.544461,
+      "\b \b"
+    ],
+    [
+      0.901818,
+      "n"
+    ],
+    [
+      0.079796,
+      "a"
+    ],
+    [
+      0.096833,
+      "m"
+    ],
+    [
+      0.151648,
+      "e"
+    ],
+    [
+      0.161226,
+      " "
+    ],
+    [
+      0.559092,
+      "l"
+    ],
+    [
+      0.090442,
+      "i"
+    ],
+    [
+      0.437771,
+      "n"
+    ],
+    [
+      0.15178,
+      "e"
+    ],
+    [
+      0.896673,
+      "_"
+    ],
+    [
+      0.736058,
+      "s"
+    ],
+    [
+      0.215763,
+      "t"
+    ],
+    [
+      0.112148,
+      "a"
+    ],
+    [
+      0.12857,
+      "t"
+    ],
+    [
+      0.943001,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000287,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name   | source                                                              | destination                                                                        | is_write | is_immediate | is_required |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 10 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 33 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filte"
+    ],
+    [
+      5.7e-05,
+      "r/NB_A.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 14 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 34 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 18 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 35 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |  False   |     True     |     True    |\r\n| 22 | line_stat | /home/lijiaping/snap_test/result/process"
+    ],
+    [
+      3.6e-05,
+      "/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 36 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |  False   |     True     |     True    |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.067478,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      5.5e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出名字为line_stat的只读映射"
+    ],
+    [
+      0.878827,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000153,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -name line_stat"
+    ],
+    [
+      0.977852,
+      " "
+    ],
+    [
+      0.306071,
+      "-"
+    ],
+    [
+      0.560956,
+      "i"
+    ],
+    [
+      0.107868,
+      "s"
+    ],
+    [
+      0.561507,
+      "_"
+    ],
+    [
+      0.25577,
+      "n"
+    ],
+    [
+      0.076391,
+      "o"
+    ],
+    [
+      0.091109,
+      "t"
+    ],
+    [
+      0.632286,
+      "_"
+    ],
+    [
+      0.457979,
+      "w"
+    ],
+    [
+      0.237749,
+      "r"
+    ],
+    [
+      0.144113,
+      "i"
+    ],
+    [
+      0.08816,
+      "t"
+    ],
+    [
+      0.086492,
+      "e"
+    ],
+    [
+      0.363544,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000294,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name   | source                                                              | destination                                                                        | is_write | is_immediate | is_required |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 33 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 34 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filte"
+    ],
+    [
+      7.3e-05,
+      "r/NB_B.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 35 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |  False   |     True     |     True    |\r\n| 36 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |  False   |     True     |     True    |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.07127,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000156,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      2.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000214,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.149933,
+      "# 列出source中包含NB_A样品的输出映射"
+    ],
+    [
+      0.825577,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.00022,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -name line_stat -is_not_write"
+    ],
+    [
+      0.769681,
+      "\u001b[13D             \u001b[13D"
+    ],
+    [
+      0.629758,
+      "\u001b[10D         \u001b[9D"
+    ],
+    [
+      2.0,
+      "\b\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      1.146199,
+      "-"
+    ],
+    [
+      0.20546,
+      "s"
+    ],
+    [
+      0.065205,
+      "o"
+    ],
+    [
+      0.103797,
+      "u"
+    ],
+    [
+      0.079257,
+      "r"
+    ],
+    [
+      0.238993,
+      "c"
+    ],
+    [
+      0.193653,
+      "e"
+    ],
+    [
+      1.223789,
+      " "
+    ],
+    [
+      0.320537,
+      "N"
+    ],
+    [
+      0.158845,
+      "B"
+    ],
+    [
+      0.4817,
+      "_"
+    ],
+    [
+      0.135331,
+      "A"
+    ],
+    [
+      0.439035,
+      " "
+    ],
+    [
+      1.48422,
+      "-"
+    ],
+    [
+      0.61745,
+      "i"
+    ],
+    [
+      0.114752,
+      "s"
+    ],
+    [
+      0.627279,
+      "_"
+    ],
+    [
+      0.292926,
+      "w"
+    ],
+    [
+      0.25868,
+      "r"
+    ],
+    [
+      0.317879,
+      "i"
+    ],
+    [
+      0.134252,
+      "t"
+    ],
+    [
+      0.072622,
+      "e"
+    ],
+    [
+      0.584584,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000263,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------+--------+-------------+----------+--------------+-------------+\r\n| id | name | source | destination | is_write | is_immediate | is_required |\r\n+----+------+--------+-------------+----------+--------------+-------------+\r\n+----+------+--------+-------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.069267,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      4.9e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 使用-fuzzy模糊查询"
+    ],
+    [
+      1.075602,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000196,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.728372,
+      "snap mapping list -p 170 -source NB_A -is_write"
+    ],
+    [
+      1.050961,
+      " "
+    ],
+    [
+      0.229516,
+      "-"
+    ],
+    [
+      0.190781,
+      "f"
+    ],
+    [
+      0.145604,
+      "u"
+    ],
+    [
+      0.206026,
+      "z"
+    ],
+    [
+      0.154146,
+      "z"
+    ],
+    [
+      0.127452,
+      "y"
+    ],
+    [
+      0.280733,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000259,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.97559,
+      "+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name   | source                                                              | destination                                                                        | is_write | is_immediate | is_required |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 10 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 42 |   gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/"
+    ],
+    [
+      5.4e-05,
+      "NB_A.line_stat.txt.gz\u001b[0m |   True   |     True     |     True    |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.070467,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      3.6e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000206,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.223683,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000107,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.4e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出任务2的所有映射"
+    ],
+    [
+      0.531794,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.8e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.1e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -source NB_A -is_write -fuzzy"
+    ],
+    [
+      0.816437,
+      "\b\b\b\b\b\b      \b\b\b\b\b\b\b"
+    ],
+    [
+      0.918916,
+      "\u001b[9D         \u001b[9D"
+    ],
+    [
+      0.465075,
+      "\b\b\b\b\b    \b\b\b\b"
+    ],
+    [
+      0.550517,
+      "\u001b[8D       \b\b\b\b\b\b\b"
+    ],
+    [
+      1.480955,
+      "-"
+    ],
+    [
+      0.433401,
+      "t"
+    ],
+    [
+      0.18332,
+      "a"
+    ],
+    [
+      0.094814,
+      "s"
+    ],
+    [
+      0.137862,
+      "k"
+    ],
+    [
+      0.27454,
+      " "
+    ],
+    [
+      0.174477,
+      "2"
+    ],
+    [
+      0.253641,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000299,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name    | source                                                             | destination                                                                       | is_write | is_immediate | is_required |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 7  |    fq1     | /home/lijiaping/BCS/samples/NB_A_1.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 5  |    fq2     | /home/lijiaping/BCS/samples/NB_A_2.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_2.fq\u001b[0m "
+    ],
+    [
+      5.4e-05,
+      "                     |  False   |    False     |     True    |\r\n| 8  |   R_LIB    | /usr/local/lib/R/site-libaray/                                     | \u001b[92moss://igenecode-bcs/library/R/3.4.0/\u001b[0m                                              |  False   |     True     |     True    |\r\n| 6  | PYTHON_LIB | /usr/local/lib/python2.7/                                          | \u001b[92moss://igenecode-bcs/library/python/2.7/\u001b[0m                                           |  False   |     True     |     True    |\r\n| 9  |  APP_PATH  | /home/lijiaping/BCS/Filter/wc/                                     | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/wc/\u001b[0m                                       |  False   |    False     |     True    |\r\n| 10 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 4  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc"
+    ],
+    [
+      5.2e-05,
+      "_NB_A_Hiseq.sh     | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\u001b[0m     |  False   |    False     |     True    |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.072733,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.6e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 同时列出每个映射的文件大小"
+    ],
+    [
+      1.766577,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.9e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      0.000194,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.2905,
+      "snap mapping list -p 170 -task 2"
+    ],
+    [
+      0.743655,
+      " "
+    ],
+    [
+      0.294832,
+      "-"
+    ],
+    [
+      0.214813,
+      "s"
+    ],
+    [
+      0.08858,
+      "i"
+    ],
+    [
+      0.144222,
+      "z"
+    ],
+    [
+      0.225867,
+      "e"
+    ],
+    [
+      0.247145,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00026,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+----------+\r\n| id |    name    | source                                                             | destination                                                                       | is_write | is_immediate | is_required |     size |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+----------+\r\n| 7  |    fq1     | /home/lijiaping/BCS/samples/NB_A_1.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\u001b[0m                      |  False   |    False     |     True    |  30.8 KB |\r\n| 5  |    fq2     | /home/lijiaping/BCS/samples/NB_A_2.fq                              | \u001b[92moss://igenecode-bcs/c"
+    ],
+    [
+      6.3e-05,
+      "lean/BYHKTW00320170-test/NB_A/NB_A_2.fq\u001b[0m                      |  False   |    False     |     True    |  29.1 KB |\r\n| 8  |   R_LIB    | /usr/local/lib/R/site-libaray/                                     | \u001b[92moss://igenecode-bcs/library/R/3.4.0/\u001b[0m                                              |  False   |     True     |     True    | 927.6 MB |\r\n| 6  | PYTHON_LIB | /usr/local/lib/python2.7/                                          | \u001b[92moss://igenecode-bcs/library/python/2.7/\u001b[0m                                           |  False   |     True     |     True    | 371.3 MB |\r\n| 9  |  APP_PATH  | /home/lijiaping/BCS/Filter/wc/                                     | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/wc/\u001b[0m                                       |  False   |    False     |     True    |  40.2 KB |\r\n| 10 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m |   True   |     True  "
+    ],
+    [
+      3.7e-05,
+      "   |     True    |    4.0 B |\r\n| 4  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_A_Hiseq.sh     | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\u001b[0m     |  False   |    False     |     True    |  351.0 B |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+----------+\r\n"
+    ],
+    [
+      0.083917,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      0.0002,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.1e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      2.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出脚本文件名包含wc_NB_A的映射"
+    ],
+    [
+      0.789457,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.9e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.00011,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -task 2 -size"
+    ],
+    [
+      0.863466,
+      "\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      0.56148,
+      "\b\b \b"
+    ],
+    [
+      0.679508,
+      "\b\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      1.087316,
+      "-"
+    ],
+    [
+      0.112832,
+      "s"
+    ],
+    [
+      0.15182,
+      "h"
+    ],
+    [
+      0.081294,
+      "e"
+    ],
+    [
+      0.109808,
+      "l"
+    ],
+    [
+      0.154545,
+      "l"
+    ],
+    [
+      0.999678,
+      " "
+    ],
+    [
+      0.246257,
+      "w"
+    ],
+    [
+      0.231264,
+      "c"
+    ],
+    [
+      0.696401,
+      "_"
+    ],
+    [
+      0.496938,
+      "N"
+    ],
+    [
+      0.272366,
+      "B"
+    ],
+    [
+      0.568189,
+      "_"
+    ],
+    [
+      0.119058,
+      "A"
+    ],
+    [
+      1.247734,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000303,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name    | source                                                             | destination                                                                       | is_write | is_immediate | is_required |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 7  |    fq1     | /home/lijiaping/BCS/samples/NB_A_1.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 5  |    fq2     | /home/lijiaping/BCS/samples/NB_A_2.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_2.fq\u001b[0m "
+    ],
+    [
+      5.4e-05,
+      "                     |  False   |    False     |     True    |\r\n| 8  |   R_LIB    | /usr/local/lib/R/site-libaray/                                     | \u001b[92moss://igenecode-bcs/library/R/3.4.0/\u001b[0m                                              |  False   |     True     |     True    |\r\n| 6  | PYTHON_LIB | /usr/local/lib/python2.7/                                          | \u001b[92moss://igenecode-bcs/library/python/2.7/\u001b[0m                                           |  False   |     True     |     True    |\r\n| 9  |  APP_PATH  | /home/lijiaping/BCS/Filter/wc/                                     | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/wc/\u001b[0m                                       |  False   |    False     |     True    |\r\n| 10 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 4  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc"
+    ],
+    [
+      3.4e-05,
+      "_NB_A_Hiseq.sh     | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\u001b[0m     |  False   |    False     |     True    |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.068861,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出app wc的所有映射"
+    ],
+    [
+      0.998688,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.00012,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -shell wc_NB_A"
+    ],
+    [
+      1.049363,
+      "\b\b\b\b\b\b\b       \b\b\b\b\b\b\b"
+    ],
+    [
+      0.803662,
+      "\b"
+    ],
+    [
+      0.17804,
+      "\b \b"
+    ],
+    [
+      0.205582,
+      "\b \b"
+    ],
+    [
+      0.186416,
+      "\b \b"
+    ],
+    [
+      0.231546,
+      "\b \b"
+    ],
+    [
+      0.483887,
+      "\b \b"
+    ],
+    [
+      0.729151,
+      "a"
+    ],
+    [
+      0.124709,
+      "p"
+    ],
+    [
+      0.155576,
+      "p"
+    ],
+    [
+      0.107248,
+      " "
+    ],
+    [
+      0.176739,
+      "w"
+    ],
+    [
+      0.184872,
+      "c"
+    ],
+    [
+      0.217237,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      8e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name    | source                                                              | destination                                                                        | is_write | is_immediate | is_required |\r\n+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 7  |    fq1     | /home/lijiaping/BCS/samples/NB_A_1.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\u001b[0m                       |  False   |    False     |     True    |\r\n| 5  |    fq2     | /home/lijiaping/BCS/samples/NB_A_2.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_"
+    ],
+    [
+      8.8e-05,
+      "2.fq\u001b[0m                       |  False   |    False     |     True    |\r\n| 13 |    fq1     | /home/lijiaping/BCS/samples/NB_B_1.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_1.fq\u001b[0m                       |  False   |    False     |     True    |\r\n| 12 |    fq2     | /home/lijiaping/BCS/samples/NB_B_2.fq                               | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_B/NB_B_2.fq\u001b[0m                       |  False   |    False     |     True    |\r\n| 17 |    fq1     | /home/lijiaping/BCS/samples/NB_S1_1.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_1.fq\u001b[0m                     |  False   |    False     |     True    |\r\n| 16 |    fq2     | /home/lijiaping/BCS/samples/NB_S1_2.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S1/NB_S1_2.fq\u001b[0m                     |  False   |    False     |     True    |\r\n| 21 |    fq1     | /home/lijiaping/BCS/samples/NB"
+    ],
+    [
+      5.6e-05,
+      "_S2_1.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_1.fq\u001b[0m                     |  False   |    False     |     True    |\r\n| 20 |    fq2     | /home/lijiaping/BCS/samples/NB_S2_2.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_S2/NB_S2_2.fq\u001b[0m                     |  False   |    False     |     True    |\r\n| 8  |   R_LIB    | /usr/local/lib/R/site-libaray/                                      | \u001b[92moss://igenecode-bcs/library/R/3.4.0/\u001b[0m                                               |  False   |     True     |     True    |\r\n| 6  | PYTHON_LIB | /usr/local/lib/python2.7/                                           | \u001b[92moss://igenecode-bcs/library/python/2.7/\u001b[0m                                            |  False   |     True     |     True    |\r\n| 9  |  APP_PATH  | /home/lijiaping/BCS/Filter/wc/                                      | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/wc/\u001b[0m                                "
+    ],
+    [
+      5.8e-05,
+      "        |  False   |    False     |     True    |\r\n| 10 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 14 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 18 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 22 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 4  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_A"
+    ],
+    [
+      5.5e-05,
+      "_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 11 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_B_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_B_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 15 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S1_Hiseq.sh     | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S1_Hiseq.sh\u001b[0m     |  False   |    False     |     True    |\r\n| 19 |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_S2_Hiseq.sh     | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_S2_Hiseq.sh\u001b[0m     |  False   |    False     |     True    |\r\n+----+------------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+------------"
+    ],
+    [
+      3.6e-05,
+      "--+-------------+\r\n"
+    ],
+    [
+      0.072013,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      4e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出模块Pack的所有映射"
+    ],
+    [
+      1.478505,
+      "\u001b[?2004l"
+    ],
+    [
+      0.000237,
+      "\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -app wc"
+    ],
+    [
+      0.793776,
+      "\b \b"
+    ],
+    [
+      0.166337,
+      "\b \b"
+    ],
+    [
+      0.147282,
+      "\b"
+    ],
+    [
+      0.157518,
+      "\b \b"
+    ],
+    [
+      0.176866,
+      "\b \b"
+    ],
+    [
+      0.422776,
+      "\b \b"
+    ],
+    [
+      0.328666,
+      "m"
+    ],
+    [
+      0.103692,
+      "o"
+    ],
+    [
+      0.184553,
+      "d"
+    ],
+    [
+      0.103764,
+      "u"
+    ],
+    [
+      0.144365,
+      "l"
+    ],
+    [
+      0.104142,
+      "e"
+    ],
+    [
+      0.183473,
+      " "
+    ],
+    [
+      0.21501,
+      "P"
+    ],
+    [
+      0.324449,
+      "a"
+    ],
+    [
+      0.205612,
+      "c"
+    ],
+    [
+      0.222623,
+      "k"
+    ],
+    [
+      0.3531,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000555,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+----------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |   name   | source                                                               | destination                                                                         | is_write | is_immediate | is_required |\r\n+----+----------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 2  | APP_PATH | /home/lijiaping/BCS/Filter/ls/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m                                         |  False   |    False     |     True    |\r\n| 41 | APP_PATH | /home/lijiaping/BCS/Pack/gzip/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Pack/gzip/\u001b[0m          "
+    ],
+    [
+      0.000138,
+      "                               |  False   |    False     |     True    |\r\n| 40 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 44 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 47 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 50 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 42 |  gziped  | /home/lijiaping/snap_test/result"
+    ],
+    [
+      9.8e-05,
+      "/process/Pack/NB_A.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\u001b[0m  |   True   |     True     |     True    |\r\n| 53 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\u001b[0m  |  False   |     True     |     True    |\r\n| 45 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_B.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_B.line_stat.txt.gz\u001b[0m  |   True   |     True     |     True    |\r\n| 55 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_B.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_B.line_stat.txt.gz\u001b[0m  |  False   |     True     |     True    |\r\n| 48 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_S1.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S1.line_stat.txt"
+    ],
+    [
+      8.6e-05,
+      ".gz\u001b[0m |   True   |     True     |     True    |\r\n| 57 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_S1.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S1.line_stat.txt.gz\u001b[0m |  False   |     True     |     True    |\r\n| 51 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_S2.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S2.line_stat.txt.gz\u001b[0m |   True   |     True     |     True    |\r\n| 59 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_S2.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S2.line_stat.txt.gz\u001b[0m |  False   |     True     |     True    |\r\n| 39 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_A_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_A_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 43 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_B_H"
+    ],
+    [
+      8.6e-05,
+      "iseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_B_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 46 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S1_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S1_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 49 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S2_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S2_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 52 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh         | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\u001b[0m         |  False   |    False     |     True    |\r\n| 54 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_B_Hiseq.sh         | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_B_Hiseq.sh\u001b[0m         |  False   |   "
+    ],
+    [
+      7.9e-05,
+      " False     |     True    |\r\n| 56 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S1_Hiseq.sh        | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S1_Hiseq.sh\u001b[0m        |  False   |    False     |     True    |\r\n| 58 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S2_Hiseq.sh        | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S2_Hiseq.sh\u001b[0m        |  False   |    False     |     True    |\r\n+----+----------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.067157,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      3.3e-05,
+      "\u001b[K"
+    ],
+    [
+      8.1e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 按名称排序"
+    ],
+    [
+      0.56498,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.8e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      4.7e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -module Pack"
+    ],
+    [
+      0.952578,
+      " "
+    ],
+    [
+      0.219116,
+      "-"
+    ],
+    [
+      0.099065,
+      "s"
+    ],
+    [
+      0.179065,
+      "o"
+    ],
+    [
+      0.174174,
+      "r"
+    ],
+    [
+      0.16218,
+      "t"
+    ],
+    [
+      0.288027,
+      " "
+    ],
+    [
+      0.168794,
+      "n"
+    ],
+    [
+      0.079278,
+      "a"
+    ],
+    [
+      0.085434,
+      "m"
+    ],
+    [
+      0.104282,
+      "e"
+    ],
+    [
+      0.193742,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.001637,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+----------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |   name   | source                                                               | destination                                                                         | is_write | is_immediate | is_required |\r\n+----+----------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 2  | APP_PATH | /home/lijiaping/BCS/Filter/ls/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m                                         |  False   |    False     |     True    |\r\n| 41 | APP_PATH | /home/lijiaping/BCS/Pack/gzip/                                       | \u001b[92moss://igenecode-bcs/pipeline/BCS/Pack/gzip/\u001b[0m          "
+    ],
+    [
+      9.2e-05,
+      "                               |  False   |    False     |     True    |\r\n| 42 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_A.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\u001b[0m  |   True   |     True     |     True    |\r\n| 45 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_B.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_B.line_stat.txt.gz\u001b[0m  |   True   |     True     |     True    |\r\n| 48 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_S1.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S1.line_stat.txt.gz\u001b[0m |   True   |     True     |     True    |\r\n| 51 |  gziped  | /home/lijiaping/snap_test/result/process/Pack/NB_S2.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S2.line_stat.txt.gz\u001b[0m |   True   |     True     |     True    |\r\n| 53 | ls_file  | /home/lijiaping/snap_test/result"
+    ],
+    [
+      4.7e-05,
+      "/process/Pack/NB_A.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_A.line_stat.txt.gz\u001b[0m  |  False   |     True     |     True    |\r\n| 55 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_B.line_stat.txt.gz  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_B.line_stat.txt.gz\u001b[0m  |  False   |     True     |     True    |\r\n| 57 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_S1.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S1.line_stat.txt.gz\u001b[0m |  False   |     True     |     True    |\r\n| 59 | ls_file  | /home/lijiaping/snap_test/result/process/Pack/NB_S2.line_stat.txt.gz | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Pack/NB_S2.line_stat.txt.gz\u001b[0m |  False   |     True     |     True    |\r\n| 40 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.tx"
+    ],
+    [
+      4.6e-05,
+      "t\u001b[0m   |  False   |     True     |     True    |\r\n| 44 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt   | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m   |  False   |     True     |     True    |\r\n| 47 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 50 |   raw    | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 39 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_A_Hiseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_A_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 43 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_B_H"
+    ],
+    [
+      4e-05,
+      "iseq.sh       | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_B_Hiseq.sh\u001b[0m       |  False   |    False     |     True    |\r\n| 46 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S1_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S1_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 49 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/gzip_NB_S2_Hiseq.sh      | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/gzip_NB_S2_Hiseq.sh\u001b[0m      |  False   |    False     |     True    |\r\n| 52 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_A_Hiseq.sh         | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_A_Hiseq.sh\u001b[0m         |  False   |    False     |     True    |\r\n| 54 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_B_Hiseq.sh         | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_B_Hiseq.sh\u001b[0m         |  False   |   "
+    ],
+    [
+      3.4e-05,
+      " False     |     True    |\r\n| 56 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S1_Hiseq.sh        | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S1_Hiseq.sh\u001b[0m        |  False   |    False     |     True    |\r\n| 58 |    sh    | /home/lijiaping/snap_test/result/shell/Pack/ls_NB_S2_Hiseq.sh        | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Pack/ls_NB_S2_Hiseq.sh\u001b[0m        |  False   |    False     |     True    |\r\n+----+----------+----------------------------------------------------------------------+-------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.07121,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出所有失败任务的所有映射"
+    ],
+    [
+      0.917418,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000166,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.5e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s"
+    ],
+    [
+      0.10202,
+      "\bsn"
+    ],
+    [
+      0.119497,
+      "a"
+    ],
+    [
+      0.086751,
+      "p"
+    ],
+    [
+      0.152978,
+      " "
+    ],
+    [
+      0.274298,
+      "t"
+    ],
+    [
+      0.156597,
+      "a"
+    ],
+    [
+      0.074105,
+      "s"
+    ],
+    [
+      0.16318,
+      "k"
+    ],
+    [
+      0.108144,
+      " "
+    ],
+    [
+      0.137288,
+      "l"
+    ],
+    [
+      0.086717,
+      "i"
+    ],
+    [
+      0.060808,
+      "s"
+    ],
+    [
+      0.180135,
+      "t"
+    ],
+    [
+      0.119468,
+      " "
+    ],
+    [
+      0.471957,
+      "-"
+    ],
+    [
+      0.274402,
+      "p"
+    ],
+    [
+      0.142905,
+      " "
+    ],
+    [
+      0.246105,
+      "1"
+    ],
+    [
+      0.385634,
+      "7"
+    ],
+    [
+      0.078954,
+      "0"
+    ],
+    [
+      0.368088,
+      " "
+    ],
+    [
+      1.216683,
+      "-"
+    ],
+    [
+      0.223188,
+      "s"
+    ],
+    [
+      0.22251,
+      "t"
+    ],
+    [
+      0.16584,
+      "a"
+    ],
+    [
+      0.131523,
+      "t"
+    ],
+    [
+      0.113258,
+      "u"
+    ],
+    [
+      0.134534,
+      "s"
+    ],
+    [
+      0.224504,
+      " "
+    ],
+    [
+      0.106976,
+      "f"
+    ],
+    [
+      0.084185,
+      "a"
+    ],
+    [
+      0.119515,
+      "i"
+    ],
+    [
+      0.097353,
+      "l"
+    ],
+    [
+      0.102482,
+      "e"
+    ],
+    [
+      0.184738,
+      "d"
+    ],
+    [
+      0.226088,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------------+--------+--------+--------+-----+----------------+---------------------+--------+---------+\r\n| id |       name       | status | failed | module | app |    instance    |        create       | waited | elapsed |\r\n+----+------------------+--------+--------+--------+-----+----------------+---------------------+--------+---------+\r\n| 2  | wc_NB_A_Hiseq.sh | \u001b[91mfailed\u001b[0m |   0    | Filter |  wc | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n+----+------------------+--------+--------+--------+-----+----------------+---------------------+--------+---------+\r\n"
+    ],
+    [
+      0.063522,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.1e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.363006,
+      "snap task list -p 170 -status failed"
+    ],
+    [
+      0.344077,
+      "\u001b[36D"
+    ],
+    [
+      0.175602,
+      "\u001b[1C"
+    ],
+    [
+      0.250817,
+      "\u001b[1C"
+    ],
+    [
+      0.03407,
+      "\u001b[1C"
+    ],
+    [
+      0.035851,
+      "\u001b[1C"
+    ],
+    [
+      0.198804,
+      "\u001b[1C"
+    ],
+    [
+      0.347527,
+      "\u001b[P\u001b[30C \u001b[31D"
+    ],
+    [
+      0.164513,
+      "\u001b[P\u001b[29C \u001b[30D"
+    ],
+    [
+      0.184091,
+      "\u001b[P\u001b[28C \u001b[29D"
+    ],
+    [
+      0.290774,
+      "\u001b[P\u001b[27C \u001b[28D"
+    ],
+    [
+      0.27809,
+      "m list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.103989,
+      "a list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.12197,
+      "p list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.167082,
+      "p list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.038386,
+      "i list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.098296,
+      "n list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.094687,
+      "g list -p 170 -status failed\u001b[27D"
+    ],
+    [
+      0.392465,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name    | source                                                             | destination                                                                       | is_write | is_immediate | is_required |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 7  |    fq1     | /home/lijiaping/BCS/samples/NB_A_1.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_1.fq\u001b[0m                      |  False   |    False     |     True    |\r\n| 5  |    fq2     | /home/lijiaping/BCS/samples/NB_A_2.fq                              | \u001b[92moss://igenecode-bcs/clean/BYHKTW00320170-test/NB_A/NB_A_2.fq\u001b[0m "
+    ],
+    [
+      3.3e-05,
+      "                     |  False   |    False     |     True    |\r\n| 8  |   R_LIB    | /usr/local/lib/R/site-libaray/                                     | \u001b[92moss://igenecode-bcs/library/R/3.4.0/\u001b[0m                                              |  False   |     True     |     True    |\r\n| 6  | PYTHON_LIB | /usr/local/lib/python2.7/                                          | \u001b[92moss://igenecode-bcs/library/python/2.7/\u001b[0m                                           |  False   |     True     |     True    |"
+    ],
+    [
+      0.000118,
+      "\r\n| 9  |  APP_PATH  | /home/lijiaping/BCS/Filter/wc/                                     | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/wc/\u001b[0m                                       |  False   |    False     |     True    |\r\n| 10 | line_stat  | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 4  |     sh     | /home/lijiaping/snap_test/result/shell/Filter/wc_NB_A_Hiseq.sh     | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/shell/Filter/wc_NB_A_Hiseq.sh\u001b[0m     |  False   |    False     |     True    |\r\n+----+------------+--------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.074314,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.7e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "title": "snap mapping list",
+  "width": 254,
+  "command": null
+}
