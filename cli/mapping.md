@@ -57,5 +57,24 @@ snap task list -p 170 -status failed
 snap mapping list -p 170 -status failed
 ```
 
+## show
+查看符合要求的映射详细信息，筛选方式与list类似。其他参数包括：
+- size：查看映射的大小
+- tasks：查看映射对应的任务列表
+
+[![asciicast](https://asciinema.org/a/MJzNLIINuWGlrMelzE14vpwj9.png)](https://asciinema.org/a/MJzNLIINuWGlrMelzE14vpwj9)
+
+```bash
+snap mapping show -h
+# 列出ID为2的文件映射
+snap mapping show -p 170 -id 2
+# 列出文件大小
+snap mapping show -p 170 -id 2 -size
+# 列出对应任务列表
+snap mapping show -p 170 -id 2 -tasks
+# 列出名字为line_stat的只读映射
+snap mapping show -p 170 -name line_stat -is_not_write
+```
+
 ## add
 添加新的自定义映射关系

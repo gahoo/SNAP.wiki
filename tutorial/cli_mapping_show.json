@@ -1,0 +1,566 @@
+{
+  "env": {
+    "TERM": "xterm",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "height": 46,
+  "title": "snap mapping show",
+  "stdout": [
+    [
+      0.052426,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.4e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.992197,
+      "s"
+    ],
+    [
+      0.121674,
+      "\bsn"
+    ],
+    [
+      0.096003,
+      "a"
+    ],
+    [
+      0.096413,
+      "p"
+    ],
+    [
+      0.127603,
+      " "
+    ],
+    [
+      0.239704,
+      "m"
+    ],
+    [
+      0.17639,
+      "a"
+    ],
+    [
+      0.095632,
+      "p"
+    ],
+    [
+      0.160371,
+      "p"
+    ],
+    [
+      0.079859,
+      "i"
+    ],
+    [
+      0.119978,
+      "n"
+    ],
+    [
+      0.088183,
+      "g"
+    ],
+    [
+      0.191427,
+      " "
+    ],
+    [
+      0.136081,
+      "s"
+    ],
+    [
+      0.104281,
+      "h"
+    ],
+    [
+      0.097475,
+      "o"
+    ],
+    [
+      0.022517,
+      "w"
+    ],
+    [
+      0.216546,
+      " "
+    ],
+    [
+      0.648109,
+      "-"
+    ],
+    [
+      0.232122,
+      "h"
+    ],
+    [
+      0.199529,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.979232,
+      "usage: snap mapping show [-h] -project PROJECT [-id [ID [ID ...]]]\r\n                         [-name NAME] [-source SOURCE]\r\n                         [-destination DESTINATION] [-is_write]\r\n                         [-is_not_write] [-is_immediate] [-is_not_immediate]\r\n                         [-is_required] [-is_not_required] [-yes] [-fuzzy]\r\n                         [-size] [-tasks]\r\n\r\nThis command will show mappings details.\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -project PROJECT      ContractID or ProjectID\r\n  -id [ID [ID ...]]     Mapping id\r\n  -name NAME            Mapping name\r\n  -source SOURCE        Task with source mapping\r\n  -destination DESTINATION\r\n                        Task with destination mapping\r\n  -is_write             This is a writable mapping\r\n  -is_not_write         This is not a writable mapping\r\n  -is_immediate         This is a immediate mapping\r\n  -is_not_immediate     This is not a immediate mapping\r\n  -is_required          This is a requir"
+    ],
+    [
+      7.3e-05,
+      "ed mapping\r\n  -is_not_required      This is not a required mapping\r\n  -yes                  Don't ask.\r\n  -fuzzy                Fuzzy search source and destination\r\n  -size                 Show size of mapping\r\n  -tasks                Show related Tasks\r\n"
+    ],
+    [
+      0.061409,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      6.6e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出ID为2的文件映射"
+    ],
+    [
+      1.398139,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000152,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping show -h"
+    ],
+    [
+      0.873842,
+      "\b \b"
+    ],
+    [
+      0.360637,
+      "p"
+    ],
+    [
+      0.21548,
+      " "
+    ],
+    [
+      0.24719,
+      "1"
+    ],
+    [
+      0.154351,
+      "7"
+    ],
+    [
+      0.09407,
+      "0"
+    ],
+    [
+      0.160924,
+      " "
+    ],
+    [
+      0.519665,
+      "-"
+    ],
+    [
+      0.246795,
+      "i"
+    ],
+    [
+      0.112298,
+      "d"
+    ],
+    [
+      0.167063,
+      " "
+    ],
+    [
+      0.146861,
+      "2"
+    ],
+    [
+      0.318637,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00052,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.976826,
+      "\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.020895,
+      "+--------------+---------------------------------------------+\r\n|      id      |                      2                      |\r\n|     name     |                   APP_PATH                  |\r\n|    source    |        /home/lijiaping/BCS/Filter/ls/       |\r\n| destination  | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m |\r\n|   is_write   |                    False                    |\r\n| is_immediate |                    False                    |\r\n| is_required  |                     True                    |\r\n+--------------+---------------------------------------------+\r\n"
+    ],
+    [
+      0.079915,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.5e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出文件大小"
+    ],
+    [
+      1.039628,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.4e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000124,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping show -p 170 -id 2"
+    ],
+    [
+      0.67375,
+      " "
+    ],
+    [
+      0.287065,
+      "-"
+    ],
+    [
+      0.215586,
+      "s"
+    ],
+    [
+      0.120257,
+      "i"
+    ],
+    [
+      0.127603,
+      "z"
+    ],
+    [
+      0.224221,
+      "e"
+    ],
+    [
+      0.208026,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000286,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.990371,
+      "\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.027025,
+      "+--------------+---------------------------------------------+\r\n|      id      |                      2                      |\r\n|     name     |                   APP_PATH                  |\r\n|    source    |        /home/lijiaping/BCS/Filter/ls/       |\r\n| destination  | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m |\r\n|   is_write   |                    False                    |\r\n| is_immediate |                    False                    |\r\n| is_required  |                     True                    |\r\n|     size     |                    2.0 KB                   |\r\n+--------------+---------------------------------------------+\r\n"
+    ],
+    [
+      0.073574,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.1e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出对应任务列表"
+    ],
+    [
+      1.029318,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000208,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping show -p 170 -id 2 -size"
+    ],
+    [
+      0.601399,
+      "\b \b"
+    ],
+    [
+      0.180838,
+      "\b \b"
+    ],
+    [
+      0.209462,
+      "\b \b"
+    ],
+    [
+      0.385149,
+      "\b \b"
+    ],
+    [
+      0.312083,
+      "t"
+    ],
+    [
+      0.215126,
+      "a"
+    ],
+    [
+      0.079919,
+      "s"
+    ],
+    [
+      0.200478,
+      "k"
+    ],
+    [
+      0.143606,
+      "s"
+    ],
+    [
+      0.336835,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.978517,
+      "\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.019989,
+      "+--------------+---------------------------------------------+\r\n|      id      |                      2                      |\r\n|     name     |                   APP_PATH                  |\r\n|    source    |        /home/lijiaping/BCS/Filter/ls/       |\r\n| destination  | \u001b[92moss://igenecode-bcs/pipeline/BCS/Filter/ls/\u001b[0m |\r\n|   is_write   |                    False                    |\r\n| is_immediate |                    False                    |\r\n| is_required  |                     True                    |\r\n+--------------+---------------------------------------------+\r\n"
+    ],
+    [
+      0.003264,
+      "\u001b[92mRelated Tasks: 1 6 7 8 9 15 16 17 18\u001b[0m\r\n"
+    ],
+    [
+      0.021507,
+      "+----+-------------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n| id |        name       |  status | failed | module |   app    |    instance    |        create       | waited | elapsed |\r\n+----+-------------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n| 1  |    ls_merge.sh    | \u001b[94mcreated\u001b[0m |   0    | Filter | ls_merge | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 6  |  ls_NB_A_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    | Filter |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 7  |  ls_NB_B_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    | Filter |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 8  | ls_NB_S1_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    | Filter |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 9  | ls_NB_S2_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    | Filter |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |"
+    ],
+    [
+      3.9e-05,
+      "  None  |   None  |\r\n| 15 |  ls_NB_A_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    |  Pack  |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 16 |  ls_NB_B_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    |  Pack  |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 17 | ls_NB_S1_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    |  Pack  |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n| 18 | ls_NB_S2_Hiseq.sh | \u001b[94mcreated\u001b[0m |   0    |  Pack  |    ls    | ecs.sn1.medium | 2018-02-26 10:34:10 |  None  |   None  |\r\n+----+-------------------+---------+--------+--------+----------+----------------+---------------------+--------+---------+\r\n"
+    ],
+    [
+      0.0694,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      7.2e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.8e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 列出名字为line_stat的只读映射"
+    ],
+    [
+      0.84661,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.7e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      0.000103,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping show -p 170 -id 2 -tasks"
+    ],
+    [
+      1.104253,
+      "\b\b\b\b\b\b      \b\b\b\b\b\b"
+    ],
+    [
+      0.63885,
+      "\b\b \b"
+    ],
+    [
+      0.717154,
+      "\b\b\b\b   \b\b\b"
+    ],
+    [
+      0.876729,
+      "-"
+    ],
+    [
+      0.230582,
+      "n"
+    ],
+    [
+      0.088402,
+      "a"
+    ],
+    [
+      0.088675,
+      "m"
+    ],
+    [
+      0.111322,
+      "e"
+    ],
+    [
+      0.112157,
+      " "
+    ],
+    [
+      0.480426,
+      "l"
+    ],
+    [
+      0.088427,
+      "i"
+    ],
+    [
+      0.11147,
+      "n"
+    ],
+    [
+      0.111763,
+      "e"
+    ],
+    [
+      0.920799,
+      "_"
+    ],
+    [
+      0.298345,
+      "s"
+    ],
+    [
+      0.236553,
+      "t"
+    ],
+    [
+      0.170942,
+      "a"
+    ],
+    [
+      0.2062,
+      "t"
+    ],
+    [
+      0.143573,
+      "e"
+    ],
+    [
+      0.696378,
+      "\b \b"
+    ],
+    [
+      0.255262,
+      " "
+    ],
+    [
+      1.161881,
+      "-"
+    ],
+    [
+      0.802966,
+      "i"
+    ],
+    [
+      0.059378,
+      "s"
+    ],
+    [
+      0.823967,
+      "_"
+    ],
+    [
+      0.315503,
+      "n"
+    ],
+    [
+      0.051941,
+      "o"
+    ],
+    [
+      0.128983,
+      "t"
+    ],
+    [
+      0.632118,
+      "_"
+    ],
+    [
+      0.279917,
+      "w"
+    ],
+    [
+      0.257216,
+      "r"
+    ],
+    [
+      0.168245,
+      "i"
+    ],
+    [
+      0.109957,
+      "t"
+    ],
+    [
+      0.104391,
+      "e"
+    ],
+    [
+      0.737038,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000536,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      1.941149,
+      "\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.022693,
+      "+--------------+-----------------------------------------------------------------------------------+\r\n|      id      |                                         33                                        |\r\n|     name     |                                     line_stat                                     |\r\n|    source    |         /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt        |\r\n| destination  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m |\r\n|   is_write   |                                       False                                       |\r\n| is_immediate |                                        True                                       |\r\n| is_required  |                                        True                                       |\r\n+--------------+-----------------------------------------------------------------------------------+\r\n\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.017536,
+      "+--------------+-----------------------------------------------------------------------------------+\r\n|      id      |                                         34                                        |\r\n|     name     |                                     line_stat                                     |\r\n|    source    |         /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt        |\r\n| destination  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m |\r\n|   is_write   |                                       False                                       |\r\n| is_immediate |                                        True                                       |\r\n| is_required  |                                        True                                       |\r\n+--------------+-----------------------------------------------------------------------------------+\r\n\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.008405,
+      "+--------------+------------------------------------------------------------------------------------+\r\n|      id      |                                         35                                         |\r\n|     name     |                                     line_stat                                      |\r\n|    source    |        /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt         |\r\n| destination  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |\r\n|   is_write   |                                       False                                        |\r\n| is_immediate |                                        True                                        |\r\n| is_required  |                                        True                                        |\r\n+--------------+------------------------------------------------------------------------------------+\r\n"
+    ],
+    [
+      3.5e-05,
+      "\u001b[92mMapping details:\u001b[0m\r\n"
+    ],
+    [
+      0.007091,
+      "+--------------+------------------------------------------------------------------------------------+\r\n|      id      |                                         36                                         |\r\n|     name     |                                     line_stat                                      |\r\n|    source    |        /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt         |\r\n| destination  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |\r\n|   is_write   |                                       False                                        |\r\n| is_immediate |                                        True                                        |\r\n| is_required  |                                        True                                        |\r\n+--------------+------------------------------------------------------------------------------------+\r\n"
+    ],
+    [
+      0.066863,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      5.3e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "duration": 59.437977,
+  "command": null,
+  "version": 1,
+  "width": 181
+}
