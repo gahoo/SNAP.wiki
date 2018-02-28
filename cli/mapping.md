@@ -77,4 +77,57 @@ snap mapping show -p 170 -name line_stat -is_not_write
 ```
 
 ## add
-添加新的自定义映射关系
+添加新的自定义映射关系。可同时关联任务
+- task：任务ID，支持同时关联多个任务
+
+[![asciicast](https://asciinema.org/a/2uflDMLZr5YuScY8bmka4QasF.png)](https://asciinema.org/a/2uflDMLZr5YuScY8bmka4QasF)
+
+```bash
+snap mapping add -h
+# 添加自定义映射mapping_test
+snap mapping add -p 170 -name mapping_test -source /tmp/test_file -destination oss://igenecode-bcs/tmp/test_file
+snap mapping add -p 170 -name mapping_test -source /tmp/test_file -destination oss://igenecode-bcs/tmp/test_file -is_not_write -is_not_immediate -is_required
+snap mapping add -p 170 -name mapping_test -source /tmp/test_file -destination oss://igenecode-bcs/tmp/test_file -is_not_write -is_not_immediate -is_required
+# 同一个映射只能添加一次
+
+# 添加自定义映射mapping_test2，同时添加关联任务1 2 3
+snap mapping add -p 170 -name mapping_test2 -source /tmp/test_file2 -destination oss://igenecode-bcs/tmp/test_file -is_write -is_not_immediate -is_required -task 1 2 3
+# 查看自定义映射mapping_test2及其关联任务
+snap mapping show -p 170 -name mapping_test2 -tasks
+# 查看任务2的映射
+snap mapping list -p 170 -t 2
+```
+
+## update
+修改已有的映射关系，也可修改映射关联的任务。参数与`add`相同，但需要指定需要修改的映射ID，支持批量操作但不推荐。
+
+[![asciicast](https://asciinema.org/a/fOXbpcB462DBKYsOGxteplicm.png)](https://asciinema.org/a/fOXbpcB462DBKYsOGxteplicm)
+
+```bash
+snap mapping update -h
+# 修改ID为60的映射关系为输出文件，以及source路径
+snap mapping update -p 170 -id 60 -is_write -source /tmp/test_file2
+# 修改ID为60的映射关系名称为mapping_test2
+snap mapping update -p 170 -id 60 -name mapping_test2
+# 由于完全相同的映射已经存在，所以会失败
+
+# 修改关联任务
+snap mapping update -p 170 -id 60 -t 2 3
+```
+
+## remove
+删除已经存在的映射关系或关联任务，只有无关联任务时才可以删除映射本身。
+
+[![asciicast](https://asciinema.org/a/AdIPUevcI3bLxf2lghpbENEQ0.png)](https://asciinema.org/a/AdIPUevcI3bLxf2lghpbENEQ0)
+
+```bash
+snap mapping remove -h
+# 删除ID为60的映射关系的关联任务2 3
+snap mapping remove -p 170 -id 60 -t 2 3
+# 删除ID为60的映射关系
+snap mapping remove -p 170 -id 60
+# 删除ID为61的映射关系的关联任务3
+snap mapping remove -p 170 -id 61 -t 3
+# 不经询问直接删除ID为61的映射关系及其关联任务
+snap mapping remove -p 170 -id 61 -yes
+```
