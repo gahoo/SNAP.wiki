@@ -26,7 +26,6 @@
 [![asciicast](https://asciinema.org/a/mpLPjNXfd7rDYz4ggqRn7M4Fc.png)](https://asciinema.org/a/mpLPjNXfd7rDYz4ggqRn7M4Fc)
 
 ```bash
-snap mapping list -h
 # 列出所有映射
 snap mapping list -p 170
 # 列出映射ID为2和3的任务
@@ -65,7 +64,6 @@ snap mapping list -p 170 -status failed
 [![asciicast](https://asciinema.org/a/MJzNLIINuWGlrMelzE14vpwj9.png)](https://asciinema.org/a/MJzNLIINuWGlrMelzE14vpwj9)
 
 ```bash
-snap mapping show -h
 # 列出ID为2的文件映射
 snap mapping show -p 170 -id 2
 # 列出文件大小
@@ -83,13 +81,8 @@ snap mapping show -p 170 -name line_stat -is_not_write
 [![asciicast](https://asciinema.org/a/2uflDMLZr5YuScY8bmka4QasF.png)](https://asciinema.org/a/2uflDMLZr5YuScY8bmka4QasF)
 
 ```bash
-snap mapping add -h
 # 添加自定义映射mapping_test
-snap mapping add -p 170 -name mapping_test -source /tmp/test_file -destination oss://igenecode-bcs/tmp/test_file
 snap mapping add -p 170 -name mapping_test -source /tmp/test_file -destination oss://igenecode-bcs/tmp/test_file -is_not_write -is_not_immediate -is_required
-snap mapping add -p 170 -name mapping_test -source /tmp/test_file -destination oss://igenecode-bcs/tmp/test_file -is_not_write -is_not_immediate -is_required
-# 同一个映射只能添加一次
-
 # 添加自定义映射mapping_test2，同时添加关联任务1 2 3
 snap mapping add -p 170 -name mapping_test2 -source /tmp/test_file2 -destination oss://igenecode-bcs/tmp/test_file -is_write -is_not_immediate -is_required -task 1 2 3
 # 查看自定义映射mapping_test2及其关联任务
@@ -104,7 +97,6 @@ snap mapping list -p 170 -t 2
 [![asciicast](https://asciinema.org/a/fOXbpcB462DBKYsOGxteplicm.png)](https://asciinema.org/a/fOXbpcB462DBKYsOGxteplicm)
 
 ```bash
-snap mapping update -h
 # 修改ID为60的映射关系为输出文件，以及source路径
 snap mapping update -p 170 -id 60 -is_write -source /tmp/test_file2
 # 修改ID为60的映射关系名称为mapping_test2
