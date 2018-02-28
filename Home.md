@@ -49,3 +49,5 @@ Docker提供了程序运行时所需要的环境。至少应包括App用到的�
 [bcs](cli/bcs)：与项目或阿里云配置相关的子命令。
 
 [task](cli/task)：与任务相关的子命令。
+
+[mapping](cli/mapping)：与文件映射相关的子命令。
