@@ -1,0 +1,1206 @@
+{
+  "version": 1,
+  "command": null,
+  "env": {
+    "SHELL": "/usr/bin/zsh",
+    "TERM": "xterm"
+  },
+  "width": 254,
+  "title": "snap mapping sync",
+  "stdout": [
+    [
+      0.052294,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      4.6e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "s"
+    ],
+    [
+      0.096304,
+      "\bsn"
+    ],
+    [
+      0.127013,
+      "a"
+    ],
+    [
+      0.081623,
+      "p"
+    ],
+    [
+      0.118055,
+      " "
+    ],
+    [
+      0.209089,
+      "m"
+    ],
+    [
+      0.159307,
+      "a"
+    ],
+    [
+      0.233761,
+      "p"
+    ],
+    [
+      0.143558,
+      "p"
+    ],
+    [
+      0.128357,
+      "i"
+    ],
+    [
+      0.102431,
+      "n"
+    ],
+    [
+      0.079653,
+      "g"
+    ],
+    [
+      0.146029,
+      " "
+    ],
+    [
+      0.350468,
+      "s"
+    ],
+    [
+      0.136022,
+      "y"
+    ],
+    [
+      0.204775,
+      "n"
+    ],
+    [
+      0.127091,
+      "c"
+    ],
+    [
+      0.091101,
+      " "
+    ],
+    [
+      0.456546,
+      "-"
+    ],
+    [
+      0.255434,
+      "h"
+    ],
+    [
+      0.257442,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000279,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "usage: snap mapping sync [-h] -project PROJECT [-id [ID [ID ...]]]\r\n                         [-name NAME] [-source SOURCE]\r\n                         [-destination DESTINATION] [-is_write]\r\n                         [-is_not_write] [-is_immediate] [-is_not_immediate]\r\n                         [-is_required] [-is_not_required] [-yes] [-fuzzy]\r\n                         [-task [TASK [TASK ...]]] [-shell SHELL]\r\n                         [-status [STATUS [STATUS ...]]] [-app APP]\r\n                         [-module MODULE] [-overwrite]\r\n\r\nThis command will download or upload mappings.\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -project PROJECT      ContractID or ProjectID\r\n  -id [ID [ID ...]]     Mapping id\r\n  -name NAME            Mapping name\r\n  -source SOURCE        Task with source mapping\r\n  -destination DESTINATION\r\n                        Task with destination mapping\r\n  -is_write             This is a writable mapping\r\n  -is_not_write         This is not a writable mapp"
+    ],
+    [
+      6.1e-05,
+      "ing\r\n  -is_immediate         This is a immediate mapping\r\n  -is_not_immediate     This is not a immediate mapping\r\n  -is_required          This is a required mapping\r\n  -is_not_required      This is not a required mapping\r\n  -yes                  Don't ask.\r\n  -fuzzy                Fuzzy search source and destination\r\n  -task [TASK [TASK ...]]\r\n                        Related Task id\r\n  -shell SHELL          Task shell\r\n  -status [STATUS [STATUS ...]]\r\n                        Task status\r\n  -app APP              Task app\r\n  -module MODULE        Task module\r\n  -overwrite            overwrite snap.db\r\n"
+    ],
+    [
+      0.065892,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      3.7e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.787041,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.8e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.752495,
+      "# 查看名字为line_stat的映射"
+    ],
+    [
+      1.350708,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      4.3e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      0.000356,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping sync -h"
+    ],
+    [
+      0.859684,
+      "\b\b  \b\b"
+    ],
+    [
+      0.25154,
+      "\b\b\b\b\b    \b\b\b\b"
+    ],
+    [
+      0.875023,
+      "l"
+    ],
+    [
+      0.053796,
+      "i"
+    ],
+    [
+      0.095492,
+      "s"
+    ],
+    [
+      0.193381,
+      "t"
+    ],
+    [
+      0.092521,
+      " "
+    ],
+    [
+      0.420185,
+      "-"
+    ],
+    [
+      0.320002,
+      "p"
+    ],
+    [
+      0.144014,
+      " "
+    ],
+    [
+      0.176154,
+      "1"
+    ],
+    [
+      0.162796,
+      "7"
+    ],
+    [
+      0.069585,
+      "0"
+    ],
+    [
+      0.168169,
+      " "
+    ],
+    [
+      1.087891,
+      "-"
+    ],
+    [
+      0.222369,
+      "n"
+    ],
+    [
+      0.073544,
+      "a"
+    ],
+    [
+      0.101444,
+      "m"
+    ],
+    [
+      0.09584,
+      "e"
+    ],
+    [
+      0.09734,
+      " "
+    ],
+    [
+      0.38637,
+      "l"
+    ],
+    [
+      0.056504,
+      "i"
+    ],
+    [
+      0.100833,
+      "n"
+    ],
+    [
+      0.047978,
+      "e"
+    ],
+    [
+      0.369033,
+      "_"
+    ],
+    [
+      0.368553,
+      "s"
+    ],
+    [
+      0.295203,
+      "t"
+    ],
+    [
+      0.17452,
+      "a"
+    ],
+    [
+      0.256802,
+      "t"
+    ],
+    [
+      0.616256,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000351,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| id |    name   | source                                                              | destination                                                                        | is_write | is_immediate | is_required |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n| 10 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 33 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filte"
+    ],
+    [
+      3.2e-05,
+      "r/NB_A.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 14 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |   True   |     True     |     True    |\r\n| 34 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt  | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m  |  False   |     True     |     True    |\r\n| 18 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n| 35 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m |  False   |     True     |     True    |\r\n| 22 | line_stat | /home/lijiaping/snap_test/result/process"
+    ],
+    [
+      2e-05,
+      "/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |   True   |     True     |     True    |\r\n"
+    ],
+    [
+      9.2e-05,
+      "| 36 | line_stat | /home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt | \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m |  False   |     True     |     True    |\r\n+----+-----------+---------------------------------------------------------------------+------------------------------------------------------------------------------------+----------+--------------+-------------+\r\n"
+    ],
+    [
+      0.075258,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      0.000102,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.3e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000114,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.5e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.490387,
+      "# 同步（上传）映射名字为line_stat的输入文件到OSS"
+    ],
+    [
+      0.964547,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000113,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.9e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping list -p 170 -name line_stat"
+    ],
+    [
+      2.0,
+      " "
+    ],
+    [
+      0.799196,
+      "-"
+    ],
+    [
+      0.833141,
+      "i"
+    ],
+    [
+      0.153443,
+      "s"
+    ],
+    [
+      0.877283,
+      "_"
+    ],
+    [
+      0.231309,
+      "n"
+    ],
+    [
+      0.064694,
+      "o"
+    ],
+    [
+      0.152878,
+      "t"
+    ],
+    [
+      0.614805,
+      "_"
+    ],
+    [
+      0.219486,
+      "w"
+    ],
+    [
+      0.307791,
+      "r"
+    ],
+    [
+      0.160887,
+      "i"
+    ],
+    [
+      0.103839,
+      "t"
+    ],
+    [
+      0.143862,
+      "e"
+    ],
+    [
+      0.487282,
+      "\b"
+    ],
+    [
+      0.25019,
+      "\b"
+    ],
+    [
+      0.034016,
+      "\b"
+    ],
+    [
+      0.03598,
+      "\b"
+    ],
+    [
+      0.02976,
+      "\b"
+    ],
+    [
+      0.037496,
+      "\b"
+    ],
+    [
+      0.029523,
+      "\b"
+    ],
+    [
+      0.04241,
+      "\b"
+    ],
+    [
+      0.025791,
+      "\b"
+    ],
+    [
+      0.033125,
+      "\b"
+    ],
+    [
+      0.033969,
+      "\b"
+    ],
+    [
+      0.035948,
+      "\b"
+    ],
+    [
+      0.031579,
+      "\b"
+    ],
+    [
+      0.034925,
+      "\b"
+    ],
+    [
+      0.0316,
+      "\b"
+    ],
+    [
+      0.034324,
+      "\b"
+    ],
+    [
+      0.035923,
+      "\b"
+    ],
+    [
+      0.031596,
+      "\b"
+    ],
+    [
+      0.035685,
+      "\b"
+    ],
+    [
+      0.033275,
+      "\b"
+    ],
+    [
+      0.034979,
+      "\b"
+    ],
+    [
+      0.033945,
+      "\b"
+    ],
+    [
+      0.034201,
+      "\b"
+    ],
+    [
+      0.035953,
+      "\b"
+    ],
+    [
+      0.03241,
+      "\b"
+    ],
+    [
+      0.03266,
+      "\b"
+    ],
+    [
+      0.035977,
+      "\b"
+    ],
+    [
+      0.032353,
+      "\b"
+    ],
+    [
+      0.034187,
+      "\b"
+    ],
+    [
+      0.033436,
+      "\b"
+    ],
+    [
+      0.034503,
+      "\b"
+    ],
+    [
+      0.032998,
+      "\b"
+    ],
+    [
+      0.03394,
+      "\b"
+    ],
+    [
+      0.032673,
+      "\b"
+    ],
+    [
+      0.293514,
+      "\b"
+    ],
+    [
+      0.166996,
+      "\b"
+    ],
+    [
+      0.167562,
+      "\b"
+    ],
+    [
+      0.429079,
+      "\b\u001b[P\u001b[37C \u001b[38D"
+    ],
+    [
+      0.155534,
+      "\b\u001b[P\u001b[37C \u001b[38D"
+    ],
+    [
+      0.151594,
+      "\b\u001b[P\u001b[37C \u001b[38D"
+    ],
+    [
+      0.19162,
+      "\b\u001b[P\u001b[37C \u001b[38D"
+    ],
+    [
+      0.529655,
+      "y -p 170 -name line_stat -is_not_write\u001b[37D"
+    ],
+    [
+      0.583763,
+      "\b\u001b[P\u001b[37C \u001b[38D"
+    ],
+    [
+      0.153248,
+      "s -p 170 -name line_stat -is_not_write\u001b[37D"
+    ],
+    [
+      0.103856,
+      "y -p 170 -name line_stat -is_not_write\u001b[37D"
+    ],
+    [
+      0.184454,
+      "n -p 170 -name line_stat -is_not_write\u001b[37D"
+    ],
+    [
+      0.119142,
+      "c -p 170 -name line_stat -is_not_write\u001b[37D"
+    ],
+    [
+      1.27349,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000244,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[93mMapping(33) Skipped: \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.007474,
+      "\u001b[93mMapping(34) Skipped: \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.060393,
+      "\u001b[93mMapping(35) Skipped: \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.011209,
+      "\u001b[93mMapping(36) Skipped: \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.077976,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      4.3e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 本地文件不存在而跳过"
+    ],
+    [
+      0.845515,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000247,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.6e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.6e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 同步（下载）映射名字为line_stat的输出文件到本地"
+    ],
+    [
+      1.556801,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000165,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping sync -p 170 -name line_stat -is_not_write"
+    ],
+    [
+      0.992585,
+      "\b"
+    ],
+    [
+      0.259441,
+      "\b"
+    ],
+    [
+      0.025173,
+      "\b"
+    ],
+    [
+      0.032735,
+      "\b"
+    ],
+    [
+      0.035269,
+      "\b"
+    ],
+    [
+      0.036667,
+      "\b"
+    ],
+    [
+      0.700378,
+      "\b_write \b\b\b\b\b\b\b"
+    ],
+    [
+      0.18328,
+      "\b_write \b\b\b\b\b\b\b"
+    ],
+    [
+      0.207104,
+      "\b_write \b\b\b\b\b\b\b"
+    ],
+    [
+      0.530437,
+      "write \b\b\b\b\b\b\b"
+    ],
+    [
+      0.773917,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000304,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[94mMapping(10) Syncing: \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m => \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.067903,
+      "\rSucceed: Total num: 1, size: 4. OK num: 1(download 1 objects).\r\n0.058009(s) elapsed\r\n"
+    ],
+    [
+      0.058875,
+      "\u001b[94mMapping(14) Syncing: \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m => \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.05129,
+      "\rSucceed: Total num: 1, size: 4. OK num: 1(download 1 objects)."
+    ],
+    [
+      6e-05,
+      "\r\n"
+    ],
+    [
+      0.000112,
+      "0.042369(s) elapsed\r\n"
+    ],
+    [
+      0.008505,
+      "\u001b[94mMapping(18) Syncing: \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m => \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.040536,
+      "\rSucceed: Total num: 1, size: 4. OK num: 1(download 1 objects).\r\n0.031687(s) elapsed\r\n"
+    ],
+    [
+      0.009619,
+      "\u001b[94mMapping(22) Syncing: \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m => \u001b[91m/home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.030297,
+      "\rSucceed: Total num: 1, size: 4. OK num: 1(download 1 objects).\r\n"
+    ],
+    [
+      2.1e-05,
+      "0.021878(s) elapsed\r\n"
+    ],
+    [
+      0.077362,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.9e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.071164,
+      "# 同步（上传）映射名字为line_stat的输入文件到OSS"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.3e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      7.2e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.274641,
+      "snap mapping sync -p 170 -name line_stat -is_write"
+    ],
+    [
+      0.550379,
+      "\b\b\b\b\bnot_write"
+    ],
+    [
+      1.833195,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000543,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[93mMapping(33) Skipped: \u001b[92m/home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.008652,
+      "\u001b[93mMapping(34) Skipped: \u001b[92m/home/lijiaping/snap_test/result/process/Filter/NB_B.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_B.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.015922,
+      "\u001b[93mMapping(35) Skipped: \u001b[92m/home/lijiaping/snap_test/result/process/Filter/NB_S1.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S1.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.047752,
+      "\u001b[93mMapping(36) Skipped: \u001b[92m/home/lijiaping/snap_test/result/process/Filter/NB_S2.line_stat.txt\u001b[0m => \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_S2.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.076753,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000192,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      2.4e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# OSS上已存在而跳过"
+    ],
+    [
+      1.260416,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000119,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.2e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      0.000246,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 同步（下载）任务2的输出文件到本地"
+    ],
+    [
+      1.319885,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000198,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping sync -p 170 -name line_stat -is_not_write"
+    ],
+    [
+      2.0,
+      "\u001b[13D             \u001b[13D"
+    ],
+    [
+      0.462994,
+      "\u001b[10D         \u001b[9D"
+    ],
+    [
+      0.544887,
+      "\b\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      1.761137,
+      "-"
+    ],
+    [
+      0.93747,
+      "t"
+    ],
+    [
+      0.686623,
+      " "
+    ],
+    [
+      0.135336,
+      "2"
+    ],
+    [
+      0.224383,
+      " "
+    ],
+    [
+      1.224877,
+      "-"
+    ],
+    [
+      0.279756,
+      "i"
+    ],
+    [
+      0.150494,
+      "s"
+    ],
+    [
+      0.778548,
+      "_"
+    ],
+    [
+      0.263,
+      "w"
+    ],
+    [
+      0.232099,
+      "r"
+    ],
+    [
+      0.1192,
+      "i"
+    ],
+    [
+      0.145173,
+      "t"
+    ],
+    [
+      0.079059,
+      "e"
+    ],
+    [
+      1.336943,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00176,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[93mMapping(10) Skipped: \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m => \u001b[92m/home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.081823,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r"
+    ],
+    [
+      3.8e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 本地已存在而跳过"
+    ],
+    [
+      0.946991,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000156,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.481684,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      6.2e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "# 同步ID为10的映射，覆盖已存在文件"
+    ],
+    [
+      1.253376,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000102,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.6e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping sync -p 170 -t 2 -is_write"
+    ],
+    [
+      1.000236,
+      "\u001b[9D         \u001b[9D"
+    ],
+    [
+      1.175051,
+      "\b\b \b"
+    ],
+    [
+      1.068015,
+      "\b"
+    ],
+    [
+      0.316149,
+      "\b \b"
+    ],
+    [
+      0.929842,
+      "i"
+    ],
+    [
+      0.143756,
+      "d"
+    ],
+    [
+      0.664485,
+      " "
+    ],
+    [
+      0.271866,
+      "1"
+    ],
+    [
+      0.280636,
+      "0"
+    ],
+    [
+      0.214979,
+      " "
+    ],
+    [
+      0.816548,
+      "-"
+    ],
+    [
+      0.22246,
+      "o"
+    ],
+    [
+      0.241464,
+      "v"
+    ],
+    [
+      0.112129,
+      "e"
+    ],
+    [
+      0.10382,
+      "r"
+    ],
+    [
+      0.231752,
+      "w"
+    ],
+    [
+      0.243606,
+      "r"
+    ],
+    [
+      0.091832,
+      "i"
+    ],
+    [
+      0.15415,
+      "t"
+    ],
+    [
+      0.06272,
+      "e"
+    ],
+    [
+      1.249524,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000139,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.0,
+      "\u001b[94mMapping(10) Syncing: \u001b[92moss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/NB_A.line_stat.txt\u001b[0m => \u001b[92m/home/lijiaping/snap_test/result/process/Filter/NB_A.line_stat.txt\u001b[0m\u001b[0m\r\n"
+    ],
+    [
+      0.061307,
+      "\rSucceed: Total num: 1, size: 4. OK num: 1(download 1 objects).\r\n0.051982(s) elapsed\r\n"
+    ],
+    [
+      0.082222,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.3e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.266336,
+      "# 上传项目所需的所有输入文件"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000123,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "snap mapping sync -p 170 -id 10 -overwrite"
+    ],
+    [
+      1.888528,
+      "\u001b[10D          \u001b[10D"
+    ],
+    [
+      1.793763,
+      "\b\b\b  \b\b"
+    ],
+    [
+      1.27439,
+      "-"
+    ],
+    [
+      0.789137,
+      "\b \b"
+    ],
+    [
+      0.630537,
+      "\b\b\b\b   \b\b\b"
+    ],
+    [
+      0.801754,
+      "-"
+    ],
+    [
+      0.768403,
+      "i"
+    ],
+    [
+      0.125942,
+      "s"
+    ],
+    [
+      0.855618,
+      "_"
+    ],
+    [
+      0.217587,
+      "n"
+    ],
+    [
+      0.070712,
+      "o"
+    ],
+    [
+      0.144675,
+      "t"
+    ],
+    [
+      0.208139,
+      "e"
+    ],
+    [
+      0.531235,
+      "\b \b"
+    ],
+    [
+      0.357961,
+      "_"
+    ],
+    [
+      0.295403,
+      "w"
+    ],
+    [
+      0.287439,
+      "r"
+    ],
+    [
+      0.144449,
+      "i"
+    ],
+    [
+      0.128045,
+      "t"
+    ],
+    [
+      0.09712,
+      "e"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000226,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                                                                                             \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.0,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "height": 61,
+  "duration": 138.94965
+}
