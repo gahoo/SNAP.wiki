@@ -125,34 +125,21 @@ snap mapping remove -p 170 -id 61 -yes
 ```
 
 ## sync
-同步映射关系相关文件，当`is_write`为True时，下载数据；反之，上传数据。筛选参数与list命令基本一致，若目标文件已存在或源文件不存在则会跳过，亦可用overwrite覆盖。
+同步映射关系相关文件，当`is_write`为True时，下载数据；反之，上传数据。筛选参数与list命令基本一致，若目标文件已存在或源文件不存在则会跳过，亦可用overwrite覆盖。注意，该命令需要预先安装配置好[ossutil](https://github.com/aliyun/ossutil)方能正常使用。
 - overwrite：覆盖已存在的文件
 
 [![asciicast](https://asciinema.org/a/5ZmT4D27Q8iVZZrxB34APttzD.png)](https://asciinema.org/a/5ZmT4D27Q8iVZZrxB34APttzD)
 
 ```bash
 snap mapping sync -h
-# 查看名字为line_stat的映射
-snap mapping list -p 170 -name line_stat
-
-# 同步（上传）映射名字为line_stat的输入文件到OSS
-snap mapping sync -p 170 -name line_stat -is_not_write
-# 本地文件不存在而跳过
-
 # 同步（下载）映射名字为line_stat的输出文件到本地
 snap mapping sync -p 170 -name line_stat -is_write
-
 # 同步（上传）映射名字为line_stat的输入文件到OSS
 snap mapping sync -p 170 -name line_stat -is_not_write
-# OSS上已存在而跳过
-
 # 同步（下载）任务2的输出文件到本地
 snap mapping sync -p 170 -t 2 -is_write
-# 本地已存在而跳过
-
 # 同步ID为10的映射，覆盖已存在文件
 snap mapping sync -p 170 -id 10 -overwrite
-
 # 上传项目所需的所有输入文件
 snap mapping sync -p 170 -is_not_write
 ```
