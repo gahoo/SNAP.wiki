@@ -149,14 +149,11 @@ snap task update -p BYHKTW00320170-test -id 2 -disk_type None -disk_size 10
 # 修改映射关系，支持同时处理多个，空格隔开
 # 格式为mapping_id,name,source,destination,is_write,is_immediate
 
-# 增加映射关系，不加mapping_id即添加
-snap task update -p BYHKTW00320170-test -id 2 -mappings ,test,/home/lijiaping/snap_test/result/process/Filter/test,oss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/test,True,True
-
 # 修改映射关系，需要指定mapping_id
-snap task update -p BYHKTW00320170-test -id 2 -mappings 54,new,/home/lijiaping/snap_test/result/process/Filter/test,oss://igenecode-bcs/project/BYHKTW00320170-test/process/Filter/test,True,False
+snap task update -p BYHKTW00320170-test -id 2 -mappings 54
 
-# 删除映射关系，需要指定mapping_id，然后name、source、destination中的任意一个为空
-snap task update -p BYHKTW00320170-test -id 2 -mappings 54,,,,,
+# 删除映射关系，不指定mapping_id即可
+snap task update -p BYHKTW00320170-test -id 2 -mappings
 ```
 
 ## 任务操作
