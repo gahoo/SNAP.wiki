@@ -176,3 +176,34 @@ snap bcs instance -cpu 64 -mem 512
 snap bcs instance -name se1
 snap bcs instance -name se1.
 ```
+
+## price
+查询实例历史价格，最长可查询一个月内的价格波动。某些高规格机器由于API限制无法查询。运行后需要在浏览器手动打开对应IP:端口。
+- port：更改端口号，默认8000
+
+![bcs.price](bcs.price.png)
+
+```bash
+snap bcs price
+```
+
+## inspect
+进入项目目录交互式地查看项目，进行检查、debug乃至个性化分析。如果需要保存修改，则必须指定输出文件的映射关系，并等待自动退出。
+- project：项目ID
+- docker_image：指定运行镜像，需要支持debug_mode的镜像。默认为alpine:3.7-2.2.1a-2
+- inputs：输入文件的映射关系，支持多个
+- outputs：输出文件的映射关系，支持多个
+- instance：需要使用的实例类型
+- cluster：若要使用已有的集群，请指定对应ID
+- timeout：超过此时间后自动停止，默认10分钟
+
+```bash
+# 进入项目
+snap bcs inspect -p 170
+# 使用特定镜像
+snap bcs inspect -p 170 -docker_image alpine:3.7-2.2.1a-1
+# 自定义映射关系
+snap bcs inspect -p 170 -inputs /pipeline/RNA_pipeline/lncRNA/lncRNA_v2.1/:oss://igenecode-bcs/pipeline/RNA_pipeline/lncRNA/lncRNA_v2.1/
+# 延长使用时间至一小时
+snap bcs inspect -p 170 -timeout 3600
+```
