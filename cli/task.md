@@ -247,3 +247,13 @@ snap task cyto -proj BYHKTW00320170-test -module Pack -size data
 snap task cyto -proj BYHKTW00320170-test -shell NB_A
 ```
 ![cyto.shell.NB_A](cyto.shell.NB_A.png)
+
+## attach
+进入开启了`debug_mode`的任务中进行交互式的调试与测试，任务必须处于`running`状态。
+
+```bash
+snap task attach -h
+
+# 进入任务1中进行调试
+snap task attach -p 170 -t 1
+```
