@@ -16,6 +16,15 @@ Samples: # 样品列表
       seq_type: Hiseq
 ...
 ```
+## Groups
+分组信息。
+```yaml
+Groups:
+  NA: [NB_A, NB_B] # 样品NB_A, NB_B为NA组
+  S: [NB_S1, NB_S2]
+  HBRR: [HBRR1, HBRR2, HBRR3]
+  UHRR: [UHRR1, UHRR2, UHRR3]
+```
 ## CommonParameters
 App中共用的参数，省去单独设置每个App的苦劳。每个App中的设置可以覆盖此处的值。
 ```yaml
@@ -56,6 +65,15 @@ ClusterDiff:
     DiffHierClust_Plan: # 分组、比较方案等，建议用列表形式更清晰。列表形式的参数会自动拆分成对应个数的脚本执行。一个App中如果有多个列表，必须保证列表长度一致，且一一对应。
     - 'PossionDis:NB_A&NB_B'
     - 'PossionDis:NB_S1&NB_S2'
+GeneDiffExp:
+  DiffExp_Venn:
+    Venn_Plan:
+       - [~UHRR1|HBRR1@PossionDis, ~UHRR2|HBRR2@PossionDis, ~UHRR3|HBRR3@PossionDis] # 内部会转成{'case': 'UHRR1', 'control': 'HBRR1', 'method': 'PossionDis'}
+       - [~UHRR1|HBRR1@PossionDis, ~UHRR2|HBRR2@PossionDis]
+       - [~UHRR|HBRR@DESeq2, ~UHRR|HBRR@NOISeq]
+  heatmap:
+    group_info:
+      - ~NB_A;NB_B;NB_S1;NB_S2 # 内部会转成{'elements': ['NB_A', 'NB_B', 'NB_S1', 'NB_S2']}
 Annotation:
   Split_fa:
     shell_num: 1..10 # 生成1到10的序列列表
@@ -76,4 +94,10 @@ CommonParameters:
 OSS:
   upload:
     Email: !refer CommonParameters.ContactEmail
+```
+
+### 辅助脚本
+```yaml
+Miscellaneous: # 置于该模块下的App不会被纳入流程的一部分，而是作为需要手动执行的辅助脚本存在。
+  OSS_upload: null
 ```
