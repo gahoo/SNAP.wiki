@@ -96,8 +96,9 @@ OSS:
     Email: !refer CommonParameters.ContactEmail
 ```
 
-### 辅助脚本
+## 辅助脚本
+置于Miscellaneous模块下的App不会被纳入流程的一部分，而是作为需要手动执行的辅助脚本存在。
 ```yaml
-Miscellaneous: # 置于该模块下的App不会被纳入流程的一部分，而是作为需要手动执行的辅助脚本存在。
+Miscellaneous: # 该模块下的App只生成脚本，不会被纳入依赖关系中。
   OSS_upload: null
 ```
