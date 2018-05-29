@@ -117,5 +117,16 @@ app:
     cat {{inputs.fq1[0].path}} {{inputs.fq2[0].path}}|wc -l > {{outputs.line_stat[0].path}}
 ```
 要掌握`cmd_template`模板的强大功能与使用方式，请阅读：[jinja2模板设计者文档](http://docs.jinkan.org/docs/jinja2/templates.html)。
+
+### 模板中一些特殊的值
+- `inputs.APP_PATH`：原为参数，现已改为输入。可用来获取到App的bin路径。
+- `parameters.WORKSPACE`：可以获取到工作路径
+- `parameters.sample_name`：样品名，当脚本路径中出现{{parameters.sample_name}}时，会自动加入参数，并生成与样品数相同数量的脚本。
+- `extra.sample_name`：样品名，当input路径中出现{{extra.sample_name}}时，意味着需要用到所有的样品的对应文件。
+- `extra.i`：需要生成如比较组之类的参数列表时，该参数用于脚本路径中可以说明这是第几组。
+- `samples`：包含所有的样品信息。
+- `groups`：包含所有的分组信息。
+- 方案信息：当对应的parameters形如`~UHRR1|HBRR1@PossionDis`时，内部会转成字典`{'control': 'HBRR1', 'case': 'UHRR1', 'method': 'PossionDis'}`。假设参数名为VS，则可通过{{parameters.VS.value.case}}获取到对应的值UHRR1。当对应的parameters形如`~NB_A;NB_B;NB_S1;NB_S2`时，内部会转成字典`{'elements': ['NB_A', 'NB_B', 'NB_S1', 'NB_S2']}`。假设参数名为Plan，则可通过{{parameters.Plan.value.elements}}访问到对应元素。
+
 ## bin
 该目录用于存放App所用到的，自行编写的程序或脚本。供模板脚本调用。
