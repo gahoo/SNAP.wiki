@@ -1,4 +1,4 @@
-#Pipe
+# Pipe
 ## build
 依据配置文件`parameters.conf`，生成项目脚本与数据库。
 - pipe_path：流程本地路径
