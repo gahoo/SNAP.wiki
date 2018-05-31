@@ -23,14 +23,26 @@ snap bcs config -accesskey_id xxxxxxxxxxxxxxxx -accesskey_secret xxxxxxxxxxxxxxx
 - vpc_cidr_block：VPC网络[CIDR](https://zh.wikipedia.org/wiki/%E6%97%A0%E7%B1%BB%E5%88%AB%E5%9F%9F%E9%97%B4%E8%B7%AF%E7%94%B1)块的分配，建议设置为172.16.20.0/20
 - tmate_server：搭载了tmate服务的IP
 
+```bash
+snap bcs config -vpc_id xxxxx -vpc_cidr_block 172.16.20.0/20 -tmate_server 172.16.208.133
+```
+
 ### 资源统计
 设置对任务进行profile的时间间隔
 - benchmark_interval：进程资源消耗的采样时间间隔，单位是分钟
+
+```bash
+snap bcs config -benchmark_interval 3
+```
 
 ### 钉钉消息通知
 若要使用钉钉提醒功能，需要设置以下参数
 - access_token：钉钉群机器人的访问token
 - mobile：注册钉钉的手机号
+
+```bash
+snap bcs config -access_token xxxxxxxxxxxxxxxxxxxxxxxxxxx -mobile xxxxxxxxxxxx
+```
 
 access_token可在桌面版钉钉按以下路径查到：
 ![dingding.group](dingding.group.png)
