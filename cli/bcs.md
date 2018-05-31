@@ -85,7 +85,8 @@ snap bcs stat -size -cost
 - discount：实例价格折扣
 - email：分析人员邮箱
 - mns：阿里消息通知服务接口
-- cluster：预建的集群ID
+- cluster：集群ID
+- auto_scale：是否自动调整集群内实例数量
 - task num：任务数量
 - elapsed：项目耗时
 
@@ -108,6 +109,7 @@ snap bcs show -p BYHKTW00320170-test
 - email：分析人员邮箱
 - mns：阿里消息通知服务接口
 - cluster：预建的集群ID
+- auto_scale/no_auto_scale：是否自动调整集群内实例数量
 
 [![asciicast](https://asciinema.org/a/mOUuoGZ7sV3NWcAUbQ7GGRds1.png)](https://asciinema.org/a/mOUuoGZ7sV3NWcAUbQ7GGRds1)
 
@@ -195,6 +197,7 @@ snap bcs cost -p BYHKTW00320170-test -mode task
 - disk_type：实例本地磁盘类型，可选项为HDD、SSD
 - disk_size：实例本地磁盘大小
 - price：价格为原价，正常可以竞价打折到2折左右。
+- latest：将输出实时最低价格
 
 [![asciicast](https://asciinema.org/a/KKeWmOCL0ixhyp7I0pg4BoFeq.png)](https://asciinema.org/a/KKeWmOCL0ixhyp7I0pg4BoFeq)
 
@@ -208,6 +211,8 @@ snap bcs instance -cpu 64 -mem 512
 # 实例名支持模糊查询
 snap bcs instance -name se1
 snap bcs instance -name se1.
+# 查询最新低价
+snap bcs instance -cpu 4 -mem 8 -latest
 ```
 
 ## price
@@ -224,8 +229,10 @@ snap bcs price
 进入项目目录交互式地查看项目，进行检查、debug乃至个性化分析。如果需要保存修改，则必须指定输出文件的映射关系，并等待自动退出。
 - project：项目ID
 - docker_image：指定运行镜像，需要支持debug_mode的镜像。默认为alpine:3.7-2.2.1a-2
+- tid：快速应用指定任务的映射关系，支持多个
 - inputs：输入文件的映射关系，支持多个
 - outputs：输出文件的映射关系，支持多个
+- mid：快速应用指定的映射关系，支持多个
 - instance：需要使用的实例类型
 - cluster：若要使用已有的集群，请指定对应ID
 - timeout：超过此时间后自动停止，默认10分钟
@@ -237,12 +244,14 @@ snap bcs inspect -p 170
 snap bcs inspect -p 170 -docker_image alpine:3.7-2.2.1a-1
 # 自定义映射关系
 snap bcs inspect -p 170 -inputs /pipeline/RNA_pipeline/lncRNA/lncRNA_v2.1/:oss://igenecode-bcs/pipeline/RNA_pipeline/lncRNA/lncRNA_v2.1/
+# 使用已有的映射关系
+snap bcs inspect -p 170 -mid 4 5
 # 延长使用时间至一小时
 snap bcs inspect -p 170 -timeout 3600
 ```
 
 ## gantt
-查看项目任务运行时间。可按Module、App、Task、Instance级别查看运行时间与等待时间。可用于快速找出运行最为耗时的App，有针对性地优化。
+查看项目任务运行时间。可按Module、App、Task、Instance级别查看运行时间与等待时间。可用于快速找出运行最为耗时的App，有针对性地优化。运行后需要在浏览器手动打开对应IP:端口。
 - port：更改端口号，默认8000
 
 ![bcs.gantt](bcs.gantt.png)
