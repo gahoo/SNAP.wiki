@@ -264,6 +264,14 @@ snap task attach -p 170 -t 1
 查看任务内部各进程资源消耗状况。执行命令后，在浏览器中输入相应的IP和端口号即可查看。当采集数据点较多的时候，由于传输数据较多，绘图速度会受影响。
 上方的`Filter Rows`可用于筛选出指定的数据，减少绘图量。例如可以选出cpu消耗大于10%的进程。
 
+```bash
+# 查看单个任务的资源消耗
+snap task profile -proj A107 -id 52
+
+# 查看App ReadsRandomInGene对应所有任务的资源消耗
+snap task profile -proj A107 -app ReadsRandomInGene
+```
+
 ### overview
 查看任务整体的资源消耗，主要包括CPU、内存、磁盘三个方面的消耗。CPU和内存都以百分比形式展示，磁盘消耗的单位有误，应乘1000。
 ![profile.overview](profile.overview.png)
@@ -282,11 +290,3 @@ snap task attach -p 170 -t 1
 ![profile.detail.scatter1](profile.detail.scatter1.png)
 ![profile.detail.scatter1](profile.detail.scatter2.png)
 ![profile.detail.box1](profile.detail.box1.png)
-
-```bash
-# 查看单个任务的资源消耗
-snap task profile -proj A107 -id 52
-
-# 查看App ReadsRandomInGene对应所有任务的资源消耗
-snap task profile -proj A107 -app ReadsRandomInGene
-```
