@@ -240,3 +240,14 @@ snap bcs inspect -p 170 -inputs /pipeline/RNA_pipeline/lncRNA/lncRNA_v2.1/:oss:/
 # 延长使用时间至一小时
 snap bcs inspect -p 170 -timeout 3600
 ```
+
+## gantt
+查看项目任务运行时间。可按Module、App、Task、Instance级别查看运行时间与等待时间。可用于快速找出运行最为耗时的App，有针对性地优化。
+- port：更改端口号，默认8000
+
+![bcs.gantt](bcs.gantt.png)
+![bcs.gantt.boxplot](bcs.gantt.boxplot.png)
+
+```bash
+snap bcs gantt
+```
