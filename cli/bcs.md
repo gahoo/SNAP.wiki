@@ -1,6 +1,7 @@
 # Bcs
 与阿里云上运行项目相关的子命令。
 ## config
+### 核心基本设置
 在阿里上调度任务之前，需要先配置相关参数。包括：
 - 授权：`accesskey_id`，`accesskey_secret`，阿里云身份认证使用，需要保管好
 - 存储：`bucket`，数据存放的Bucket
@@ -15,6 +16,26 @@
 snap bcs config -accesskey_id xxxxxxxxxxxxxxxx -accesskey_secret xxxxxxxxxxxxxxx -bucket igenecode-bcs -region cn-hangzhou
 #snap bcs config -accesskey_id xxxxxxxxxxxxxxxx -accesskey_secret xxxxxxxxxxxxxxx -bucket igenecode-bcs -region cn-hangzhou -registry_path docker-images -image img-ubuntu
 ```
+
+### VPC网络设置
+正确设置VPC网络，才能使用容器内调试等高级功能
+- vpc_id：VPC网络的ID
+- vpc_cidr_block：VPC网络[CIDR](https://zh.wikipedia.org/wiki/%E6%97%A0%E7%B1%BB%E5%88%AB%E5%9F%9F%E9%97%B4%E8%B7%AF%E7%94%B1)块的分配，建议设置为172.16.20.0/20
+- tmate_server：搭载了tmate服务的IP
+
+### 资源统计
+设置对任务进行profile的时间间隔
+- benchmark_interval：进程资源消耗的采样时间间隔，单位是分钟
+
+### 钉钉消息通知
+若要使用钉钉提醒功能，需要设置以下参数
+- access_token：钉钉群机器人的访问token
+- mobile：注册钉钉的手机号
+
+access_token可在桌面版钉钉按以下路径查到：
+![dingding.group](dingding.group.png)
+![dingding.robot](dingding.robot.png)
+![dingding.access_token](dingding.access_token.png)
 
 ## stat
 项目相关的宏观统计。包括项目执行进度，运行时间，存储占用，成本的统计。
