@@ -156,7 +156,7 @@ snap task update -p BYHKTW00320170-test -id 2 -mappings 54 55
 ```
 
 ## 任务操作
-`restart`、`retry`、`redo`、`stop`、`clean`、`submit`、`kill`、`sync`操作逻辑是相同的，都是对符合要求的任务执行相应的操作。当批量操作时，可以用`-yes`参数自动确认。其中`kill`本质上是先`stop`然后再`clean`。`sync`则是同步单个任务的状态，而不会影响到其他任务。建议使用这些子命令控制任务的状态，尽量避免使用`update`和`submit`此类直接修改任务状态的命令。永远不要使用阿里官方的bcs工具来删除已经提交上去的任务。如果报错，说明不支持目前的任务状态不支持此命令。
+`restart`、`retry`、`redo`、`stop`、`clean`、`submit`、`kill`、`sync`操作逻辑是相同的，都是对符合要求的任务执行相应的操作。当批量操作时，可以用`-yes`参数自动确认。其中`kill`本质上是先`stop`然后再`clean`，最终状态是`failed`。`sync`则是同步单个任务的状态，而不会影响到其他任务。建议使用这些子命令控制任务的状态，尽量避免使用`update`和`submit`此类直接修改任务状态的命令。永远不要使用阿里官方的bcs工具来删除已经提交上去的任务。如果报错，说明不支持目前的任务状态不支持此命令，参考前面的[状态转换图](#status transition)确定当前状态支持的命令。
 
 [![asciicast](https://asciinema.org/a/VXZ1sHW15LlTNutqhOHjqDtmN.png)](https://asciinema.org/a/VXZ1sHW15LlTNutqhOHjqDtmN)
 
