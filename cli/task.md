@@ -4,8 +4,8 @@
 - id：任务ID，支持筛选或操作多个任务
 - shell：支持脚本路径任意字符的模糊查询，包括文件名和目录
 - status：任务状态，包括`created`、`pending`、`waiting`、`running`、`stopped`、`failed`、`finished`、`cleaned`
-- app：任务所属App名称
-- module：任务所属模块名称
+- app：任务所属App名称，支持筛选多个App
+- module：任务所属模块名称，支持筛选多个模块
 - yes：自动确认对任务的操作
 
 `restart`、`retry`、`redo`、`stop`、`clean`、`submit`操作逻辑是相同的，都是依据上面列出来的参数筛选出符合要求的任务，然后执行相应的操作。任务状态`status`的相互转变是有限制的，例如不能`retry`一个处于`finished`状态的任务，只能`redo`；而处于`failed`状态的任务只能`retry`不能`redo`。只有`submit`命令是无视状态的，仅限调试使用，否则会导致严重问题。
@@ -29,6 +29,7 @@
 - is_not_write：不是输出文件
 - is_immediate：是中间文件，即同时是输出也是输入文件
 - is_not_immediate：不是中间文件，即只是输出或输入文件中的一种
+- fuzzy：是否模糊匹配source或destination
 - cost：输出每个任务的成本，需要先调用`bcs cost`子命令加`-bill`参数对账
 
 这些参数可以方便地筛选出与某些文件相关的任务。
@@ -68,6 +69,7 @@ snap task list -p BYHKTW00320170-test -module Filter -cost
 - jobs：阿里上的的作业（job），一个任务（task）可能会有多个job
 - instance：需配合`jobs`参数使用，添加每次作业的实例信息
 - mappings：文件映射关系表，包括容器内/本地与OSS上文件的对应关系，以及是否输出文件和是否中间文件的信息。OSS上的文件用颜色说明是否存在，绿色为存在，红色为不存在
+- size：配合`mappings`参数使用，显示每个mapping的大小
 - depends：任务的依赖关系，即当前任务被哪些任务依赖，又依赖于哪些任务
 - script：任务的脚本内容
 
@@ -82,7 +84,7 @@ snap task show -p BYHKTW00320170-test -id 2 -jobs
 # 查看每个作业所使用的实例信息
 snap task show -p BYHKTW00320170-test -id 2 -jobs -instance
 # 查看任务的文件映射关系
-snap task show -p BYHKTW00320170-test -id 2 -mappings
+snap task show -p BYHKTW00320170-test -id 2 -mappings -size
 # 查看任务的依赖关系
 snap task show -p BYHKTW00320170-test -id 2 -depends
 # 查看任务的脚本内容
@@ -126,10 +128,13 @@ snap task debug -p BYHKTW00320170-test -id 2
 - instance：实例类型
 - cpu：CPU核数
 - mem：内存大小
+- docker_image：容器镜像
 - disk_type：磁盘类型
 - disk_size：磁盘大小，单位是G
+- debug/no-debug：是否开启容器内调试功能，默认关闭
+- benchmark/no-benchmark：是否开启性能记录，默认开启。`profile`子命令依赖于此
 - state：任务状态，不建议直接修改。仅测试时使用
-- mappings：映射关系的增删改
+- mappings：映射关系的修改，输入为mapping id。修改后会直接覆盖任务原有的映射关系
 
 [![asciicast](https://asciinema.org/a/k0f9Jrz5smjJylbiqtN6e2JeG.png)](https://asciinema.org/a/k0f9Jrz5smjJylbiqtN6e2JeG)
 
@@ -146,18 +151,12 @@ snap task update -p BYHKTW00320170-test -id 2 -disk_type None -disk_size 10
 # 修改任务状态，除了调试不建议使用
 # snap task update -p BYHKTW00320170-test -id 2 -state finished
 
-# 修改映射关系，支持同时处理多个，空格隔开
-# 格式为mapping_id,name,source,destination,is_write,is_immediate
-
-# 修改映射关系，需要指定mapping_id
-snap task update -p BYHKTW00320170-test -id 2 -mappings 54
-
-# 删除映射关系，不指定mapping_id即可
-snap task update -p BYHKTW00320170-test -id 2 -mappings
+# 修改映射关系，需要指定mapping_id，支持多个
+snap task update -p BYHKTW00320170-test -id 2 -mappings 54 55
 ```
 
 ## 任务操作
-`restart`、`retry`、`redo`、`stop`、`clean`、`submit`操作逻辑是相同的，都是对符合要求的任务执行相应的操作。当批量操作时，可以用`-yes`参数自动确认。
+`restart`、`retry`、`redo`、`stop`、`clean`、`submit`、`kill`、`sync`操作逻辑是相同的，都是对符合要求的任务执行相应的操作。当批量操作时，可以用`-yes`参数自动确认。其中`kill`本质上是先`stop`然后再`clean`。`sync`则是同步单个任务的状态，而不会影响到其他任务。建议使用这些子命令控制任务的状态，尽量避免使用`update`和`submit`此类直接修改任务状态的命令。永远不要使用阿里官方的bcs工具来删除已经提交上去的任务。如果报错，说明不支持目前的任务状态不支持此命令。
 
 [![asciicast](https://asciinema.org/a/VXZ1sHW15LlTNutqhOHjqDtmN.png)](https://asciinema.org/a/VXZ1sHW15LlTNutqhOHjqDtmN)
 
@@ -206,6 +205,12 @@ snap task list -p BYHKTW00320170-test -id 12 13 14 16 17 18
 
 # 无视任务15的pending状态，直接提交
 # snap task submit -p BYHKTW00320170-test -id 15
+
+# 同步任务15的状态
+# snap task sync -p BYHKTW00320170-test -id 15
+
+# 杀掉所有运行和等待中的任务
+# snap task kill -p BYHKTW00320170-test -status running waiting
 ```
 
 ## cyto
@@ -253,4 +258,35 @@ snap task attach -h
 
 # 进入任务1中进行调试
 snap task attach -p 170 -t 1
+```
+
+## profile
+查看任务内部各进程资源消耗状况。执行命令后，在浏览器中输入相应的IP和端口号即可查看。当采集数据点较多的时候，由于传输数据较多，绘图速度会受影响。
+上方的`Filter Rows`可用于筛选出指定的数据，减少绘图量。例如可以选出cpu消耗大于10%的进程。
+
+### overview
+查看任务整体的资源消耗，主要包括CPU、内存、磁盘三个方面的消耗。CPU和内存都以百分比形式展示，磁盘消耗的单位有误，应乘1000。
+![profile.overview](profile.overview.png)
+
+### detail
+查看具体每个进程在各时间段的资源消耗情况。以此实现有针对性的优化。
+- X-axis：x轴映射的数据，默认为时间
+- Y-axis：y轴映射的数据，默认为%CPU
+- Size：点大小映射的数据
+- Type：散点图或箱线图
+- Mode：`marker`即点，`line`即线
+
+![profile.detail](profile.detail.png)
+
+几种常见的查看方式：
+![profile.detail.scatter1](profile.detail.scatter1.png)
+![profile.detail.scatter1](profile.detail.scatter2.png)
+![profile.detail.box1](profile.detail.box1.png)
+
+```bash
+# 查看单个任务的资源消耗
+snap task profile -proj A107 -id 52
+
+# 查看App ReadsRandomInGene对应所有任务的资源消耗
+snap task profile -proj A107 -app ReadsRandomInGene
 ```
