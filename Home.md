@@ -52,6 +52,8 @@ Docker提供了程序运行时所需要的环境。至少应包括App用到的�
 
 [mapping](cli/mapping)：与文件映射相关的子命令。
 
+[mapping](cli/cluster)：与集群管理相关的子命令。
+
 ## 快速开始
 
 [quick-start](start/quick-start)： 阿里上快速开始执行项目的命令。
