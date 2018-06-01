@@ -3,7 +3,7 @@
 - project：项目ID
 - id：集群ID
 
-除`bind`外，通常只需指定任意一个即可。若`auto_cluster`为True，集群内实例数量会依据任务运行情况自动调整。此命令创建的集群均在VPC网络环境下，因此`bcs.`实例将无法使用。
+除`bind`外，通常只需指定任意一个即可。此命令创建的集群均在VPC网络环境下，因此`bcs.`实例将无法使用。
 
 [![asciicast](https://asciinema.org/a/wsP0D6hUF6CbSPfNswbvLCveS.png)](https://asciinema.org/a/wsP0D6hUF6CbSPfNswbvLCveS)
 
