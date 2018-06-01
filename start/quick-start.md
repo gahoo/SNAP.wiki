@@ -124,7 +124,8 @@ bash oss_remove.sh # 删除大于1G的fq.gz和bam文件
 ```
 
 ## 清理残留任务与文件
+当项目执行完毕后，可能会有僵尸任务和中间文件残留。僵尸任务太多会影响其他项目的执行，中间临时文件会导致不必要的成本开销，务必及时清理掉。
 ```bash
-snap bcs clean -p 198 # 只清理中间文件
+snap bcs clean -p 198 # 只清理中间文件和僵尸任务
 snap bcs clean -p 198 -all_files # 清理所有输出文件
 ```
