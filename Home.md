@@ -9,6 +9,10 @@ cd SNAP
 virtualenv .env
 source .env/bin/activate
 pip install -r requirements.txt
+
+# 修正某些batchcompute版本无VpcId字段的问题
+sed -i "142i 'VpcId': STRING," .env/lib/python2.7/site-packages/batchcompute/resources/cluster.py
+sed -i "142s/^/        /" .env/lib/python2.7/site-packages/batchcompute/resources/cluster.py
 ```
 建议将`snap`路径设置为alias方便使用：`alias snap="/path/to/snap"`
 
