@@ -22,13 +22,13 @@
 
 ```bash
 # 依据项目自动创建集群
-snap cluster create -p Deno
+snap cluster create -proj Deno
 # 创建只有ecs.sn1.medium、ecs.sn1.large实例的集群
-snap cluster create -p Deno -instance ecs.sn1.large ecs.sn1.medium
+snap cluster create -proj Deno -instance ecs.sn1.large ecs.sn1.medium
 # 创建只有ecs.sn1.medium、ecs.sn1.large实例的集群，并设置初始实例数量
-snap cluster create -p Deno -instance ecs.sn1.large ecs.sn1.medium -counts 0 1
+snap cluster create -proj Deno -instance ecs.sn1.large ecs.sn1.medium -counts 0 1
 # 创建时设置集群磁盘信息
-snap cluster create -p Deno -disk_type Data.cloud_ssd -disk_size 60 -mount_point /data/
+snap cluster create -proj Deno -disk_type Data.cloud_ssd -disk_size 60 -mount_point /data/
 ```
 
 ## bind
