@@ -57,6 +57,17 @@ snap cluster scale -p Deno -instance ecs.sn1.large -counts 1
 snap cluster scale -p Deno -instance ecs.sn1.large ecs.sn1.medium -counts 1 0
 ```
 
+## bid
+修改集群内实例竞价。
+```bash
+# 调整实例竞价
+snap cluster bid -proj Deno -instance ecs.sn1.medium -price_limit 0.18 -strategy SpotWithPriceLimit
+# 调整实例竞价为自动出价
+snap cluster bid -proj Deno -instance ecs.sn1.medium -strategy SpotAsPriceGo
+# 同时修改多个实例出价
+snap cluster bid -proj Deno -instance ecs.sn1.medium ecs.sn2.xlarge -price_limit 0.09 0.48
+```
+
 ## delete
 删除集群。项目执行完毕后，切记要将集群删除。
 
