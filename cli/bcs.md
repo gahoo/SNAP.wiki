@@ -173,6 +173,30 @@ snap bcs clean -p BYHKTW00320170-test
 snap bcs clean -p BYHKTW00320170-test -all_files
 ```
 
+## resume
+若配置文件写错，导致生成的脚本或mapping有错，需要重新生成整个项目的时候，会导致目前项目执行的进度丢失。此命令可依据日志文件恢复项目执行进度，继续从上次中断的地方执行项目。需要注意的是，处于Waiting状态的任务无法被恢复，所以需要先把这些任务停止掉。
+
+[![asciicast](https://asciinema.org/a/BFVmjNGq0VQipsr7zk0mxFxt2.png)](https://asciinema.org/a/BFVmjNGq0VQipsr7zk0mxFxt2)
+
+```bash
+# 停止自动任务投递
+snap bcs cron -p BYHKWH0282018060601-B156 -delete
+# 停止等待中的任务
+snap task stop -p B156 -status waiting
+# 依据修改后的配置文件parameter.conf重新生成项目脚本与mapping
+snap pipe build -name RNAdenovo -param parameter.conf -overwrite
+# 重新上传修正后的脚本
+snap mapping sync -p B156 -name sh -estimate_size -overwrite
+# 恢复项目进度
+snap bcs resume -p B156
+# 查看任务状态
+snap bcs stat -p B156
+# 检查任务依赖关系
+snap task cyto -proj B156
+# 重新开始任务投递
+snap bcs cron -p BYHKWH0282018060601-B156 -delete
+```
+
 ## cost
 项目执行完毕后，或执行过程中统计项目的开销核算。由于阿里详单是每天统计前一天的数据，所以要精确计算成本必须等项目完成后一天。详单要事先准备好，阿里的机子上每天会将详单下载至`/home/lijiaping/costs/`。`bcs stat`和`task list`子命令中的`-cost`参数需要先用此命令核算才能计算出正确的成本。
 
