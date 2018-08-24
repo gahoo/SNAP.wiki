@@ -1,0 +1,7058 @@
+{
+  "width": 181,
+  "stdout": [
+    [
+      0.054954,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000252,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000151,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      9.8e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      0.776915,
+      "s"
+    ],
+    [
+      0.100688,
+      "\bsn"
+    ],
+    [
+      0.108848,
+      "a"
+    ],
+    [
+      0.073325,
+      "p"
+    ],
+    [
+      0.120032,
+      " "
+    ],
+    [
+      0.213757,
+      "p"
+    ],
+    [
+      0.100814,
+      "i"
+    ],
+    [
+      0.116372,
+      "p"
+    ],
+    [
+      0.094379,
+      "e"
+    ],
+    [
+      0.827022,
+      " "
+    ],
+    [
+      0.52863,
+      "-"
+    ],
+    [
+      0.246585,
+      "h"
+    ],
+    [
+      0.207488,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000583,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.474579,
+      "usage: snap pipe [-h]\r\n                 {parameter,add,list,switch,upgrade,deploy,remove,show,build}\r\n                 ...\r\n\r\nNew, Build, Test, Run\r\n\r\npositional arguments:\r\n  {parameter,add,list,switch,upgrade,deploy,remove,show,build}\r\n    parameter           PIPE workflow parameter template\r\n    add                 install new pipelines.\r\n    list                list installed pipelines.\r\n    switch              switch pipeline version.\r\n"
+    ],
+    [
+      5.5e-05,
+      "    upgrade             pull and switch to latest version.\r\n    deploy              deploy pipeline to Aliyun OSS.\r\n    remove              remove pipeline on Aliyun OSS and local.\r\n    show                show pipeline detail informatioin\r\n    build               PIPE build shell and dependencies\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n"
+    ],
+    [
+      0.120115,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.762067,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.387211,
+      "s"
+    ],
+    [
+      0.1178,
+      "\bsn"
+    ],
+    [
+      0.103458,
+      "a"
+    ],
+    [
+      0.105526,
+      "p"
+    ],
+    [
+      0.142318,
+      " "
+    ],
+    [
+      0.500993,
+      "p"
+    ],
+    [
+      0.108094,
+      "i"
+    ],
+    [
+      0.113983,
+      "p"
+    ],
+    [
+      0.146037,
+      "e"
+    ],
+    [
+      0.532387,
+      " "
+    ],
+    [
+      0.191769,
+      "a"
+    ],
+    [
+      0.182301,
+      "d"
+    ],
+    [
+      0.105484,
+      "d"
+    ],
+    [
+      0.142011,
+      " "
+    ],
+    [
+      0.418739,
+      "-"
+    ],
+    [
+      0.246866,
+      "h"
+    ],
+    [
+      0.210656,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      8.5e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.471208,
+      "usage: snap pipe add [-h] -url URL [-name NAME] [-destination DESTINATION]\r\n                     [-overwrite]\r\n\r\nThis command will add pipeline to local for easy install and deploy. Install new pipelines.\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  -url URL              the git repos url to the pipeline\r\n  -name NAME            the pipeline name\r\n  -destination DESTINATION\r\n                        where to place pipeline\r\n  -overwrite            overwrite existed pipeline.\r\n"
+    ],
+    [
+      0.12139,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.8e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000121,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 在线安装流程"
+    ],
+    [
+      1.505319,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.7e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000118,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe add -h"
+    ],
+    [
+      1.280765,
+      "\b \b"
+    ],
+    [
+      0.511877,
+      "u"
+    ],
+    [
+      0.133202,
+      "r"
+    ],
+    [
+      0.075766,
+      "l"
+    ],
+    [
+      0.224498,
+      " "
+    ],
+    [
+      0.616284,
+      "ssh://git@gitlab.igenecode.com:10022/RNA/PIPE_RNAdenovo.git"
+    ],
+    [
+      0.500529,
+      " "
+    ],
+    [
+      0.301129,
+      "-"
+    ],
+    [
+      0.237241,
+      "n"
+    ],
+    [
+      0.112126,
+      "a"
+    ],
+    [
+      0.099426,
+      "m"
+    ],
+    [
+      0.100974,
+      "e"
+    ],
+    [
+      0.18408,
+      " "
+    ],
+    [
+      0.520407,
+      "R"
+    ],
+    [
+      0.114493,
+      "N"
+    ],
+    [
+      0.108738,
+      "A"
+    ],
+    [
+      0.63896,
+      "d"
+    ],
+    [
+      0.174515,
+      "e"
+    ],
+    [
+      0.176646,
+      "n"
+    ],
+    [
+      0.172167,
+      "ov"
+    ],
+    [
+      0.171323,
+      "o"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "\rDownloading 364.0 \rDownloading 1.66666666667 "
+    ],
+    [
+      8.2e-05,
+      "\rDownloading 3.33333333333 \rDownloading 5.0 \rDownloading 6.66666666667 \rDownloading 8.33333333333 \rDownloading 10.0 "
+    ],
+    [
+      5.4e-05,
+      "\rDownloading 11.6666666667 \rDownloading 13.3333333333 "
+    ],
+    [
+      6.4e-05,
+      "\rDownloading 15.0 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 16.6666666667 \rDownloading 18.3333333333 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 20.0 "
+    ],
+    [
+      3.3e-05,
+      "\rDownloading 21.6666666667 \rDownloading 23.3333333333 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 25.0 "
+    ],
+    [
+      7.5e-05,
+      "\rDownloading 26.6666666667 "
+    ],
+    [
+      5.2e-05,
+      "\rDownloading 28.3333333333 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 30.0 \rDownloading 31.6666666667 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 33.3333333333 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 35.0 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 36.6666666667 "
+    ],
+    [
+      6.6e-05,
+      "\rDownloading 38.3333333333 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 40.0 \rDownloading 41.6666666667 "
+    ],
+    [
+      3.6e-05,
+      "\rDownloading 43.3333333333 \rDownloading 45.0 "
+    ],
+    [
+      9.8e-05,
+      "\rDownloading 46.6666666667 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 48.3333333333 \rDownloading 50.0 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 51.6666666667 "
+    ],
+    [
+      3.8e-05,
+      "\rDownloading 53.3333333333 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 55.0 \rDownloading 56.6666666667 "
+    ],
+    [
+      3.6e-05,
+      "\rDownloading 58.3333333333 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 60.0 \rDownloading 61.6666666667 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 63.3333333333 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 65.0 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 66.6666666667 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 68.3333333333 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 70.0 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 71.6666666667 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 73.3333333333 \rDownloading 75.0 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 76.6666666667 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 78.3333333333 \rDownloading 80.0 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 81.6666666667 "
+    ],
+    [
+      5.5e-05,
+      "\rDownloading 83.3333333333 \rDownloading 85.0 "
+    ],
+    [
+      5.1e-05,
+      "\rDownloading 86.6666666667 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 88.3333333333 \rDownloading 90.0 "
+    ],
+    [
+      2.5e-05,
+      "\rDownloading 91.6666666667 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 93.3333333333 "
+    ],
+    [
+      5.4e-05,
+      "\rDownloading 95.0 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 96.6666666667 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 98.3333333333 \rDownloading 100.0 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 100.0 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 0.274725274725 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 1.0989010989 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 2.1978021978 "
+    ],
+    [
+      5.5e-05,
+      "\rDownloading 3.02197802198 "
+    ],
+    [
+      5.2e-05,
+      "\rDownloading 4.12087912088 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 5.21978021978 "
+    ],
+    [
+      7.6e-05,
+      "\rDownloading 6.04395604396 "
+    ],
+    [
+      4.4e-05,
+      "\rDownloading 7.14285714286 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 8.24175824176 \rDownloading 9.06593406593 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 10.1648351648 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 11.2637362637 \rDownloading 12.0879120879 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 13.1868131868 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 14.010989011 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 15.1098901099 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 16.2087912088 \rDownloading 17.032967033 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 18.1318681319 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 19.2307692308 "
+    ],
+    [
+      6.5e-05,
+      "\rDownloading 20.0549450549 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 21.1538461538 \rDownloading 22.2527472527 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 23.0769230769 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 24.1758241758 \rDownloading 25.0 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 26.0989010989 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 27.1978021978 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 28.021978022 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 29.1208791209 \rDownloading 30.2197802198 "
+    ],
+    [
+      2.5e-05,
+      "\rDownloading 31.043956044 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 32.1428571429 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 33.2417582418 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 34.0659340659 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 35.1648351648 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 36.2637362637 \rDownloading 37.0879120879 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 38.1868131868 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 39.010989011 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 40.1098901099 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 41.2087912088 "
+    ],
+    [
+      5e-05,
+      "\rDownloading 42.032967033 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 43.1318681319 \rDownloading 44.2307692308 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 45.0549450549 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 46.1538461538 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 47.2527472527 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 48.0769230769 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 49.1758241758 "
+    ],
+    [
+      5.9e-05,
+      "\rDownloading 50.0 \rDownloading 51.0989010989 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 52.1978021978 \rDownloading 53.021978022 "
+    ],
+    [
+      4.4e-05,
+      "\rDownloading 54.1208791209 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 55.2197802198 \rDownloading 56.043956044 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 57.1428571429 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 58.2417582418 "
+    ],
+    [
+      5.4e-05,
+      "\rDownloading 59.0659340659 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 60.1648351648 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 61.2637362637 \rDownloading 62.0879120879 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 63.1868131868 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 64.010989011 "
+    ],
+    [
+      5.1e-05,
+      "\rDownloading 65.1098901099 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 66.2087912088 "
+    ],
+    [
+      5.4e-05,
+      "\rDownloading 67.032967033 \rDownloading 68.1318681319 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 69.2307692308 "
+    ],
+    [
+      3.3e-05,
+      "\rDownloading 70.0549450549 \rDownloading 71.1538461538 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 72.2527472527 "
+    ],
+    [
+      5.5e-05,
+      "\rDownloading 73.0769230769 "
+    ],
+    [
+      1.4e-05,
+      "\rDownloading 74.1758241758 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 75.0 "
+    ],
+    [
+      0.000188,
+      "\rDownloading 76.0989010989 "
+    ],
+    [
+      6e-05,
+      "\rDownloading 77.1978021978 \rDownloading 78.021978022 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 79.1208791209 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 80.2197802198 \rDownloading 81.043956044 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 82.1428571429 \rDownloading 83.2417582418 "
+    ],
+    [
+      9.8e-05,
+      "\rDownloading 84.0659340659 \rDownloading 85.1648351648 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 86.2637362637 \rDownloading 87.0879120879 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 88.1868131868 "
+    ],
+    [
+      3.5e-05,
+      "\rDownloading 89.010989011 "
+    ],
+    [
+      4.4e-05,
+      "\rDownloading 90.1098901099 \rDownloading 91.2087912088 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 92.032967033 "
+    ],
+    [
+      6.1e-05,
+      "\rDownloading 93.1318681319 "
+    ],
+    [
+      4.4e-05,
+      "\rDownloading 94.2307692308 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 95.0549450549 \rDownloading 96.1538461538 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 97.2527472527 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 98.0769230769 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 99.1758241758 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 100.0 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 100.0 56.51 KiB | 0 bytes/s"
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 0.0 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 12.2093023256 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 22.0930232558 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 25.0 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 27.3255813953 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 28.488372093 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 33.1395348837 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 35.4651162791 \rDownloading 37.2093023256 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 38.9534883721 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 42.4418604651 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 43.023255814 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 44.1860465116 "
+    ],
+    [
+      5.5e-05,
+      "\rDownloading 45.3488372093 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 54.0697674419 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 56.3953488372 \rDownloading 62.2093023256 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 63.3720930233 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 66.8604651163 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 71.511627907 "
+    ],
+    [
+      4.4e-05,
+      "\rDownloading 76.1627906977 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 85.4651162791 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 87.7906976744 \rDownloading 90.6976744186 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 93.023255814 \rDownloading 94.1860465116 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 96.511627907 "
+    ],
+    [
+      3.3e-05,
+      "\rDownloading 98.8372093023 \rDownloading 100.0 "
+    ],
+    [
+      0.019243,
+      "\rDownloading 100.0 "
+    ],
+    [
+      0.028195,
+      "\r\n"
+    ],
+    [
+      0.062745,
+      "Updating Denovo_Assembly/Denovo_Trinity, 57f1f2b3c4b9504bebe0fb2bef4cb1d1c695d7e8\r\n"
+    ],
+    [
+      0.983138,
+      "Updating Denovo_Assembly/tgicl, e8a18b91785fc25e2ac0834c2deb4109b2239dc2\r\n"
+    ],
+    [
+      1.029387,
+      "Updating Denovo_Assembly/Assembly_stat, 56d43905f8e30e1f7878efcec9a971aaa8822456\r\n"
+    ],
+    [
+      0.851332,
+      "Updating Denovo_Assembly/Assembly_QC, b61a6b54c0b855ba784756fbcbd1c423cd25eb39\r\n"
+    ],
+    [
+      0.833731,
+      "Updating Annotation/Annotation_blastx, 023fef2db3c60aadfd4e0237480885ef57dec13f\r\n"
+    ],
+    [
+      0.875363,
+      "Updating Annotation/Annotation_blastn, 3ef202579a8f62644ce445be1e974c418e14000b\r\n"
+    ],
+    [
+      0.800172,
+      "Updating Annotation/Annotation_diamond, 1db7f3944e2d0b6aa399aced345cfc6b55a7df4e\r\n"
+    ],
+    [
+      0.810301,
+      "Updating Annotation/Process_cog, b0b31e90265ed978a0fac75027d0650a09881b39\r\n"
+    ],
+    [
+      0.829199,
+      "Updating Annotation/Process_kegg, 05ded055c6938bc61b9e0936657656ef6d491bfe\r\n"
+    ],
+    [
+      0.846514,
+      "Updating Annotation/Process_swissprot, e8b9cde44c8b5b4dd97bec103bb4b7cf3ab72595\r\n"
+    ],
+    [
+      0.857617,
+      "Updating Annotation/Process_nt, 19ef4ecb00fad154d541fe09205e5d05f1fb6a01\r\n"
+    ],
+    [
+      0.908217,
+      "Updating Annotation/Process_nr, 6e9d85a720a327ba14c053ba4e987ab5ab746596\r\n"
+    ],
+    [
+      0.887509,
+      "Updating Annotation/blast2go, 91e62d010626ed99005fa483fa329fb2077a3e09\r\n"
+    ],
+    [
+      0.771599,
+      "Updating Annotation/Process_go, 3d709cd9b23a642da9cc62b96386b97fbc092992\r\n"
+    ],
+    [
+      0.904077,
+      "Updating Annotation/Annotation_Stat, 2147fd3c252d3c748eb8a0e61ad155cd90b8ac35\r\n"
+    ],
+    [
+      0.916917,
+      "Updating CDS_predict/CDS_ESTScan, f3c3a0483c05216d47d3a3f4ace1d965688a0889\r\n"
+    ],
+    [
+      0.957705,
+      "Updating ClusterDiff/DiffCluster_Pheatmap, 002512f367eb1b6206ae3ae8985c35cbf05e1344\r\n"
+    ],
+    [
+      0.910169,
+      "Updating ClusterDiff/DiffCluster_Kmeans, c44279ba091f2e4bb2336846c436b1c8e6a2252d\r\n"
+    ],
+    [
+      0.827646,
+      "Updating finalReport/executeReport, 7b319f407211b0706d1b6b4c74a39599cc55aa84\r\n"
+    ],
+    [
+      0.917712,
+      "Updating finalReport/tarResult, 9c0ac2afd82ab0a19ed000033efa8c9f246dd08b\r\n"
+    ],
+    [
+      0.905782,
+      "Updating GeneDiffExp/PossionDis_Diff, d2b6a03fdeaf1be9569c88f813168af17c9fb3b7\r\n"
+    ],
+    [
+      0.85956,
+      "Updating GeneDiffExp/DESeq2_Diff, 8aede9eca36ceed916aff53391e5a4bb6e06b712\r\n"
+    ],
+    [
+      0.951376,
+      "Updating GeneDiffExp/EBSeq_Diff, ac9940b860edbf8b80346fc8233a8a8f5a09c2e9\r\n"
+    ],
+    [
+      0.907752,
+      "Updating GeneDiffExp/NOISeq_Diff, 6c479f1895d6ebfedd22c5d1685c830261734f87\r\n"
+    ],
+    [
+      0.909486,
+      "Updating GeneDiffExp/DiffExp_drawPlot, b61c51134896ac67db8c2e128120ac0658f0e97f\r\n"
+    ],
+    [
+      0.887338,
+      "Updating GeneDiffExp/DiffExp_addDesc, c4aaa80f88752d5e812a205a682e4dad6a11aa6c\r\n"
+    ],
+    [
+      0.760311,
+      "Updating GeneDiffExp/DiffExp_Statistic, 8569fbf884734582fbf37c1b44b79544135e49c6\r\n"
+    ],
+    [
+      0.86351,
+      "Updating GeneDiffExp/DiffExp_Venn, 4e18ccd6127ef7052be4c4b7015b3a9b36716f2a\r\n"
+    ],
+    [
+      0.938684,
+      "Updating GeneExp/build_index_bowtie2, 00d20f0b4baaed548bf620bd5273d2d0b91aa433\r\n"
+    ],
+    [
+      0.887153,
+      "Updating GeneExp/build_index_RSEM, 311101744c5e0d8e3d07e43e5e54158a8354d616\r\n"
+    ],
+    [
+      0.903498,
+      "Updating GeneExp/Alignment_bowtie2, e515a17d85e36859660a612b60b1a5c9dd5572d0\r\n"
+    ],
+    [
+      0.912265,
+      "Updating GeneExp/ReadsRandomInGene, 6e6efef1db6e78dd6da3d3d082f44188f9827957\r\n"
+    ],
+    [
+      0.804729,
+      "Updating GeneExp/GeneExp_RSEM, d6518d265d967ac0e3325ebfa97afffca9fd79a0\r\n"
+    ],
+    [
+      0.926323,
+      "Updating GeneExp/GeneExp_addDesc, 894d6c17d750a199f9756325b8f70d200ca2039a\r\n"
+    ],
+    [
+      0.878501,
+      "Updating GeneExp/GeneExp_Stat, 83a06f660a68b02aef672fa32ca34d090c6f8127\r\n"
+    ],
+    [
+      0.904263,
+      "Updating GeneExp/CorrelationHeatmap, 99efd54b04d2e86674509d760513ee53dc4befdc\r\n"
+    ],
+    [
+      0.812394,
+      "Updating GeneExp/ExpBoxViolin, e9f9766dc5e33487958f04cdbbb5e5af1ab85879\r\n"
+    ],
+    [
+      0.860248,
+      "Updating GeneExp/ExpDistribution, b6b97787ab3b67757ed5aaa443b395072f719a1d\r\n"
+    ],
+    [
+      0.879756,
+      "Updating GeneExp/GeneExpPCA, 2d961f82ef98d40a22197292509a670836d2d7e8\r\n"
+    ],
+    [
+      0.853797,
+      "Updating GeneExp/GeneExpVenn, 288e33ff72c3c3299ded807156244f7ddc35c4a9\r\n"
+    ],
+    [
+      2.5,
+      "Updating GeneExp/HclustTree, f3c458f1f00b7c409f28b1a5f625e15218a8f418\r\n"
+    ],
+    [
+      0.939583,
+      "Updating GO_Hypergeometric/GO_Hypergeometric, 4e738d058e9374bb09317f973749c2abef1f422c\r\n"
+    ],
+    [
+      0.980024,
+      "Updating Miscellaneous/OSS_upload, 20ed1c7457b9839f72c87a78e92663cd2311a829\r\n"
+    ],
+    [
+      0.901108,
+      "Updating Pathway_Hypergeometric/Pathway_Hypergeometric, 10d3aac33f79720a7c3a15e5511f9a99aa683dd4\r\n"
+    ],
+    [
+      0.877932,
+      "Updating SnpIndel_GATK/index_HISAT, 99737445fc7639ce9e50bffd64696852ac4c4559\r\n"
+    ],
+    [
+      0.780766,
+      "Updating SnpIndel_GATK/build_index_samtools, 51763ed956fd05b0295179ec88e8e11f828916bd\r\n"
+    ],
+    [
+      0.848477,
+      "Updating SnpIndel_GATK/GenomeMapping_HISAT, 4d7d9a5839eb38d998e58082789e9e0549a811f9\r\n"
+    ],
+    [
+      0.928994,
+      "Updating SnpIndel_GATK/bamSort_picard, 6448855bc81c8b47a7ddcce8408b3473082747e3\r\n"
+    ],
+    [
+      0.916741,
+      "Updating SnpIndel_GATK/markDup_VCF_GATK, ddf29d432d7c7dbafd962778bf23b9d312785b90\r\n"
+    ],
+    [
+      0.837607,
+      "Updating SnpIndel_GATK/SNP_InDel, a668d9c28e9cb1b1b1c50767c3f40e9d7f5fd6ab\r\n"
+    ],
+    [
+      0.933522,
+      "Updating SnpIndel_GATK/SnpIndel_population, 9ae0f314c8d01092a1c345971a1c2a8c9aca0523\r\n"
+    ],
+    [
+      0.939281,
+      "Updating SnpIndel_GATK/SnpIndel_Stat, ef6475344d34623481e3f8dfec13264869a9e291\r\n"
+    ],
+    [
+      0.838624,
+      "Updating SSR_predict/SSR_MISA, 7fd4d7f4eaa69bb5d44f81d20b1aa3ce106994bd\r\n"
+    ],
+    [
+      0.829957,
+      "Updating TFpredict/TFpredict_Hmmsearch, 412f613a1303052788e40a799395568d5d63e7bf\r\n"
+    ],
+    [
+      1.080508,
+      "Updating Miscellaneous/OSS_remove, 545b1e1cb761f42b9e84eb7e90e212dbd82c601f\r\n"
+    ],
+    [
+      0.893076,
+      "Updating Denovo_Assembly/BUSCO_stat, e63699b70c4ba2f4110fabd978b38cf7c06472ff\r\n"
+    ],
+    [
+      0.835203,
+      "Updating Denovo_Assembly/Assembly_BUSCO, cd28445e8dc8a98871119c9c28771ec9903dabf3\r\n"
+    ],
+    [
+      0.820355,
+      "\r\nnew pipe added, using v2.1_5\r\n"
+    ],
+    [
+      0.143349,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      9.7e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.6e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe add -url ssh://git@gitlab.igenecode.com:10022/RNA/PIPE_RNAdenovo.git -name RNAdenovo"
+    ],
+    [
+      1.430288,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000266,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.429101,
+      "\u001b[93mpipe already exists\u001b[0m\r\n"
+    ],
+    [
+      0.007411,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000103,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 若本地已存在，覆盖安装"
+    ],
+    [
+      0.93294,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000152,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.700446,
+      "snap pipe add -url ssh://git@gitlab.igenecode.com:10022/RNA/PIPE_RNAdenovo.git -name RNAdenovo"
+    ],
+    [
+      0.57952,
+      " "
+    ],
+    [
+      0.304397,
+      "-"
+    ],
+    [
+      0.289003,
+      "o"
+    ],
+    [
+      0.142653,
+      "v"
+    ],
+    [
+      0.136028,
+      "e"
+    ],
+    [
+      0.080873,
+      "r"
+    ],
+    [
+      0.584355,
+      "w"
+    ],
+    [
+      0.206987,
+      "r"
+    ],
+    [
+      0.129657,
+      "i"
+    ],
+    [
+      0.17108,
+      "t"
+    ],
+    [
+      0.037177,
+      "e"
+    ],
+    [
+      1.257663,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "\rDownloading 364.0 \rDownloading 1.66666666667 "
+    ],
+    [
+      7.8e-05,
+      "\rDownloading 3.33333333333 \rDownloading 5.0 \rDownloading 6.66666666667 \rDownloading 8.33333333333 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 10.0 \rDownloading 11.6666666667 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 13.3333333333 \rDownloading 15.0 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 16.6666666667 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 18.3333333333 "
+    ],
+    [
+      6e-05,
+      "\rDownloading 20.0 "
+    ],
+    [
+      4e-05,
+      "\rDownloading 21.6666666667 "
+    ],
+    [
+      5e-05,
+      "\rDownloading 23.3333333333 \rDownloading 25.0 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 26.6666666667 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 28.3333333333 \rDownloading 30.0 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 31.6666666667 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 33.3333333333 \rDownloading 35.0 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 36.6666666667 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 38.3333333333 \rDownloading 40.0 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 41.6666666667 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 43.3333333333 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 45.0 \rDownloading 46.6666666667 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 48.3333333333 "
+    ],
+    [
+      5.2e-05,
+      "\rDownloading 50.0 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 51.6666666667 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 53.3333333333 \rDownloading 55.0 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 56.6666666667 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 58.3333333333 \rDownloading 60.0 "
+    ],
+    [
+      8.1e-05,
+      "\rDownloading 61.6666666667 "
+    ],
+    [
+      0.001081,
+      "\rDownloading 63.3333333333 "
+    ],
+    [
+      6.1e-05,
+      "\rDownloading 65.0 \rDownloading 66.6666666667 \rDownloading 68.3333333333 \rDownloading 70.0 \rDownloading 71.6666666667 \rDownloading 73.3333333333 \rDownloading 75.0 \rDownloading 76.6666666667 \rDownloading 78.3333333333 \rDownloading 80.0 \rDownloading 81.6666666667 \rDownloading 83.3333333333 \rDownloading 85.0 \rDownloading 86.6666666667 \rDownloading 88.3333333333 \rDownloading 90.0 \rDownloading 91.6666666667 \rDownloading 93.3333333333 \rDownloading 95.0 \rDownloading 96.6666666667 \rDownloading 98.3333333333 \rDownloading 100.0 \rDownloading 100.0 \rDownloading 0.274725274725 \rDownloading 1.0989010989 \rDownloading 2.1978021978 \rDownloading 3.02197802198 \rDownloading 4.12087912088 \rDownloading 5.21978021978 \rDownloading 6.04395604396 \rDownloading 7.14285714286 \rDownloading 8.24175824176 \rDownloading 9.06593406593 \rDownloading 10.1648351648 \rDownloading 11.2637362637 \rDownloading 12.0879120879 \rDownloading 13.1868131868 \rDownloading 14.010989011 \rDownloading 15.1098901099 \rDownloading 16.2087912088 \rDownloading 17.032967033"
+    ],
+    [
+      5.7e-05,
+      " \rDownloading 18.1318681319 \rDownloading 19.2307692308 \rDownloading 20.0549450549 \rDownloading 21.1538461538 \rDownloading 22.2527472527 \rDownloading 23.0769230769 \rDownloading 24.1758241758 \rDownloading 25.0 \rDownloading 26.0989010989 \rDownloading 27.1978021978 \rDownloading 28.021978022 \rDownloading 29.1208791209 \rDownloading 30.2197802198 \rDownloading 31.043956044 \rDownloading 32.1428571429 \rDownloading 33.2417582418 \rDownloading 34.0659340659 \rDownloading 35.1648351648 \rDownloading 36.2637362637 \rDownloading 37.0879120879 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 38.1868131868 \rDownloading 39.010989011 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 40.1098901099 \rDownloading 41.2087912088 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 42.032967033 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 43.1318681319 \rDownloading 44.2307692308 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 45.0549450549 "
+    ],
+    [
+      3.3e-05,
+      "\rDownloading 46.1538461538 \rDownloading 47.2527472527 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 48.0769230769 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 49.1758241758 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 50.0 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 51.0989010989 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 52.1978021978 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 53.021978022 "
+    ],
+    [
+      8.6e-05,
+      "\rDownloading 54.1208791209 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 55.2197802198 \rDownloading 56.043956044 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 57.1428571429 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 58.2417582418 \rDownloading 59.0659340659 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 60.1648351648 \rDownloading 61.2637362637 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 62.0879120879 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 63.1868131868 \rDownloading 64.010989011 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 65.1098901099 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 66.2087912088 "
+    ],
+    [
+      5.2e-05,
+      "\rDownloading 67.032967033 \rDownloading 68.1318681319 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 69.2307692308 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 70.0549450549 \rDownloading 71.1538461538 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 72.2527472527 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 73.0769230769 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 74.1758241758 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 75.0 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 76.0989010989 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 77.1978021978 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 78.021978022 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 79.1208791209 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 80.2197802198 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 81.043956044 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 82.1428571429 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 83.2417582418 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 84.0659340659 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 85.1648351648 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 86.2637362637 "
+    ],
+    [
+      6.4e-05,
+      "\rDownloading 87.0879120879 "
+    ],
+    [
+      2e-05,
+      "\rDownloading 88.1868131868 "
+    ],
+    [
+      2.5e-05,
+      "\rDownloading 89.010989011 "
+    ],
+    [
+      9.9e-05,
+      "\rDownloading 90.1098901099 "
+    ],
+    [
+      2.5e-05,
+      "\rDownloading 91.2087912088 "
+    ],
+    [
+      8e-05,
+      "\rDownloading 92.032967033 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 93.1318681319 "
+    ],
+    [
+      5.2e-05,
+      "\rDownloading 94.2307692308 "
+    ],
+    [
+      4.7e-05,
+      "\rDownloading 95.0549450549 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 96.1538461538 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 97.2527472527 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 98.0769230769 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 99.1758241758 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 100.0 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 100.0 56.51 KiB | 0 bytes/s"
+    ],
+    [
+      5.8e-05,
+      "\rDownloading 0.0 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 14.5348837209 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 20.9302325581 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 24.4186046512 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 29.0697674419 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 30.2325581395 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 31.3953488372 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 32.5581395349 "
+    ],
+    [
+      5.1e-05,
+      "\rDownloading 39.5348837209 "
+    ],
+    [
+      5.8e-05,
+      "\rDownloading 40.1162790698 "
+    ],
+    [
+      5.8e-05,
+      "\rDownloading 41.2790697674 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 43.6046511628 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 44.1860465116 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 45.3488372093 "
+    ],
+    [
+      2.3e-05,
+      "\rDownloading 55.8139534884 "
+    ],
+    [
+      5.9e-05,
+      "\rDownloading 56.3953488372 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 59.3023255814 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 61.0465116279 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 66.8604651163 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 68.023255814 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 70.9302325581 "
+    ],
+    [
+      5.1e-05,
+      "\rDownloading 86.6279069767 "
+    ],
+    [
+      4.6e-05,
+      "\rDownloading 90.1162790698 "
+    ],
+    [
+      4.7e-05,
+      "\rDownloading 92.4418604651 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 93.023255814 "
+    ],
+    [
+      4.7e-05,
+      "\rDownloading 94.1860465116 "
+    ],
+    [
+      4.8e-05,
+      "\rDownloading 97.6744186047 "
+    ],
+    [
+      4.9e-05,
+      "\rDownloading 98.8372093023 "
+    ],
+    [
+      6.1e-05,
+      "\rDownloading 100.0 "
+    ],
+    [
+      0.020891,
+      "\rDownloading 100.0 "
+    ],
+    [
+      0.028398,
+      "\r\n"
+    ],
+    [
+      0.060224,
+      "Updating Denovo_Assembly/Denovo_Trinity, 57f1f2b3c4b9504bebe0fb2bef4cb1d1c695d7e8\r\n"
+    ],
+    [
+      0.940226,
+      "Updating Denovo_Assembly/tgicl, e8a18b91785fc25e2ac0834c2deb4109b2239dc2\r\n"
+    ],
+    [
+      1.054365,
+      "Updating Denovo_Assembly/Assembly_stat, 56d43905f8e30e1f7878efcec9a971aaa8822456\r\n"
+    ],
+    [
+      0.749627,
+      "Updating Denovo_Assembly/Assembly_QC, b61a6b54c0b855ba784756fbcbd1c423cd25eb39\r\n"
+    ],
+    [
+      0.767216,
+      "Updating Annotation/Annotation_blastx, 023fef2db3c60aadfd4e0237480885ef57dec13f\r\n"
+    ],
+    [
+      0.818164,
+      "Updating Annotation/Annotation_blastn, 3ef202579a8f62644ce445be1e974c418e14000b\r\n"
+    ],
+    [
+      0.864024,
+      "Updating Annotation/Annotation_diamond, 1db7f3944e2d0b6aa399aced345cfc6b55a7df4e\r\n"
+    ],
+    [
+      0.792337,
+      "Updating Annotation/Process_cog, b0b31e90265ed978a0fac75027d0650a09881b39\r\n"
+    ],
+    [
+      0.896319,
+      "Updating Annotation/Process_kegg, 05ded055c6938bc61b9e0936657656ef6d491bfe\r\n"
+    ],
+    [
+      0.916829,
+      "Updating Annotation/Process_swissprot, e8b9cde44c8b5b4dd97bec103bb4b7cf3ab72595\r\n"
+    ],
+    [
+      0.876635,
+      "Updating Annotation/Process_nt, 19ef4ecb00fad154d541fe09205e5d05f1fb6a01\r\n"
+    ],
+    [
+      0.871989,
+      "Updating Annotation/Process_nr, 6e9d85a720a327ba14c053ba4e987ab5ab746596\r\n"
+    ],
+    [
+      0.865999,
+      "Updating Annotation/blast2go, 91e62d010626ed99005fa483fa329fb2077a3e09\r\n"
+    ],
+    [
+      0.861847,
+      "Updating Annotation/Process_go, 3d709cd9b23a642da9cc62b96386b97fbc092992\r\n"
+    ],
+    [
+      0.854555,
+      "Updating Annotation/Annotation_Stat, 2147fd3c252d3c748eb8a0e61ad155cd90b8ac35\r\n"
+    ],
+    [
+      0.779424,
+      "Updating CDS_predict/CDS_ESTScan, f3c3a0483c05216d47d3a3f4ace1d965688a0889\r\n"
+    ],
+    [
+      0.908679,
+      "Updating ClusterDiff/DiffCluster_Pheatmap, 002512f367eb1b6206ae3ae8985c35cbf05e1344\r\n"
+    ],
+    [
+      0.870328,
+      "Updating ClusterDiff/DiffCluster_Kmeans, c44279ba091f2e4bb2336846c436b1c8e6a2252d\r\n"
+    ],
+    [
+      0.909845,
+      "Updating finalReport/executeReport, 7b319f407211b0706d1b6b4c74a39599cc55aa84\r\n"
+    ],
+    [
+      0.861038,
+      "Updating finalReport/tarResult, 9c0ac2afd82ab0a19ed000033efa8c9f246dd08b\r\n"
+    ],
+    [
+      0.847956,
+      "Updating GeneDiffExp/PossionDis_Diff, d2b6a03fdeaf1be9569c88f813168af17c9fb3b7\r\n"
+    ],
+    [
+      0.926452,
+      "Updating GeneDiffExp/DESeq2_Diff, 8aede9eca36ceed916aff53391e5a4bb6e06b712\r\n"
+    ],
+    [
+      0.846244,
+      "Updating GeneDiffExp/EBSeq_Diff, ac9940b860edbf8b80346fc8233a8a8f5a09c2e9\r\n"
+    ],
+    [
+      0.856986,
+      "Updating GeneDiffExp/NOISeq_Diff, 6c479f1895d6ebfedd22c5d1685c830261734f87\r\n"
+    ],
+    [
+      0.948898,
+      "Updating GeneDiffExp/DiffExp_drawPlot, b61c51134896ac67db8c2e128120ac0658f0e97f\r\n"
+    ],
+    [
+      0.872504,
+      "Updating GeneDiffExp/DiffExp_addDesc, c4aaa80f88752d5e812a205a682e4dad6a11aa6c\r\n"
+    ],
+    [
+      0.776934,
+      "Updating GeneDiffExp/DiffExp_Statistic, 8569fbf884734582fbf37c1b44b79544135e49c6\r\n"
+    ],
+    [
+      0.902257,
+      "Updating GeneDiffExp/DiffExp_Venn, 4e18ccd6127ef7052be4c4b7015b3a9b36716f2a\r\n"
+    ],
+    [
+      0.869136,
+      "Updating GeneExp/build_index_bowtie2, 00d20f0b4baaed548bf620bd5273d2d0b91aa433\r\n"
+    ],
+    [
+      0.828969,
+      "Updating GeneExp/build_index_RSEM, 311101744c5e0d8e3d07e43e5e54158a8354d616\r\n"
+    ],
+    [
+      0.862704,
+      "Updating GeneExp/Alignment_bowtie2, e515a17d85e36859660a612b60b1a5c9dd5572d0\r\n"
+    ],
+    [
+      0.869477,
+      "Updating GeneExp/ReadsRandomInGene, 6e6efef1db6e78dd6da3d3d082f44188f9827957\r\n"
+    ],
+    [
+      0.809045,
+      "Updating GeneExp/GeneExp_RSEM, d6518d265d967ac0e3325ebfa97afffca9fd79a0\r\n"
+    ],
+    [
+      0.892186,
+      "Updating GeneExp/GeneExp_addDesc, 894d6c17d750a199f9756325b8f70d200ca2039a\r\n"
+    ],
+    [
+      0.813975,
+      "Updating GeneExp/GeneExp_Stat, 83a06f660a68b02aef672fa32ca34d090c6f8127\r\n"
+    ],
+    [
+      0.874042,
+      "Updating GeneExp/CorrelationHeatmap, 99efd54b04d2e86674509d760513ee53dc4befdc\r\n"
+    ],
+    [
+      0.835348,
+      "Updating GeneExp/ExpBoxViolin, e9f9766dc5e33487958f04cdbbb5e5af1ab85879\r\n"
+    ],
+    [
+      0.805118,
+      "Updating GeneExp/ExpDistribution, b6b97787ab3b67757ed5aaa443b395072f719a1d\r\n"
+    ],
+    [
+      0.868056,
+      "Updating GeneExp/GeneExpPCA, 2d961f82ef98d40a22197292509a670836d2d7e8\r\n"
+    ],
+    [
+      0.916774,
+      "Updating GeneExp/GeneExpVenn, 288e33ff72c3c3299ded807156244f7ddc35c4a9\r\n"
+    ],
+    [
+      2.5,
+      "Updating GeneExp/HclustTree, f3c458f1f00b7c409f28b1a5f625e15218a8f418\r\n"
+    ],
+    [
+      0.769654,
+      "Updating GO_Hypergeometric/GO_Hypergeometric, 4e738d058e9374bb09317f973749c2abef1f422c\r\n"
+    ],
+    [
+      0.863894,
+      "Updating Miscellaneous/OSS_upload, 20ed1c7457b9839f72c87a78e92663cd2311a829\r\n"
+    ],
+    [
+      0.768529,
+      "Updating Pathway_Hypergeometric/Pathway_Hypergeometric, 10d3aac33f79720a7c3a15e5511f9a99aa683dd4\r\n"
+    ],
+    [
+      0.908221,
+      "Updating SnpIndel_GATK/index_HISAT, 99737445fc7639ce9e50bffd64696852ac4c4559\r\n"
+    ],
+    [
+      0.90728,
+      "Updating SnpIndel_GATK/build_index_samtools, 51763ed956fd05b0295179ec88e8e11f828916bd\r\n"
+    ],
+    [
+      0.885912,
+      "Updating SnpIndel_GATK/GenomeMapping_HISAT, 4d7d9a5839eb38d998e58082789e9e0549a811f9\r\n"
+    ],
+    [
+      0.869649,
+      "Updating SnpIndel_GATK/bamSort_picard, 6448855bc81c8b47a7ddcce8408b3473082747e3\r\n"
+    ],
+    [
+      0.896549,
+      "Updating SnpIndel_GATK/markDup_VCF_GATK, ddf29d432d7c7dbafd962778bf23b9d312785b90\r\n"
+    ],
+    [
+      0.825826,
+      "Updating SnpIndel_GATK/SNP_InDel, a668d9c28e9cb1b1b1c50767c3f40e9d7f5fd6ab\r\n"
+    ],
+    [
+      0.882422,
+      "Updating SnpIndel_GATK/SnpIndel_population, 9ae0f314c8d01092a1c345971a1c2a8c9aca0523\r\n"
+    ],
+    [
+      0.829576,
+      "Updating SnpIndel_GATK/SnpIndel_Stat, ef6475344d34623481e3f8dfec13264869a9e291\r\n"
+    ],
+    [
+      0.838775,
+      "Updating SSR_predict/SSR_MISA, 7fd4d7f4eaa69bb5d44f81d20b1aa3ce106994bd\r\n"
+    ],
+    [
+      0.936902,
+      "Updating TFpredict/TFpredict_Hmmsearch, 412f613a1303052788e40a799395568d5d63e7bf\r\n"
+    ],
+    [
+      1.337058,
+      "Updating Miscellaneous/OSS_remove, 545b1e1cb761f42b9e84eb7e90e212dbd82c601f\r\n"
+    ],
+    [
+      0.885522,
+      "Updating Denovo_Assembly/BUSCO_stat, e63699b70c4ba2f4110fabd978b38cf7c06472ff\r\n"
+    ],
+    [
+      0.897421,
+      "Updating Denovo_Assembly/Assembly_BUSCO, cd28445e8dc8a98871119c9c28771ec9903dabf3\r\n"
+    ],
+    [
+      0.870072,
+      "\r\nnew pipe added, using v2.1_5\r\n"
+    ],
+    [
+      0.129597,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      2.7e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000131,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 省略name参数则使用仓库名作为流程名"
+    ],
+    [
+      1.194912,
+      "\u001b[?2004l\r"
+    ],
+    [
+      8.4e-05,
+      "\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.7e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.3e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      9.1e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe add -url ssh://git@gitlab.igenecode.com:10022/RNA/PIPE_RNAdenovo.git -name RNAdenovo -overwrite"
+    ],
+    [
+      2.5,
+      "\u001b[10D          \u001b[10D"
+    ],
+    [
+      0.284552,
+      "\u001b[10D         \u001b[9D"
+    ],
+    [
+      0.932364,
+      "\b\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000215,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.448383,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000207,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 设置安装路径"
+    ],
+    [
+      0.91891,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.7e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      1.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe add -url ssh://git@gitlab.igenecode.com:10022/RNA/PIPE_RNAdenovo.git -name RNAdenovo -overwrite"
+    ],
+    [
+      1.602813,
+      "\u001b[10D          \u001b[10D"
+    ],
+    [
+      0.297102,
+      "\u001b[10D         \u001b[9D"
+    ],
+    [
+      0.540373,
+      "\b\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      1.063686,
+      "-"
+    ],
+    [
+      0.10026,
+      "d"
+    ],
+    [
+      0.174288,
+      "e"
+    ],
+    [
+      0.159987,
+      "s"
+    ],
+    [
+      0.199915,
+      "t"
+    ],
+    [
+      0.495933,
+      " "
+    ],
+    [
+      0.247334,
+      "/home/lijiaping/pipelines"
+    ],
+    [
+      1.806461,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00059,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "\rDownloading 364.0 \rDownloading 1.66666666667 "
+    ],
+    [
+      3.2e-05,
+      "\rDownloading 3.33333333333 "
+    ],
+    [
+      6.8e-05,
+      "\rDownloading 5.0 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 6.66666666667 "
+    ],
+    [
+      6.7e-05,
+      "\rDownloading 8.33333333333 "
+    ],
+    [
+      2.4e-05,
+      "\rDownloading 10.0 "
+    ],
+    [
+      0.000106,
+      "\rDownloading 11.6666666667 "
+    ],
+    [
+      2.5e-05,
+      "\rDownloading 13.3333333333 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 15.0 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 16.6666666667 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 18.3333333333 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 20.0 "
+    ],
+    [
+      5.1e-05,
+      "\rDownloading 21.6666666667 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 23.3333333333 "
+    ],
+    [
+      3.7e-05,
+      "\rDownloading 25.0 "
+    ],
+    [
+      4.4e-05,
+      "\rDownloading 26.6666666667 "
+    ],
+    [
+      2.2e-05,
+      "\rDownloading 28.3333333333 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 30.0 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 31.6666666667 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 33.3333333333 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 35.0 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 36.6666666667 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 38.3333333333 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 40.0 "
+    ],
+    [
+      3.3e-05,
+      "\rDownloading 41.6666666667 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 43.3333333333 "
+    ],
+    [
+      3.8e-05,
+      "\rDownloading 45.0 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 46.6666666667 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 48.3333333333 "
+    ],
+    [
+      3.1e-05,
+      "\rDownloading 50.0 "
+    ],
+    [
+      4e-05,
+      "\rDownloading 51.6666666667 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 53.3333333333 "
+    ],
+    [
+      3.4e-05,
+      "\rDownloading 55.0 "
+    ],
+    [
+      0.000162,
+      "\rDownloading 56.6666666667 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 58.3333333333 \rDownloading 60.0 \rDownloading 61.6666666667 \rDownloading 63.3333333333 \rDownloading 65.0 \rDownloading 66.6666666667 "
+    ],
+    [
+      4.5e-05,
+      "\rDownloading 68.3333333333 "
+    ],
+    [
+      2e-05,
+      "\rDownloading 70.0 "
+    ],
+    [
+      5.5e-05,
+      "\rDownloading 71.6666666667 "
+    ],
+    [
+      3.7e-05,
+      "\rDownloading 73.3333333333 "
+    ],
+    [
+      2.1e-05,
+      "\rDownloading 75.0 "
+    ],
+    [
+      5e-05,
+      "\rDownloading 76.6666666667 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 78.3333333333 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 80.0 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 81.6666666667 "
+    ],
+    [
+      2.1e-05,
+      "\rDownloading 83.3333333333 "
+    ],
+    [
+      5.1e-05,
+      "\rDownloading 85.0 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 86.6666666667 "
+    ],
+    [
+      4e-05,
+      "\rDownloading 88.3333333333 "
+    ],
+    [
+      4e-05,
+      "\rDownloading 90.0 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 91.6666666667 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 93.3333333333 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 95.0 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 96.6666666667 "
+    ],
+    [
+      3.8e-05,
+      "\rDownloading 98.3333333333 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 100.0 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 100.0 "
+    ],
+    [
+      3.7e-05,
+      "\rDownloading 0.274725274725 "
+    ],
+    [
+      4e-05,
+      "\rDownloading 1.0989010989 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 2.1978021978 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 3.02197802198 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 4.12087912088 "
+    ],
+    [
+      5.4e-05,
+      "\rDownloading 5.21978021978 "
+    ],
+    [
+      1.2e-05,
+      "\rDownloading 6.04395604396 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 7.14285714286 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 8.24175824176 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 9.06593406593 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 10.1648351648 "
+    ],
+    [
+      1.3e-05,
+      "\rDownloading 11.2637362637 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 12.0879120879 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 13.1868131868 "
+    ],
+    [
+      1.9e-05,
+      "\rDownloading 14.010989011 "
+    ],
+    [
+      4.3e-05,
+      "\rDownloading 15.1098901099 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 16.2087912088 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 17.032967033 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 18.1318681319 "
+    ],
+    [
+      3.9e-05,
+      "\rDownloading 19.2307692308 "
+    ],
+    [
+      5.4e-05,
+      "\rDownloading 20.0549450549 "
+    ],
+    [
+      9.8e-05,
+      "\rDownloading 21.1538461538 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 22.2527472527 "
+    ],
+    [
+      7.2e-05,
+      "\rDownloading 23.0769230769 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 24.1758241758 "
+    ],
+    [
+      8e-05,
+      "\rDownloading 25.0 "
+    ],
+    [
+      1.7e-05,
+      "\rDownloading 26.0989010989 "
+    ],
+    [
+      8.7e-05,
+      "\rDownloading 27.1978021978 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 28.021978022 "
+    ],
+    [
+      9.5e-05,
+      "\rDownloading 29.1208791209 "
+    ],
+    [
+      5.6e-05,
+      "\rDownloading 30.2197802198 "
+    ],
+    [
+      6.2e-05,
+      "\rDownloading 31.043956044 "
+    ],
+    [
+      3e-05,
+      "\rDownloading 32.1428571429 "
+    ],
+    [
+      0.000103,
+      "\rDownloading 33.2417582418 \rDownloading 34.0659340659 "
+    ],
+    [
+      4.2e-05,
+      "\rDownloading 35.1648351648 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 36.2637362637 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 37.0879120879 "
+    ],
+    [
+      6e-05,
+      "\rDownloading 38.1868131868 "
+    ],
+    [
+      5.8e-05,
+      "\rDownloading 39.010989011 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 40.1098901099 "
+    ],
+    [
+      6.6e-05,
+      "\rDownloading 41.2087912088 "
+    ],
+    [
+      2.2e-05,
+      "\rDownloading 42.032967033 "
+    ],
+    [
+      8.7e-05,
+      "\rDownloading 43.1318681319 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 44.2307692308 "
+    ],
+    [
+      7.7e-05,
+      "\rDownloading 45.0549450549 "
+    ],
+    [
+      7.6e-05,
+      "\rDownloading 46.1538461538 "
+    ],
+    [
+      3.6e-05,
+      "\rDownloading 47.2527472527 "
+    ],
+    [
+      0.00017,
+      "\rDownloading 48.0769230769 \rDownloading 49.1758241758 \rDownloading 50.0 \rDownloading 51.0989010989 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 52.1978021978 "
+    ],
+    [
+      7.6e-05,
+      "\rDownloading 53.021978022 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 54.1208791209 "
+    ],
+    [
+      7.9e-05,
+      "\rDownloading 55.2197802198 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 56.043956044 "
+    ],
+    [
+      7e-05,
+      "\rDownloading 57.1428571429 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 58.2417582418 "
+    ],
+    [
+      6.5e-05,
+      "\rDownloading 59.0659340659 "
+    ],
+    [
+      1.8e-05,
+      "\rDownloading 60.1648351648 "
+    ],
+    [
+      0.000124,
+      "\rDownloading 61.2637362637 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 62.0879120879 "
+    ],
+    [
+      6.2e-05,
+      "\rDownloading 63.1868131868 "
+    ],
+    [
+      2.9e-05,
+      "\rDownloading 64.010989011 "
+    ],
+    [
+      6.8e-05,
+      "\rDownloading 65.1098901099 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 66.2087912088 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 67.032967033 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 68.1318681319 "
+    ],
+    [
+      5.2e-05,
+      "\rDownloading 69.2307692308 "
+    ],
+    [
+      5.5e-05,
+      "\rDownloading 70.0549450549 "
+    ],
+    [
+      7.1e-05,
+      "\rDownloading 71.1538461538 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 72.2527472527 "
+    ],
+    [
+      9.6e-05,
+      "\rDownloading 73.0769230769 \rDownloading 74.1758241758 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 75.0 "
+    ],
+    [
+      5.3e-05,
+      "\rDownloading 76.0989010989 "
+    ],
+    [
+      0.000261,
+      "\rDownloading 77.1978021978 \rDownloading 78.021978022 \rDownloading 79.1208791209 \rDownloading 80.2197802198 \rDownloading 81.043956044 \rDownloading 82.1428571429 \rDownloading 83.2417582418 \rDownloading 84.0659340659 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 85.1648351648 \rDownloading 86.2637362637 "
+    ],
+    [
+      9.4e-05,
+      "\rDownloading 87.0879120879 "
+    ],
+    [
+      4.1e-05,
+      "\rDownloading 88.1868131868 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 89.010989011 "
+    ],
+    [
+      0.000258,
+      "\rDownloading 90.1098901099 \rDownloading 91.2087912088 "
+    ],
+    [
+      2.8e-05,
+      "\rDownloading 92.032967033 \rDownloading 93.1318681319 "
+    ],
+    [
+      0.000175,
+      "\rDownloading 94.2307692308 "
+    ],
+    [
+      2.7e-05,
+      "\rDownloading 95.0549450549 "
+    ],
+    [
+      5.7e-05,
+      "\rDownloading 96.1538461538 "
+    ],
+    [
+      2.6e-05,
+      "\rDownloading 97.2527472527 "
+    ],
+    [
+      0.000235,
+      "\rDownloading 98.0769230769 "
+    ],
+    [
+      3.6e-05,
+      "\rDownloading 99.1758241758 \rDownloading 100.0 \rDownloading 100.0 56.51 KiB | 0 bytes/s\rDownloading 0.0 \rDownloading 14.5348837209 "
+    ],
+    [
+      0.00096,
+      "\rDownloading 20.9302325581 \rDownloading 23.8372093023 "
+    ],
+    [
+      3.6e-05,
+      "\rDownloading 29.6511627907 \rDownloading 30.8139534884 \rDownloading 31.3953488372 \rDownloading 32.5581395349 \rDownloading 38.9534883721 \rDownloading 40.6976744186 \rDownloading 41.2790697674 \rDownloading 43.023255814 \rDownloading 44.1860465116 \rDownloading 45.3488372093 \rDownloading 54.0697674419 \rDownloading 55.8139534884 \rDownloading 61.0465116279 \rDownloading 62.7906976744 \rDownloading 68.023255814 \rDownloading 73.8372093023 \rDownloading 77.3255813953 \rDownloading 84.3023255814 \rDownloading 88.3720930233 \rDownloading 90.6976744186 \rDownloading 91.2790697674 \rDownloading 93.023255814 \rDownloading 94.1860465116 \rDownloading 97.6744186047 \rDownloading 98.8372093023 "
+    ],
+    [
+      0.007499,
+      "\rDownloading 100.0 \rDownloading 100.0 "
+    ],
+    [
+      0.02865,
+      "\r\n"
+    ],
+    [
+      0.062986,
+      "Updating Denovo_Assembly/Denovo_Trinity, 57f1f2b3c4b9504bebe0fb2bef4cb1d1c695d7e8\r\n"
+    ],
+    [
+      0.966557,
+      "Updating Denovo_Assembly/tgicl, e8a18b91785fc25e2ac0834c2deb4109b2239dc2\r\n"
+    ],
+    [
+      1.130964,
+      "Updating Denovo_Assembly/Assembly_stat, 56d43905f8e30e1f7878efcec9a971aaa8822456\r\n"
+    ],
+    [
+      0.82444,
+      "Updating Denovo_Assembly/Assembly_QC, b61a6b54c0b855ba784756fbcbd1c423cd25eb39\r\n"
+    ],
+    [
+      0.888082,
+      "Updating Annotation/Annotation_blastx, 023fef2db3c60aadfd4e0237480885ef57dec13f\r\n"
+    ],
+    [
+      0.837718,
+      "Updating Annotation/Annotation_blastn, 3ef202579a8f62644ce445be1e974c418e14000b\r\n"
+    ],
+    [
+      0.849619,
+      "Updating Annotation/Annotation_diamond, 1db7f3944e2d0b6aa399aced345cfc6b55a7df4e\r\n"
+    ],
+    [
+      0.867973,
+      "Updating Annotation/Process_cog, b0b31e90265ed978a0fac75027d0650a09881b39\r\n"
+    ],
+    [
+      0.942225,
+      "Updating Annotation/Process_kegg, 05ded055c6938bc61b9e0936657656ef6d491bfe\r\n"
+    ],
+    [
+      0.955506,
+      "Updating Annotation/Process_swissprot, e8b9cde44c8b5b4dd97bec103bb4b7cf3ab72595\r\n"
+    ],
+    [
+      0.853457,
+      "Updating Annotation/Process_nt, 19ef4ecb00fad154d541fe09205e5d05f1fb6a01\r\n"
+    ],
+    [
+      0.834281,
+      "Updating Annotation/Process_nr, 6e9d85a720a327ba14c053ba4e987ab5ab746596\r\n"
+    ],
+    [
+      0.859655,
+      "Updating Annotation/blast2go, 91e62d010626ed99005fa483fa329fb2077a3e09\r\n"
+    ],
+    [
+      0.894525,
+      "Updating Annotation/Process_go, 3d709cd9b23a642da9cc62b96386b97fbc092992\r\n"
+    ],
+    [
+      0.859869,
+      "Updating Annotation/Annotation_Stat, 2147fd3c252d3c748eb8a0e61ad155cd90b8ac35\r\n"
+    ],
+    [
+      0.83443,
+      "Updating CDS_predict/CDS_ESTScan, f3c3a0483c05216d47d3a3f4ace1d965688a0889\r\n"
+    ],
+    [
+      0.844358,
+      "Updating ClusterDiff/DiffCluster_Pheatmap, 002512f367eb1b6206ae3ae8985c35cbf05e1344\r\n"
+    ],
+    [
+      0.921315,
+      "Updating ClusterDiff/DiffCluster_Kmeans, c44279ba091f2e4bb2336846c436b1c8e6a2252d\r\n"
+    ],
+    [
+      0.841607,
+      "Updating finalReport/executeReport, 7b319f407211b0706d1b6b4c74a39599cc55aa84\r\n"
+    ],
+    [
+      0.849541,
+      "Updating finalReport/tarResult, 9c0ac2afd82ab0a19ed000033efa8c9f246dd08b\r\n"
+    ],
+    [
+      0.851266,
+      "Updating GeneDiffExp/PossionDis_Diff, d2b6a03fdeaf1be9569c88f813168af17c9fb3b7\r\n"
+    ],
+    [
+      0.892083,
+      "Updating GeneDiffExp/DESeq2_Diff, 8aede9eca36ceed916aff53391e5a4bb6e06b712\r\n"
+    ],
+    [
+      0.910479,
+      "Updating GeneDiffExp/EBSeq_Diff, ac9940b860edbf8b80346fc8233a8a8f5a09c2e9\r\n"
+    ],
+    [
+      0.915115,
+      "Updating GeneDiffExp/NOISeq_Diff, 6c479f1895d6ebfedd22c5d1685c830261734f87\r\n"
+    ],
+    [
+      0.842049,
+      "Updating GeneDiffExp/DiffExp_drawPlot, b61c51134896ac67db8c2e128120ac0658f0e97f\r\n"
+    ],
+    [
+      0.804641,
+      "Updating GeneDiffExp/DiffExp_addDesc, c4aaa80f88752d5e812a205a682e4dad6a11aa6c\r\n"
+    ],
+    [
+      0.895445,
+      "Updating GeneDiffExp/DiffExp_Statistic, 8569fbf884734582fbf37c1b44b79544135e49c6\r\n"
+    ],
+    [
+      0.913548,
+      "Updating GeneDiffExp/DiffExp_Venn, 4e18ccd6127ef7052be4c4b7015b3a9b36716f2a\r\n"
+    ],
+    [
+      0.899977,
+      "Updating GeneExp/build_index_bowtie2, 00d20f0b4baaed548bf620bd5273d2d0b91aa433\r\n"
+    ],
+    [
+      0.843594,
+      "Updating GeneExp/build_index_RSEM, 311101744c5e0d8e3d07e43e5e54158a8354d616\r\n"
+    ],
+    [
+      0.877606,
+      "Updating GeneExp/Alignment_bowtie2, e515a17d85e36859660a612b60b1a5c9dd5572d0\r\n"
+    ],
+    [
+      0.811806,
+      "Updating GeneExp/ReadsRandomInGene, 6e6efef1db6e78dd6da3d3d082f44188f9827957\r\n"
+    ],
+    [
+      0.87116,
+      "Updating GeneExp/GeneExp_RSEM, d6518d265d967ac0e3325ebfa97afffca9fd79a0\r\n"
+    ],
+    [
+      0.870211,
+      "Updating GeneExp/GeneExp_addDesc, 894d6c17d750a199f9756325b8f70d200ca2039a\r\n"
+    ],
+    [
+      0.786478,
+      "Updating GeneExp/GeneExp_Stat, 83a06f660a68b02aef672fa32ca34d090c6f8127\r\n"
+    ],
+    [
+      0.774762,
+      "Updating GeneExp/CorrelationHeatmap, 99efd54b04d2e86674509d760513ee53dc4befdc\r\n"
+    ],
+    [
+      0.852372,
+      "Updating GeneExp/ExpBoxViolin, e9f9766dc5e33487958f04cdbbb5e5af1ab85879\r\n"
+    ],
+    [
+      0.825267,
+      "Updating GeneExp/ExpDistribution, b6b97787ab3b67757ed5aaa443b395072f719a1d\r\n"
+    ],
+    [
+      0.822197,
+      "Updating GeneExp/GeneExpPCA, 2d961f82ef98d40a22197292509a670836d2d7e8\r\n"
+    ],
+    [
+      0.917461,
+      "Updating GeneExp/GeneExpVenn, 288e33ff72c3c3299ded807156244f7ddc35c4a9\r\n"
+    ],
+    [
+      2.5,
+      "Updating GeneExp/HclustTree, f3c458f1f00b7c409f28b1a5f625e15218a8f418\r\n"
+    ],
+    [
+      0.803784,
+      "Updating GO_Hypergeometric/GO_Hypergeometric, 4e738d058e9374bb09317f973749c2abef1f422c\r\n"
+    ],
+    [
+      0.93242,
+      "Updating Miscellaneous/OSS_upload, 20ed1c7457b9839f72c87a78e92663cd2311a829\r\n"
+    ],
+    [
+      0.840301,
+      "Updating Pathway_Hypergeometric/Pathway_Hypergeometric, 10d3aac33f79720a7c3a15e5511f9a99aa683dd4\r\n"
+    ],
+    [
+      0.923847,
+      "Updating SnpIndel_GATK/index_HISAT, 99737445fc7639ce9e50bffd64696852ac4c4559\r\n"
+    ],
+    [
+      0.810943,
+      "Updating SnpIndel_GATK/build_index_samtools, 51763ed956fd05b0295179ec88e8e11f828916bd\r\n"
+    ],
+    [
+      0.872895,
+      "Updating SnpIndel_GATK/GenomeMapping_HISAT, 4d7d9a5839eb38d998e58082789e9e0549a811f9\r\n"
+    ],
+    [
+      0.939437,
+      "Updating SnpIndel_GATK/bamSort_picard, 6448855bc81c8b47a7ddcce8408b3473082747e3\r\n"
+    ],
+    [
+      0.870815,
+      "Updating SnpIndel_GATK/markDup_VCF_GATK, ddf29d432d7c7dbafd962778bf23b9d312785b90\r\n"
+    ],
+    [
+      0.868453,
+      "Updating SnpIndel_GATK/SNP_InDel, a668d9c28e9cb1b1b1c50767c3f40e9d7f5fd6ab\r\n"
+    ],
+    [
+      0.887616,
+      "Updating SnpIndel_GATK/SnpIndel_population, 9ae0f314c8d01092a1c345971a1c2a8c9aca0523\r\n"
+    ],
+    [
+      0.878304,
+      "Updating SnpIndel_GATK/SnpIndel_Stat, ef6475344d34623481e3f8dfec13264869a9e291\r\n"
+    ],
+    [
+      0.767072,
+      "Updating SSR_predict/SSR_MISA, 7fd4d7f4eaa69bb5d44f81d20b1aa3ce106994bd\r\n"
+    ],
+    [
+      0.848198,
+      "Updating TFpredict/TFpredict_Hmmsearch, 412f613a1303052788e40a799395568d5d63e7bf\r\n"
+    ],
+    [
+      1.426715,
+      "Updating Miscellaneous/OSS_remove, 545b1e1cb761f42b9e84eb7e90e212dbd82c601f\r\n"
+    ],
+    [
+      0.874141,
+      "Updating Denovo_Assembly/BUSCO_stat, e63699b70c4ba2f4110fabd978b38cf7c06472ff\r\n"
+    ],
+    [
+      0.855777,
+      "Updating Denovo_Assembly/Assembly_BUSCO, cd28445e8dc8a98871119c9c28771ec9903dabf3\r\n"
+    ],
+    [
+      0.909372,
+      "\r\nnew pipe added, using v2.1_5\r\n"
+    ],
+    [
+      0.139708,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.7e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000168,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "s"
+    ],
+    [
+      0.105451,
+      "\bsn"
+    ],
+    [
+      0.128572,
+      "a"
+    ],
+    [
+      0.079238,
+      "p"
+    ],
+    [
+      0.142985,
+      " "
+    ],
+    [
+      0.241293,
+      "p"
+    ],
+    [
+      0.093647,
+      "i"
+    ],
+    [
+      0.119986,
+      "p"
+    ],
+    [
+      0.119987,
+      "e"
+    ],
+    [
+      0.441004,
+      " "
+    ],
+    [
+      0.183349,
+      "l"
+    ],
+    [
+      0.040267,
+      "i"
+    ],
+    [
+      0.087763,
+      "s"
+    ],
+    [
+      0.215985,
+      "t"
+    ],
+    [
+      0.41702,
+      " "
+    ],
+    [
+      0.281595,
+      "-"
+    ],
+    [
+      0.405098,
+      "h"
+    ],
+    [
+      0.548749,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000256,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.408199,
+      "usage: snap pipe list [-h] [-name NAME]\r\n\r\nThis command will list installed pipeline\r\n\r\noptional arguments:\r\n  -h, --help  show this help message and exit\r\n  -name NAME  the pipeline name\r\n"
+    ],
+    [
+      0.118512,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000119,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      7.5e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 列出符合条件的流程"
+    ],
+    [
+      0.777279,
+      "\u001b[?2004l\r"
+    ],
+    [
+      0.000166,
+      "\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe list -h"
+    ],
+    [
+      0.679423,
+      "\b\b  \b\b"
+    ],
+    [
+      1.368923,
+      "\b"
+    ],
+    [
+      1.120562,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      7e-05,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.424887,
+      "+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n|      name      | version |               installed path              |                       oss path                      |\r\n+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n|   RNAdenovo    |  v2.1_5 | /home/lijiaping/.snap/pipelines/RNAdenovo |    oss://igenecode-bcs/pipelines/RNAdenovo/v2.1_5   |\r\n| PIPE_RNAdenovo |  v2.1_5 |  /home/lijiaping/pipelines/PIPE_RNAdenovo | oss://igenecode-bcs/pipelines/PIPE_RNAdenovo/v2.1_5 |\r\n+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n"
+    ],
+    [
+      0.154728,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.4e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 筛选出名字中带有RNA的流程"
+    ],
+    [
+      1.073783,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000181,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      3.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe list"
+    ],
+    [
+      0.906592,
+      " "
+    ],
+    [
+      0.190277,
+      "-"
+    ],
+    [
+      0.257454,
+      "n"
+    ],
+    [
+      0.12793,
+      "a"
+    ],
+    [
+      0.054791,
+      "m"
+    ],
+    [
+      0.164544,
+      "e"
+    ],
+    [
+      0.162586,
+      " "
+    ],
+    [
+      0.322136,
+      "R"
+    ],
+    [
+      0.126671,
+      "N"
+    ],
+    [
+      0.102779,
+      "A"
+    ],
+    [
+      0.450224,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000292,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.449383,
+      "+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n|      name      | version |               installed path              |                       oss path                      |\r\n+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n|   RNAdenovo    |  v2.1_5 | /home/lijiaping/.snap/pipelines/RNAdenovo |    oss://igenecode-bcs/pipelines/RNAdenovo/v2.1_5   |\r\n| PIPE_RNAdenovo |  v2.1_5 |  /home/lijiaping/pipelines/PIPE_RNAdenovo | oss://igenecode-bcs/pipelines/PIPE_RNAdenovo/v2.1_5 |\r\n+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n"
+    ],
+    [
+      0.127104,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000111,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      6.5e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000138,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.715218,
+      "s"
+    ],
+    [
+      0.133162,
+      "\bsn"
+    ],
+    [
+      0.096603,
+      "a"
+    ],
+    [
+      0.105238,
+      "p"
+    ],
+    [
+      0.102728,
+      " "
+    ],
+    [
+      0.24053,
+      "p"
+    ],
+    [
+      0.103939,
+      "i"
+    ],
+    [
+      0.143304,
+      "p"
+    ],
+    [
+      0.090327,
+      "e"
+    ],
+    [
+      0.743381,
+      " "
+    ],
+    [
+      0.191672,
+      "s"
+    ],
+    [
+      0.111313,
+      "h"
+    ],
+    [
+      0.073665,
+      "o"
+    ],
+    [
+      0.062656,
+      "w"
+    ],
+    [
+      0.270801,
+      " "
+    ],
+    [
+      0.426317,
+      "-"
+    ],
+    [
+      0.255985,
+      "h"
+    ],
+    [
+      0.239459,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000279,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.481345,
+      "usage: snap pipe show [-h] -name NAME\r\n\r\nThis command will show pipeline detail information\r\n\r\noptional arguments:\r\n  -h, --help  show this help message and exit\r\n  -name NAME  the pipeline name\r\n"
+    ],
+    [
+      0.124835,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe show -h"
+    ],
+    [
+      0.996607,
+      "\b \b"
+    ],
+    [
+      0.27556,
+      "n"
+    ],
+    [
+      0.098659,
+      "a"
+    ],
+    [
+      0.090022,
+      "m"
+    ],
+    [
+      0.110904,
+      "e"
+    ],
+    [
+      0.130943,
+      " "
+    ],
+    [
+      0.407954,
+      "R"
+    ],
+    [
+      0.13312,
+      "N"
+    ],
+    [
+      0.112128,
+      "A"
+    ],
+    [
+      1.425684,
+      "d"
+    ],
+    [
+      0.19276,
+      "e"
+    ],
+    [
+      0.686723,
+      "n"
+    ],
+    [
+      0.088274,
+      "o"
+    ],
+    [
+      0.167508,
+      "v"
+    ],
+    [
+      0.09047,
+      "o"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000264,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.438032,
+      "\u001b[92mPipeline RNAdenovo(v2.1_5) was installed at /home/lijiaping/.snap/pipelines/RNAdenovo\u001b[0m\r\n"
+    ],
+    [
+      0.00013,
+      "# RNAdenovo User Guide\r\n\r\n1.\r\n2.\r\n\r\n"
+    ],
+    [
+      0.12611,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000201,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "显示指定流程的说明文档"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.4e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.834859,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.731969,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.5e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000224,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe show -name RNAdenovo"
+    ],
+    [
+      0.990656,
+      "\u001b[14Dh             \u001b[13D"
+    ],
+    [
+      1.063171,
+      "\b\b  \b\b"
+    ],
+    [
+      0.441303,
+      "\b\b\b\b\b    \b\b\b\b"
+    ],
+    [
+      1.427906,
+      "s"
+    ],
+    [
+      0.251017,
+      "w"
+    ],
+    [
+      0.308961,
+      "i"
+    ],
+    [
+      0.198204,
+      "t"
+    ],
+    [
+      0.275919,
+      "c"
+    ],
+    [
+      0.113495,
+      "h"
+    ],
+    [
+      0.137889,
+      " "
+    ],
+    [
+      0.303797,
+      "-"
+    ],
+    [
+      0.804127,
+      "h"
+    ],
+    [
+      0.588517,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.493618,
+      "usage: snap pipe switch [-h] -name NAME -version VERSION\r\n\r\nThis command will switch pipeline version\r\n\r\noptional arguments:\r\n  -h, --help        show this help message and exit\r\n  -name NAME        the pipeline name\r\n  -version VERSION  the pipeline version\r\n"
+    ],
+    [
+      0.12266,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000106,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.3e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "切换流程版本"
+    ],
+    [
+      0.660383,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.7e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.2e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.2e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      0.000171,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 切换至v2.1_4"
+    ],
+    [
+      0.684254,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000112,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      7.5e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe switch -h"
+    ],
+    [
+      1.125314,
+      "\b \b"
+    ],
+    [
+      0.294533,
+      "n"
+    ],
+    [
+      0.085494,
+      "a"
+    ],
+    [
+      0.123763,
+      "m"
+    ],
+    [
+      0.071144,
+      "e"
+    ],
+    [
+      0.144495,
+      " "
+    ],
+    [
+      0.473877,
+      "R"
+    ],
+    [
+      0.085881,
+      "N"
+    ],
+    [
+      0.232359,
+      "A"
+    ],
+    [
+      0.576185,
+      "d"
+    ],
+    [
+      0.163338,
+      "e"
+    ],
+    [
+      0.143647,
+      "o"
+    ],
+    [
+      1.506157,
+      "\b \b"
+    ],
+    [
+      0.385765,
+      "n"
+    ],
+    [
+      0.078681,
+      "o"
+    ],
+    [
+      0.337165,
+      "v"
+    ],
+    [
+      0.143846,
+      "o"
+    ],
+    [
+      1.026605,
+      " "
+    ],
+    [
+      0.238085,
+      "-"
+    ],
+    [
+      0.23104,
+      "v"
+    ],
+    [
+      0.126362,
+      "e"
+    ],
+    [
+      0.089052,
+      "r"
+    ],
+    [
+      0.178959,
+      "s"
+    ],
+    [
+      0.085868,
+      "i"
+    ],
+    [
+      0.062672,
+      "o"
+    ],
+    [
+      0.089206,
+      "n"
+    ],
+    [
+      0.85015,
+      " "
+    ],
+    [
+      0.462591,
+      "v2.1_4"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000292,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "M\tAnnotation/Process_nr\r\nM"
+    ],
+    [
+      0.000174,
+      "\tREADME.md\r\n"
+    ],
+    [
+      0.582968,
+      "Submodule path 'Annotation/Process_nr': checked out 'addda226567bf6e09e10f6c1987637a76207d3db'\r\n"
+    ],
+    [
+      0.000371,
+      "switch to v2.1_4, available versions: v2.0_1, v2.1_1, v2.1_2, v2.1_3, v2.1_4, v2.1_5\r\n"
+    ],
+    [
+      0.135198,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.9e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "s"
+    ],
+    [
+      0.113032,
+      "\bsn"
+    ],
+    [
+      0.102565,
+      "a"
+    ],
+    [
+      0.111607,
+      "p"
+    ],
+    [
+      0.152087,
+      " "
+    ],
+    [
+      1.012523,
+      "p"
+    ],
+    [
+      0.043991,
+      "i"
+    ],
+    [
+      0.127109,
+      "p"
+    ],
+    [
+      0.111263,
+      "e"
+    ],
+    [
+      0.329426,
+      " "
+    ],
+    [
+      0.15069,
+      "l"
+    ],
+    [
+      0.088569,
+      "i"
+    ],
+    [
+      0.080699,
+      "s"
+    ],
+    [
+      0.167312,
+      "t"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.475349,
+      "+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n|      name      | version |               installed path              |                       oss path                      |\r\n+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n|   RNAdenovo    |  v2.1_4 | /home/lijiaping/.snap/pipelines/RNAdenovo |    oss://igenecode-bcs/pipelines/RNAdenovo/v2.1_4   |\r\n| PIPE_RNAdenovo |  v2.1_5 |  /home/lijiaping/pipelines/PIPE_RNAdenovo | oss://igenecode-bcs/pipelines/PIPE_RNAdenovo/v2.1_5 |\r\n"
+    ],
+    [
+      0.00014,
+      "+----------------+---------+-------------------------------------------+-----------------------------------------------------+\r\n"
+    ],
+    [
+      0.119655,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000137,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      5.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.1e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.8e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      5.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.350502,
+      "s"
+    ],
+    [
+      0.137994,
+      "\bsn"
+    ],
+    [
+      0.097987,
+      "a"
+    ],
+    [
+      0.100886,
+      "p"
+    ],
+    [
+      0.136616,
+      " "
+    ],
+    [
+      0.248271,
+      "p"
+    ],
+    [
+      0.087814,
+      "i"
+    ],
+    [
+      0.308776,
+      "e"
+    ],
+    [
+      0.531409,
+      "\b \b"
+    ],
+    [
+      0.340117,
+      "p"
+    ],
+    [
+      0.003358,
+      "e"
+    ],
+    [
+      1.299915,
+      " "
+    ],
+    [
+      0.36573,
+      "u"
+    ],
+    [
+      0.05633,
+      "p"
+    ],
+    [
+      0.643227,
+      "g"
+    ],
+    [
+      0.214586,
+      "r"
+    ],
+    [
+      0.109257,
+      "a"
+    ],
+    [
+      0.14337,
+      "d"
+    ],
+    [
+      0.168963,
+      "e"
+    ],
+    [
+      0.576926,
+      " "
+    ],
+    [
+      0.311817,
+      "-"
+    ],
+    [
+      0.258298,
+      "h"
+    ],
+    [
+      0.204882,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000318,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.44426,
+      "usage: snap pipe upgrade [-h] -name NAME [-refspec REFSPEC]\r\n\r\nThis command will pull and switch to latest pipeline version\r\n\r\noptional arguments:\r\n  -h, --help        show this help message and exit\r\n  -name NAME        the pipeline name\r\n  -refspec REFSPEC  refspec of git repo\r\n"
+    ],
+    [
+      0.122288,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000124,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      6e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "从版本仓库更新流程"
+    ],
+    [
+      1.329881,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.3e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      3.9e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.1e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 更新至最新版"
+    ],
+    [
+      0.753249,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      7.4e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000111,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe upgrade -h"
+    ],
+    [
+      1.19999,
+      "\b \b"
+    ],
+    [
+      0.294536,
+      "n"
+    ],
+    [
+      0.096023,
+      "a"
+    ],
+    [
+      0.105777,
+      "m"
+    ],
+    [
+      0.08629,
+      "e"
+    ],
+    [
+      0.136717,
+      " "
+    ],
+    [
+      0.385531,
+      "R"
+    ],
+    [
+      0.126096,
+      "N"
+    ],
+    [
+      0.123891,
+      "A"
+    ],
+    [
+      0.108178,
+      "D"
+    ],
+    [
+      0.640188,
+      "\b \b"
+    ],
+    [
+      0.24614,
+      "d"
+    ],
+    [
+      0.138738,
+      "e"
+    ],
+    [
+      0.166773,
+      "n"
+    ],
+    [
+      0.081021,
+      "o"
+    ],
+    [
+      0.09104,
+      "v"
+    ],
+    [
+      0.108471,
+      "o"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>\u001b[?2004l"
+    ],
+    [
+      8.3e-05,
+      "\r\r\n"
+    ],
+    [
+      2.47513,
+      "Pulling latest version\r\n"
+    ],
+    [
+      0.88344,
+      "M\tAnnotation/Process_nr\r\n"
+    ],
+    [
+      0.589494,
+      "Submodule path 'Annotation/Process_nr': checked out '6e9d85a720a327ba14c053ba4e987ab5ab746596'\r\n"
+    ],
+    [
+      0.000354,
+      "upgraded to v2.1_5, available versions: v2.0_1, v2.1_1, v2.1_2, v2.1_3, v2.1_4, v2.1_5\r\n"
+    ],
+    [
+      0.146095,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      7.3e-05,
+      "\u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      2.3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 手动设置refspec"
+    ],
+    [
+      0.951719,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000209,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe upgrade -name RNAdenovo"
+    ],
+    [
+      1.297617,
+      " "
+    ],
+    [
+      0.451061,
+      "-"
+    ],
+    [
+      0.941262,
+      "r"
+    ],
+    [
+      0.063516,
+      "e"
+    ],
+    [
+      0.19911,
+      "f"
+    ],
+    [
+      0.61911,
+      "s"
+    ],
+    [
+      0.574927,
+      "p"
+    ],
+    [
+      0.102958,
+      "e"
+    ],
+    [
+      0.205481,
+      "c"
+    ],
+    [
+      0.459062,
+      " "
+    ],
+    [
+      0.228465,
+      "+refs/heads/master:refs/remotes/origin/master"
+    ],
+    [
+      1.445973,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.00013,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.463381,
+      "Pulling latest version\r\n"
+    ],
+    [
+      0.972029,
+      "\r\n"
+    ],
+    [
+      0.573267,
+      "\r\n"
+    ],
+    [
+      0.000349,
+      "upgraded to v2.1_5, available versions: v2.0_1, v2.1_1, v2.1_2, v2.1_3, v2.1_4, v2.1_5\r\n"
+    ],
+    [
+      0.144809,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.7e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000125,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.208565,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.198552,
+      "\u001b[?2004l\r\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      0.625838,
+      "s"
+    ],
+    [
+      0.103816,
+      "\bsn"
+    ],
+    [
+      0.103973,
+      "a"
+    ],
+    [
+      0.095801,
+      "p"
+    ],
+    [
+      0.126673,
+      " "
+    ],
+    [
+      0.137231,
+      "p"
+    ],
+    [
+      0.087715,
+      "i"
+    ],
+    [
+      0.128916,
+      "p"
+    ],
+    [
+      0.129293,
+      "e"
+    ],
+    [
+      0.701481,
+      " "
+    ],
+    [
+      0.503941,
+      "d"
+    ],
+    [
+      0.585282,
+      "p"
+    ],
+    [
+      0.217319,
+      "l"
+    ],
+    [
+      0.779968,
+      "\b \b"
+    ],
+    [
+      0.138023,
+      "\b \b"
+    ],
+    [
+      0.144864,
+      "e"
+    ],
+    [
+      0.294706,
+      "p"
+    ],
+    [
+      0.697533,
+      "l"
+    ],
+    [
+      0.183316,
+      "o"
+    ],
+    [
+      0.199772,
+      "y"
+    ],
+    [
+      0.608669,
+      " "
+    ],
+    [
+      0.321245,
+      "-"
+    ],
+    [
+      0.815026,
+      "h"
+    ],
+    [
+      0.274852,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "usage: snap pipe deploy [-h] -name NAME [-version VERSION]\r\n\r\nThis command will deploy pipeline to Aliyun OSS\r\n\r\noptional arguments:\r\n  -h, --help        show this help message and exit\r\n  -name NAME        the pipeline name\r\n  -version VERSION  the pipeline version\r\n"
+    ],
+    [
+      0.122004,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      4.6e-05,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      7.6e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "在使用流程之前，需要将流程部署至阿里云OSS。部署前本地会先自动切换到相应版本。"
+    ],
+    [
+      0.773846,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.7e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      6.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 默认部署最新版本"
+    ],
+    [
+      0.839708,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000109,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      5.2e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe deploy -h"
+    ],
+    [
+      1.362746,
+      "\b \b"
+    ],
+    [
+      0.310806,
+      "n"
+    ],
+    [
+      0.096884,
+      "a"
+    ],
+    [
+      0.206869,
+      "e"
+    ],
+    [
+      0.410205,
+      "\b \b"
+    ],
+    [
+      0.24618,
+      "m"
+    ],
+    [
+      0.096748,
+      "e"
+    ],
+    [
+      0.150889,
+      " "
+    ],
+    [
+      0.509998,
+      "R"
+    ],
+    [
+      0.116021,
+      "N"
+    ],
+    [
+      0.134095,
+      "A"
+    ],
+    [
+      0.542847,
+      "d"
+    ],
+    [
+      0.129713,
+      "e"
+    ],
+    [
+      0.287243,
+      "n"
+    ],
+    [
+      0.103606,
+      "o"
+    ],
+    [
+      0.191464,
+      "v"
+    ],
+    [
+      0.167279,
+      "o"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000128,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "\r\n"
+    ],
+    [
+      0.5846,
+      "\r\n"
+    ],
+    [
+      0.000366,
+      "switch to v2.1_5, available versions: v2.0_1, v2.1_1, v2.1_2, v2.1_3, v2.1_4, v2.1_5\r\n"
+    ],
+    [
+      0.077532,
+      "\r0% "
+    ],
+    [
+      0.015897,
+      "\r0% "
+    ],
+    [
+      0.013825,
+      "\r1% "
+    ],
+    [
+      0.015903,
+      "\r1% "
+    ],
+    [
+      0.011861,
+      "\r1% "
+    ],
+    [
+      0.013963,
+      "\r2% ="
+    ],
+    [
+      0.012174,
+      "\r2% ="
+    ],
+    [
+      0.015495,
+      "\r2% ="
+    ],
+    [
+      0.014467,
+      "\r3% ="
+    ],
+    [
+      0.02277,
+      "\r3% ="
+    ],
+    [
+      0.020996,
+      "\r4% =="
+    ],
+    [
+      0.015052,
+      "\r4% =="
+    ],
+    [
+      0.014441,
+      "\r4% =="
+    ],
+    [
+      0.016458,
+      "\r5% =="
+    ],
+    [
+      0.01834,
+      "\r5% =="
+    ],
+    [
+      0.029753,
+      "\r5% =="
+    ],
+    [
+      0.018446,
+      "\r6% ==="
+    ],
+    [
+      0.012766,
+      "\r6% ==="
+    ],
+    [
+      0.014556,
+      "\r7% ==="
+    ],
+    [
+      0.014817,
+      "\r7% ==="
+    ],
+    [
+      0.010757,
+      "\r7% ==="
+    ],
+    [
+      0.012446,
+      "\r8% ===="
+    ],
+    [
+      0.016286,
+      "\r8% ===="
+    ],
+    [
+      0.012379,
+      "\r8% ===="
+    ],
+    [
+      0.013073,
+      "\r9% ===="
+    ],
+    [
+      0.014437,
+      "\r9% ===="
+    ],
+    [
+      0.011128,
+      "\r10% ====="
+    ],
+    [
+      0.018922,
+      "\r10% ====="
+    ],
+    [
+      0.022408,
+      "\r10% ====="
+    ],
+    [
+      0.013272,
+      "\r11% ====="
+    ],
+    [
+      0.014204,
+      "\r11% ====="
+    ],
+    [
+      0.013367,
+      "\r11% ====="
+    ],
+    [
+      0.020776,
+      "\r12% ======"
+    ],
+    [
+      0.014768,
+      "\r12% ======"
+    ],
+    [
+      0.015666,
+      "\r13% ======"
+    ],
+    [
+      0.021501,
+      "\r13% ======"
+    ],
+    [
+      0.016948,
+      "\r13% ======"
+    ],
+    [
+      0.019689,
+      "\r14% ======="
+    ],
+    [
+      0.0132,
+      "\r14% ======="
+    ],
+    [
+      0.014374,
+      "\r14% ======="
+    ],
+    [
+      0.012095,
+      "\r15% ======="
+    ],
+    [
+      0.021916,
+      "\r15% ======="
+    ],
+    [
+      0.019748,
+      "\r16% ========"
+    ],
+    [
+      0.024239,
+      "\r16% ========"
+    ],
+    [
+      0.011467,
+      "\r16% ========"
+    ],
+    [
+      0.012902,
+      "\r17% ========"
+    ],
+    [
+      0.013199,
+      "\r17% ========"
+    ],
+    [
+      0.023156,
+      "\r17% ========"
+    ],
+    [
+      0.016883,
+      "\r18% ========="
+    ],
+    [
+      0.014814,
+      "\r18% ========="
+    ],
+    [
+      0.073338,
+      "\r19% ========="
+    ],
+    [
+      0.017509,
+      "\r19% ========="
+    ],
+    [
+      0.012341,
+      "\r19% ========="
+    ],
+    [
+      0.015731,
+      "\r20% =========="
+    ],
+    [
+      0.014808,
+      "\r20% =========="
+    ],
+    [
+      0.021254,
+      "\r20% =========="
+    ],
+    [
+      0.01824,
+      "\r21% =========="
+    ],
+    [
+      0.012591,
+      "\r21% =========="
+    ],
+    [
+      0.014513,
+      "\r22% ==========="
+    ],
+    [
+      0.016659,
+      "\r22% ==========="
+    ],
+    [
+      0.013531,
+      "\r22% ==========="
+    ],
+    [
+      0.013074,
+      "\r23% ==========="
+    ],
+    [
+      0.013251,
+      "\r23% ==========="
+    ],
+    [
+      0.016418,
+      "\r23% ==========="
+    ],
+    [
+      0.012649,
+      "\r24% ============"
+    ],
+    [
+      0.01115,
+      "\r24% ============"
+    ],
+    [
+      0.013903,
+      "\r25% ============"
+    ],
+    [
+      0.012276,
+      "\r25% ============"
+    ],
+    [
+      0.02314,
+      "\r25% ============"
+    ],
+    [
+      0.018313,
+      "\r26% ============="
+    ],
+    [
+      0.013697,
+      "\r26% ============="
+    ],
+    [
+      0.012583,
+      "\r26% ============="
+    ],
+    [
+      0.012946,
+      "\r27% ============="
+    ],
+    [
+      0.020543,
+      "\r27% ============="
+    ],
+    [
+      0.019331,
+      "\r27% ============="
+    ],
+    [
+      0.016881,
+      "\r28% =============="
+    ],
+    [
+      0.013149,
+      "\r28% =============="
+    ],
+    [
+      0.01599,
+      "\r29% =============="
+    ],
+    [
+      0.01528,
+      "\r29% =============="
+    ],
+    [
+      0.013745,
+      "\r29% =============="
+    ],
+    [
+      0.013439,
+      "\r30% ==============="
+    ],
+    [
+      0.01554,
+      "\r30% ==============="
+    ],
+    [
+      0.023519,
+      "\r30% ==============="
+    ],
+    [
+      0.01199,
+      "\r31% ==============="
+    ],
+    [
+      0.012151,
+      "\r31% ==============="
+    ],
+    [
+      0.012552,
+      "\r32% ================"
+    ],
+    [
+      0.019184,
+      "\r32% ================"
+    ],
+    [
+      0.015751,
+      "\r32% ================"
+    ],
+    [
+      0.01774,
+      "\r33% ================"
+    ],
+    [
+      0.012536,
+      "\r33% ================"
+    ],
+    [
+      0.016451,
+      "\r33% ================"
+    ],
+    [
+      0.013839,
+      "\r34% ================="
+    ],
+    [
+      0.013195,
+      "\r34% ================="
+    ],
+    [
+      0.032752,
+      "\r35% ================="
+    ],
+    [
+      0.016422,
+      "\r35% ================="
+    ],
+    [
+      0.013513,
+      "\r35% ================="
+    ],
+    [
+      0.01288,
+      "\r36% =================="
+    ],
+    [
+      0.01571,
+      "\r36% =================="
+    ],
+    [
+      0.015082,
+      "\r36% =================="
+    ],
+    [
+      0.014904,
+      "\r37% =================="
+    ],
+    [
+      0.012872,
+      "\r37% =================="
+    ],
+    [
+      0.013824,
+      "\r38% ==================="
+    ],
+    [
+      0.017631,
+      "\r38% ==================="
+    ],
+    [
+      0.01883,
+      "\r38% ==================="
+    ],
+    [
+      0.01537,
+      "\r39% ==================="
+    ],
+    [
+      0.01203,
+      "\r39% ==================="
+    ],
+    [
+      0.014432,
+      "\r39% ==================="
+    ],
+    [
+      0.013545,
+      "\r40% ===================="
+    ],
+    [
+      0.029489,
+      "\r40% ===================="
+    ],
+    [
+      0.013602,
+      "\r41% ===================="
+    ],
+    [
+      0.017567,
+      "\r41% ===================="
+    ],
+    [
+      0.024372,
+      "\r41% ===================="
+    ],
+    [
+      0.012887,
+      "\r42% ====================="
+    ],
+    [
+      0.014922,
+      "\r42% ====================="
+    ],
+    [
+      0.013518,
+      "\r42% ====================="
+    ],
+    [
+      0.015418,
+      "\r43% ====================="
+    ],
+    [
+      0.013868,
+      "\r43% ====================="
+    ],
+    [
+      0.013557,
+      "\r44% ======================"
+    ],
+    [
+      0.013895,
+      "\r44% ======================"
+    ],
+    [
+      0.012362,
+      "\r44% ======================"
+    ],
+    [
+      0.021533,
+      "\r45% ======================"
+    ],
+    [
+      0.013404,
+      "\r45% ======================"
+    ],
+    [
+      0.020898,
+      "\r45% ======================"
+    ],
+    [
+      0.028714,
+      "\r46% ======================="
+    ],
+    [
+      0.014946,
+      "\r46% ======================="
+    ],
+    [
+      0.014138,
+      "\r47% ======================="
+    ],
+    [
+      0.017011,
+      "\r47% ======================="
+    ],
+    [
+      0.013131,
+      "\r47% ======================="
+    ],
+    [
+      0.019446,
+      "\r48% ========================"
+    ],
+    [
+      0.034247,
+      "\r48% ========================"
+    ],
+    [
+      0.226719,
+      "\r48% ========================"
+    ],
+    [
+      0.012238,
+      "\r49% ========================"
+    ],
+    [
+      0.018431,
+      "\r49% ========================"
+    ],
+    [
+      0.013993,
+      "\r50% ========================="
+    ],
+    [
+      0.014877,
+      "\r50% ========================="
+    ],
+    [
+      0.01888,
+      "\r50% ========================="
+    ],
+    [
+      0.251697,
+      "\r51% ========================="
+    ],
+    [
+      0.01678,
+      "\r51% ========================="
+    ],
+    [
+      0.016519,
+      "\r51% ========================="
+    ],
+    [
+      0.014646,
+      "\r52% =========================="
+    ],
+    [
+      0.019897,
+      "\r52% =========================="
+    ],
+    [
+      0.013129,
+      "\r52% =========================="
+    ],
+    [
+      0.052872,
+      "\r53% =========================="
+    ],
+    [
+      0.231085,
+      "\r53% =========================="
+    ],
+    [
+      0.028947,
+      "\r54% ==========================="
+    ],
+    [
+      0.015331,
+      "\r54% ==========================="
+    ],
+    [
+      0.013837,
+      "\r54% ==========================="
+    ],
+    [
+      0.012937,
+      "\r55% ==========================="
+    ],
+    [
+      0.014197,
+      "\r55% ==========================="
+    ],
+    [
+      0.019443,
+      "\r55% ==========================="
+    ],
+    [
+      0.061007,
+      "\r56% ============================"
+    ],
+    [
+      0.015127,
+      "\r56% ============================"
+    ],
+    [
+      0.012983,
+      "\r57% ============================"
+    ],
+    [
+      0.014486,
+      "\r57% ============================"
+    ],
+    [
+      0.019264,
+      "\r57% ============================"
+    ],
+    [
+      0.014511,
+      "\r58% ============================="
+    ],
+    [
+      0.023128,
+      "\r58% ============================="
+    ],
+    [
+      0.013007,
+      "\r58% ============================="
+    ],
+    [
+      0.014954,
+      "\r59% ============================="
+    ],
+    [
+      0.013219,
+      "\r59% ============================="
+    ],
+    [
+      0.012496,
+      "\r60% =============================="
+    ],
+    [
+      0.012952,
+      "\r60% =============================="
+    ],
+    [
+      0.012927,
+      "\r60% =============================="
+    ],
+    [
+      0.233389,
+      "\r61% =============================="
+    ],
+    [
+      0.017128,
+      "\r61% =============================="
+    ],
+    [
+      0.012762,
+      "\r61% =============================="
+    ],
+    [
+      0.014504,
+      "\r62% ==============================="
+    ],
+    [
+      0.019002,
+      "\r62% ==============================="
+    ],
+    [
+      0.016023,
+      "\r63% ==============================="
+    ],
+    [
+      0.015111,
+      "\r63% ==============================="
+    ],
+    [
+      0.020364,
+      "\r63% ==============================="
+    ],
+    [
+      0.013246,
+      "\r64% ================================"
+    ],
+    [
+      0.011353,
+      "\r64% ================================"
+    ],
+    [
+      0.013364,
+      "\r64% ================================"
+    ],
+    [
+      0.01232,
+      "\r65% ================================"
+    ],
+    [
+      0.020849,
+      "\r65% ================================"
+    ],
+    [
+      0.017869,
+      "\r66% ================================="
+    ],
+    [
+      0.014107,
+      "\r66% ================================="
+    ],
+    [
+      0.015876,
+      "\r66% ================================="
+    ],
+    [
+      0.02036,
+      "\r67% ================================="
+    ],
+    [
+      0.012819,
+      "\r67% ================================="
+    ],
+    [
+      0.012095,
+      "\r67% ================================="
+    ],
+    [
+      0.020573,
+      "\r68% =================================="
+    ],
+    [
+      0.015285,
+      "\r68% =================================="
+    ],
+    [
+      0.016534,
+      "\r69% =================================="
+    ],
+    [
+      0.013039,
+      "\r69% =================================="
+    ],
+    [
+      0.020192,
+      "\r69% =================================="
+    ],
+    [
+      0.013386,
+      "\r70% ==================================="
+    ],
+    [
+      0.016769,
+      "\r70% ==================================="
+    ],
+    [
+      0.018058,
+      "\r70% ==================================="
+    ],
+    [
+      0.01314,
+      "\r71% ==================================="
+    ],
+    [
+      0.016375,
+      "\r71% ==================================="
+    ],
+    [
+      0.014336,
+      "\r72% ===================================="
+    ],
+    [
+      0.013499,
+      "\r72% ===================================="
+    ],
+    [
+      0.015186,
+      "\r72% ===================================="
+    ],
+    [
+      0.013592,
+      "\r73% ===================================="
+    ],
+    [
+      0.018659,
+      "\r73% ===================================="
+    ],
+    [
+      0.026522,
+      "\r73% ===================================="
+    ],
+    [
+      0.012488,
+      "\r74% ====================================="
+    ],
+    [
+      0.01761,
+      "\r74% ====================================="
+    ],
+    [
+      0.020063,
+      "\r75% ====================================="
+    ],
+    [
+      0.02352,
+      "\r75% ====================================="
+    ],
+    [
+      0.015347,
+      "\r75% ====================================="
+    ],
+    [
+      0.014175,
+      "\r76% ======================================"
+    ],
+    [
+      0.013667,
+      "\r76% ======================================"
+    ],
+    [
+      0.011163,
+      "\r76% ======================================"
+    ],
+    [
+      0.012435,
+      "\r77% ======================================"
+    ],
+    [
+      0.01176,
+      "\r77% ======================================"
+    ],
+    [
+      0.014127,
+      "\r77% ======================================"
+    ],
+    [
+      0.01409,
+      "\r78% ======================================="
+    ],
+    [
+      0.025592,
+      "\r78% ======================================="
+    ],
+    [
+      0.013505,
+      "\r79% ======================================="
+    ],
+    [
+      0.014387,
+      "\r79% ======================================="
+    ],
+    [
+      0.01483,
+      "\r79% ======================================="
+    ],
+    [
+      0.01369,
+      "\r80% ========================================"
+    ],
+    [
+      0.022824,
+      "\r80% ========================================"
+    ],
+    [
+      0.015063,
+      "\r80% ========================================"
+    ],
+    [
+      0.015818,
+      "\r81% ========================================"
+    ],
+    [
+      0.011991,
+      "\r81% ========================================"
+    ],
+    [
+      0.013962,
+      "\r82% ========================================="
+    ],
+    [
+      0.023046,
+      "\r82% ========================================="
+    ],
+    [
+      0.013481,
+      "\r82% ========================================="
+    ],
+    [
+      0.019026,
+      "\r83% ========================================="
+    ],
+    [
+      0.012829,
+      "\r83% ========================================="
+    ],
+    [
+      0.013196,
+      "\r83% ========================================="
+    ],
+    [
+      0.018844,
+      "\r84% =========================================="
+    ],
+    [
+      0.014805,
+      "\r84% =========================================="
+    ],
+    [
+      0.014486,
+      "\r85% =========================================="
+    ],
+    [
+      0.011724,
+      "\r85% =========================================="
+    ],
+    [
+      0.012342,
+      "\r85% =========================================="
+    ],
+    [
+      0.012198,
+      "\r86% ==========================================="
+    ],
+    [
+      0.01095,
+      "\r86% ==========================================="
+    ],
+    [
+      0.013085,
+      "\r86% ==========================================="
+    ],
+    [
+      0.019081,
+      "\r87% ==========================================="
+    ],
+    [
+      0.020103,
+      "\r87% ==========================================="
+    ],
+    [
+      0.013975,
+      "\r88% ============================================"
+    ],
+    [
+      0.01264,
+      "\r88% ============================================"
+    ],
+    [
+      0.012544,
+      "\r88% ============================================"
+    ],
+    [
+      0.018995,
+      "\r89% ============================================"
+    ],
+    [
+      0.017193,
+      "\r89% ============================================"
+    ],
+    [
+      0.013375,
+      "\r89% ============================================"
+    ],
+    [
+      0.011601,
+      "\r90% ============================================="
+    ],
+    [
+      0.011725,
+      "\r90% ============================================="
+    ],
+    [
+      0.015586,
+      "\r91% ============================================="
+    ],
+    [
+      0.024833,
+      "\r91% ============================================="
+    ],
+    [
+      0.017348,
+      "\r91% ============================================="
+    ],
+    [
+      0.014379,
+      "\r92% =============================================="
+    ],
+    [
+      0.012382,
+      "\r92% =============================================="
+    ],
+    [
+      0.020569,
+      "\r92% =============================================="
+    ],
+    [
+      0.013149,
+      "\r93% =============================================="
+    ],
+    [
+      0.012266,
+      "\r93% =============================================="
+    ],
+    [
+      0.012833,
+      "\r94% ==============================================="
+    ],
+    [
+      0.026544,
+      "\r94% ==============================================="
+    ],
+    [
+      0.012043,
+      "\r94% ==============================================="
+    ],
+    [
+      0.022045,
+      "\r95% ==============================================="
+    ],
+    [
+      0.012614,
+      "\r95% ==============================================="
+    ],
+    [
+      0.014182,
+      "\r95% ==============================================="
+    ],
+    [
+      0.01488,
+      "\r96% ================================================"
+    ],
+    [
+      0.014496,
+      "\r96% ================================================"
+    ],
+    [
+      0.014537,
+      "\r97% ================================================"
+    ],
+    [
+      0.014964,
+      "\r97% ================================================"
+    ],
+    [
+      0.017591,
+      "\r97% ================================================"
+    ],
+    [
+      0.025084,
+      "\r98% ================================================="
+    ],
+    [
+      0.020307,
+      "\r98% ================================================="
+    ],
+    [
+      0.011159,
+      "\r98% ================================================="
+    ],
+    [
+      0.013735,
+      "\r99% ================================================="
+    ],
+    [
+      0.012522,
+      "\r99% ================================================="
+    ],
+    [
+      0.010882,
+      "\r100% =================================================="
+    ],
+    [
+      0.137086,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      5.1e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 部署指定版本"
+    ],
+    [
+      0.950231,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.8e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.00017,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe deploy -name RNAdenovo"
+    ],
+    [
+      1.246668,
+      " "
+    ],
+    [
+      0.282378,
+      "-"
+    ],
+    [
+      0.167442,
+      "v"
+    ],
+    [
+      0.111264,
+      "e"
+    ],
+    [
+      0.096122,
+      "r"
+    ],
+    [
+      0.207972,
+      "s"
+    ],
+    [
+      0.095478,
+      "i"
+    ],
+    [
+      0.072499,
+      "o"
+    ],
+    [
+      0.120865,
+      "n"
+    ],
+    [
+      0.240819,
+      " "
+    ],
+    [
+      0.469598,
+      "v2.1_4"
+    ],
+    [
+      2.5,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000151,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "M\tAnnotation/Process_nr\r\n"
+    ],
+    [
+      0.577105,
+      "Submodule path 'Annotation/Process_nr': checked out 'addda226567bf6e09e10f6c1987637a76207d3db'\r\n"
+    ],
+    [
+      0.000317,
+      "switch to v2.1_4, available versions: v2.0_1, v2.1_1, v2.1_2, v2.1_3, v2.1_4, v2.1_5\r\n"
+    ],
+    [
+      0.096281,
+      "\r0% "
+    ],
+    [
+      0.014289,
+      "\r0% "
+    ],
+    [
+      0.01213,
+      "\r1% "
+    ],
+    [
+      0.013819,
+      "\r1% "
+    ],
+    [
+      0.011051,
+      "\r1% "
+    ],
+    [
+      0.012197,
+      "\r2% ="
+    ],
+    [
+      0.012539,
+      "\r2% ="
+    ],
+    [
+      0.020126,
+      "\r2% ="
+    ],
+    [
+      0.016792,
+      "\r3% ="
+    ],
+    [
+      0.018301,
+      "\r3% ="
+    ],
+    [
+      0.014192,
+      "\r4% =="
+    ],
+    [
+      0.016653,
+      "\r4% =="
+    ],
+    [
+      0.010667,
+      "\r4% =="
+    ],
+    [
+      0.014037,
+      "\r5% =="
+    ],
+    [
+      0.020729,
+      "\r5% =="
+    ],
+    [
+      0.015604,
+      "\r5% =="
+    ],
+    [
+      0.018766,
+      "\r6% ==="
+    ],
+    [
+      0.012798,
+      "\r6% ==="
+    ],
+    [
+      0.012978,
+      "\r7% ==="
+    ],
+    [
+      0.014175,
+      "\r7% ==="
+    ],
+    [
+      0.03379,
+      "\r7% ==="
+    ],
+    [
+      0.012652,
+      "\r8% ===="
+    ],
+    [
+      0.018869,
+      "\r8% ===="
+    ],
+    [
+      0.012918,
+      "\r8% ===="
+    ],
+    [
+      0.013554,
+      "\r9% ===="
+    ],
+    [
+      0.01258,
+      "\r9% ===="
+    ],
+    [
+      0.012415,
+      "\r10% ====="
+    ],
+    [
+      0.014752,
+      "\r10% ====="
+    ],
+    [
+      0.024252,
+      "\r10% ====="
+    ],
+    [
+      0.014982,
+      "\r11% ====="
+    ],
+    [
+      0.014346,
+      "\r11% ====="
+    ],
+    [
+      0.01352,
+      "\r11% ====="
+    ],
+    [
+      0.012284,
+      "\r12% ======"
+    ],
+    [
+      0.017596,
+      "\r12% ======"
+    ],
+    [
+      0.013383,
+      "\r13% ======"
+    ],
+    [
+      0.012264,
+      "\r13% ======"
+    ],
+    [
+      0.018674,
+      "\r13% ======"
+    ],
+    [
+      0.018713,
+      "\r14% ======="
+    ],
+    [
+      0.016685,
+      "\r14% ======="
+    ],
+    [
+      0.015199,
+      "\r14% ======="
+    ],
+    [
+      0.014582,
+      "\r15% ======="
+    ],
+    [
+      0.016563,
+      "\r15% ======="
+    ],
+    [
+      0.019654,
+      "\r16% ========"
+    ],
+    [
+      0.020303,
+      "\r16% ========"
+    ],
+    [
+      0.020683,
+      "\r16% ========"
+    ],
+    [
+      0.014063,
+      "\r17% ========"
+    ],
+    [
+      0.012735,
+      "\r17% ========"
+    ],
+    [
+      0.01645,
+      "\r17% ========"
+    ],
+    [
+      0.013456,
+      "\r18% ========="
+    ],
+    [
+      0.013113,
+      "\r18% ========="
+    ],
+    [
+      0.012547,
+      "\r19% ========="
+    ],
+    [
+      0.013066,
+      "\r19% ========="
+    ],
+    [
+      0.011888,
+      "\r19% ========="
+    ],
+    [
+      0.012176,
+      "\r20% =========="
+    ],
+    [
+      0.012834,
+      "\r20% =========="
+    ],
+    [
+      0.014993,
+      "\r20% =========="
+    ],
+    [
+      0.013368,
+      "\r21% =========="
+    ],
+    [
+      0.011896,
+      "\r21% =========="
+    ],
+    [
+      0.012478,
+      "\r22% ==========="
+    ],
+    [
+      0.010915,
+      "\r22% ==========="
+    ],
+    [
+      0.013505,
+      "\r22% ==========="
+    ],
+    [
+      0.017401,
+      "\r23% ==========="
+    ],
+    [
+      0.019383,
+      "\r23% ==========="
+    ],
+    [
+      0.02024,
+      "\r23% ==========="
+    ],
+    [
+      0.012913,
+      "\r24% ============"
+    ],
+    [
+      0.011197,
+      "\r24% ============"
+    ],
+    [
+      0.012193,
+      "\r25% ============"
+    ],
+    [
+      0.021636,
+      "\r25% ============"
+    ],
+    [
+      0.011306,
+      "\r25% ============"
+    ],
+    [
+      0.014004,
+      "\r26% ============="
+    ],
+    [
+      0.014425,
+      "\r26% ============="
+    ],
+    [
+      0.012877,
+      "\r26% ============="
+    ],
+    [
+      0.013969,
+      "\r27% ============="
+    ],
+    [
+      0.01766,
+      "\r27% ============="
+    ],
+    [
+      0.014229,
+      "\r27% ============="
+    ],
+    [
+      0.013874,
+      "\r28% =============="
+    ],
+    [
+      0.014785,
+      "\r28% =============="
+    ],
+    [
+      0.017843,
+      "\r29% =============="
+    ],
+    [
+      0.013335,
+      "\r29% =============="
+    ],
+    [
+      0.014988,
+      "\r29% =============="
+    ],
+    [
+      0.012877,
+      "\r30% ==============="
+    ],
+    [
+      0.02194,
+      "\r30% ==============="
+    ],
+    [
+      0.015582,
+      "\r30% ==============="
+    ],
+    [
+      0.022589,
+      "\r31% ==============="
+    ],
+    [
+      0.012576,
+      "\r31% ==============="
+    ],
+    [
+      0.014877,
+      "\r32% ================"
+    ],
+    [
+      0.013459,
+      "\r32% ================"
+    ],
+    [
+      0.012481,
+      "\r32% ================"
+    ],
+    [
+      0.042701,
+      "\r33% ================"
+    ],
+    [
+      0.02774,
+      "\r33% ================"
+    ],
+    [
+      0.013497,
+      "\r33% ================"
+    ],
+    [
+      0.01566,
+      "\r34% ================="
+    ],
+    [
+      0.025699,
+      "\r34% ================="
+    ],
+    [
+      0.01269,
+      "\r35% ================="
+    ],
+    [
+      0.014869,
+      "\r35% ================="
+    ],
+    [
+      0.013723,
+      "\r35% ================="
+    ],
+    [
+      0.018655,
+      "\r36% =================="
+    ],
+    [
+      0.013752,
+      "\r36% =================="
+    ],
+    [
+      0.012577,
+      "\r36% =================="
+    ],
+    [
+      0.014256,
+      "\r37% =================="
+    ],
+    [
+      0.021078,
+      "\r37% =================="
+    ],
+    [
+      0.01258,
+      "\r38% ==================="
+    ],
+    [
+      0.013051,
+      "\r38% ==================="
+    ],
+    [
+      0.015102,
+      "\r38% ==================="
+    ],
+    [
+      0.013107,
+      "\r39% ==================="
+    ],
+    [
+      0.015383,
+      "\r39% ==================="
+    ],
+    [
+      0.019761,
+      "\r39% ==================="
+    ],
+    [
+      0.023049,
+      "\r40% ===================="
+    ],
+    [
+      0.012946,
+      "\r40% ===================="
+    ],
+    [
+      0.01856,
+      "\r41% ===================="
+    ],
+    [
+      0.015191,
+      "\r41% ===================="
+    ],
+    [
+      0.014807,
+      "\r41% ===================="
+    ],
+    [
+      0.01349,
+      "\r42% ====================="
+    ],
+    [
+      0.013158,
+      "\r42% ====================="
+    ],
+    [
+      0.02981,
+      "\r42% ====================="
+    ],
+    [
+      0.016443,
+      "\r43% ====================="
+    ],
+    [
+      0.020156,
+      "\r43% ====================="
+    ],
+    [
+      0.015099,
+      "\r44% ======================"
+    ],
+    [
+      0.018592,
+      "\r44% ======================"
+    ],
+    [
+      0.014003,
+      "\r44% ======================"
+    ],
+    [
+      0.01505,
+      "\r45% ======================"
+    ],
+    [
+      0.02127,
+      "\r45% ======================"
+    ],
+    [
+      0.014023,
+      "\r45% ======================"
+    ],
+    [
+      0.022462,
+      "\r46% ======================="
+    ],
+    [
+      0.017436,
+      "\r46% ======================="
+    ],
+    [
+      0.013988,
+      "\r47% ======================="
+    ],
+    [
+      0.025125,
+      "\r47% ======================="
+    ],
+    [
+      0.019675,
+      "\r47% ======================="
+    ],
+    [
+      0.014601,
+      "\r48% ========================"
+    ],
+    [
+      0.019957,
+      "\r48% ========================"
+    ],
+    [
+      0.245639,
+      "\r48% ========================"
+    ],
+    [
+      0.01457,
+      "\r49% ========================"
+    ],
+    [
+      0.017805,
+      "\r49% ========================"
+    ],
+    [
+      0.014954,
+      "\r50% ========================="
+    ],
+    [
+      0.012889,
+      "\r50% ========================="
+    ],
+    [
+      0.015054,
+      "\r50% ========================="
+    ],
+    [
+      0.259693,
+      "\r51% ========================="
+    ],
+    [
+      0.01676,
+      "\r51% ========================="
+    ],
+    [
+      0.015669,
+      "\r51% ========================="
+    ],
+    [
+      0.012929,
+      "\r52% =========================="
+    ],
+    [
+      0.014647,
+      "\r52% =========================="
+    ],
+    [
+      0.012732,
+      "\r52% =========================="
+    ],
+    [
+      0.013916,
+      "\r53% =========================="
+    ],
+    [
+      0.017348,
+      "\r53% =========================="
+    ],
+    [
+      0.06102,
+      "\r54% ==========================="
+    ],
+    [
+      0.03137,
+      "\r54% ==========================="
+    ],
+    [
+      0.024539,
+      "\r54% ==========================="
+    ],
+    [
+      0.033376,
+      "\r55% ==========================="
+    ],
+    [
+      0.014553,
+      "\r55% ==========================="
+    ],
+    [
+      0.258834,
+      "\r55% ==========================="
+    ],
+    [
+      0.072125,
+      "\r56% ============================"
+    ],
+    [
+      0.016485,
+      "\r56% ============================"
+    ],
+    [
+      0.012336,
+      "\r57% ============================"
+    ],
+    [
+      0.013007,
+      "\r57% ============================"
+    ],
+    [
+      0.012961,
+      "\r57% ============================"
+    ],
+    [
+      0.01671,
+      "\r58% ============================="
+    ],
+    [
+      0.01369,
+      "\r58% ============================="
+    ],
+    [
+      0.012989,
+      "\r58% ============================="
+    ],
+    [
+      0.014603,
+      "\r59% ============================="
+    ],
+    [
+      0.014681,
+      "\r59% ============================="
+    ],
+    [
+      0.012286,
+      "\r60% =============================="
+    ],
+    [
+      0.021275,
+      "\r60% =============================="
+    ],
+    [
+      0.026238,
+      "\r60% =============================="
+    ],
+    [
+      0.031692,
+      "\r61% =============================="
+    ],
+    [
+      0.011949,
+      "\r61% =============================="
+    ],
+    [
+      0.011822,
+      "\r61% =============================="
+    ],
+    [
+      0.022012,
+      "\r62% ==============================="
+    ],
+    [
+      0.032981,
+      "\r62% ==============================="
+    ],
+    [
+      0.013785,
+      "\r63% ==============================="
+    ],
+    [
+      0.018646,
+      "\r63% ==============================="
+    ],
+    [
+      0.012793,
+      "\r63% ==============================="
+    ],
+    [
+      0.013187,
+      "\r64% ================================"
+    ],
+    [
+      0.014669,
+      "\r64% ================================"
+    ],
+    [
+      0.013113,
+      "\r64% ================================"
+    ],
+    [
+      0.014652,
+      "\r65% ================================"
+    ],
+    [
+      0.034957,
+      "\r65% ================================"
+    ],
+    [
+      0.015728,
+      "\r66% ================================="
+    ],
+    [
+      0.011948,
+      "\r66% ================================="
+    ],
+    [
+      0.011263,
+      "\r66% ================================="
+    ],
+    [
+      0.029094,
+      "\r67% ================================="
+    ],
+    [
+      0.013433,
+      "\r67% ================================="
+    ],
+    [
+      0.013337,
+      "\r67% ================================="
+    ],
+    [
+      0.013975,
+      "\r68% =================================="
+    ],
+    [
+      0.01196,
+      "\r68% =================================="
+    ],
+    [
+      0.012072,
+      "\r69% =================================="
+    ],
+    [
+      0.012423,
+      "\r69% =================================="
+    ],
+    [
+      0.018185,
+      "\r69% =================================="
+    ],
+    [
+      0.016591,
+      "\r70% ==================================="
+    ],
+    [
+      0.01585,
+      "\r70% ==================================="
+    ],
+    [
+      0.026003,
+      "\r70% ==================================="
+    ],
+    [
+      0.015795,
+      "\r71% ==================================="
+    ],
+    [
+      0.012468,
+      "\r71% ==================================="
+    ],
+    [
+      0.014592,
+      "\r72% ===================================="
+    ],
+    [
+      0.014149,
+      "\r72% ===================================="
+    ],
+    [
+      0.016272,
+      "\r72% ===================================="
+    ],
+    [
+      0.014659,
+      "\r73% ===================================="
+    ],
+    [
+      0.011999,
+      "\r73% ===================================="
+    ],
+    [
+      0.012394,
+      "\r73% ===================================="
+    ],
+    [
+      0.013509,
+      "\r74% ====================================="
+    ],
+    [
+      0.017866,
+      "\r74% ====================================="
+    ],
+    [
+      0.012357,
+      "\r75% ====================================="
+    ],
+    [
+      0.011703,
+      "\r75% ====================================="
+    ],
+    [
+      0.016871,
+      "\r75% ====================================="
+    ],
+    [
+      0.014311,
+      "\r76% ======================================"
+    ],
+    [
+      0.012451,
+      "\r76% ======================================"
+    ],
+    [
+      0.011409,
+      "\r76% ======================================"
+    ],
+    [
+      0.013784,
+      "\r77% ======================================"
+    ],
+    [
+      0.033699,
+      "\r77% ======================================"
+    ],
+    [
+      0.014836,
+      "\r77% ======================================"
+    ],
+    [
+      0.038872,
+      "\r78% ======================================="
+    ],
+    [
+      0.011014,
+      "\r78% ======================================="
+    ],
+    [
+      0.028341,
+      "\r79% ======================================="
+    ],
+    [
+      0.016227,
+      "\r79% ======================================="
+    ],
+    [
+      0.012964,
+      "\r79% ======================================="
+    ],
+    [
+      0.016565,
+      "\r80% ========================================"
+    ],
+    [
+      0.014793,
+      "\r80% ========================================"
+    ],
+    [
+      0.013416,
+      "\r80% ========================================"
+    ],
+    [
+      0.01632,
+      "\r81% ========================================"
+    ],
+    [
+      0.017273,
+      "\r81% ========================================"
+    ],
+    [
+      0.016524,
+      "\r82% ========================================="
+    ],
+    [
+      0.013159,
+      "\r82% ========================================="
+    ],
+    [
+      0.013227,
+      "\r82% ========================================="
+    ],
+    [
+      0.011051,
+      "\r83% ========================================="
+    ],
+    [
+      0.011421,
+      "\r83% ========================================="
+    ],
+    [
+      0.035521,
+      "\r83% ========================================="
+    ],
+    [
+      0.01508,
+      "\r84% =========================================="
+    ],
+    [
+      0.013568,
+      "\r84% =========================================="
+    ],
+    [
+      0.013527,
+      "\r85% =========================================="
+    ],
+    [
+      0.018338,
+      "\r85% =========================================="
+    ],
+    [
+      0.024206,
+      "\r85% =========================================="
+    ],
+    [
+      0.011013,
+      "\r86% ==========================================="
+    ],
+    [
+      0.013265,
+      "\r86% ==========================================="
+    ],
+    [
+      0.014498,
+      "\r86% ==========================================="
+    ],
+    [
+      0.011712,
+      "\r87% ==========================================="
+    ],
+    [
+      0.012283,
+      "\r87% ==========================================="
+    ],
+    [
+      0.01187,
+      "\r88% ============================================"
+    ],
+    [
+      0.012042,
+      "\r88% ============================================"
+    ],
+    [
+      0.012246,
+      "\r88% ============================================"
+    ],
+    [
+      0.018368,
+      "\r89% ============================================"
+    ],
+    [
+      0.021448,
+      "\r89% ============================================"
+    ],
+    [
+      0.013361,
+      "\r89% ============================================"
+    ],
+    [
+      0.015565,
+      "\r90% ============================================="
+    ],
+    [
+      0.013103,
+      "\r90% ============================================="
+    ],
+    [
+      0.012088,
+      "\r91% ============================================="
+    ],
+    [
+      0.016122,
+      "\r91% ============================================="
+    ],
+    [
+      0.013796,
+      "\r91% ============================================="
+    ],
+    [
+      0.014314,
+      "\r92% =============================================="
+    ],
+    [
+      0.021487,
+      "\r92% =============================================="
+    ],
+    [
+      0.014854,
+      "\r92% =============================================="
+    ],
+    [
+      0.012727,
+      "\r93% =============================================="
+    ],
+    [
+      0.011929,
+      "\r93% =============================================="
+    ],
+    [
+      0.012159,
+      "\r94% ==============================================="
+    ],
+    [
+      0.016473,
+      "\r94% ==============================================="
+    ],
+    [
+      0.016324,
+      "\r94% ==============================================="
+    ],
+    [
+      0.020597,
+      "\r95% ==============================================="
+    ],
+    [
+      0.012898,
+      "\r95% ==============================================="
+    ],
+    [
+      0.013901,
+      "\r95% ==============================================="
+    ],
+    [
+      0.011688,
+      "\r96% ================================================"
+    ],
+    [
+      0.021719,
+      "\r96% ================================================"
+    ],
+    [
+      0.015905,
+      "\r97% ================================================"
+    ],
+    [
+      0.01437,
+      "\r97% ================================================"
+    ],
+    [
+      0.012212,
+      "\r97% ================================================"
+    ],
+    [
+      0.018852,
+      "\r98% ================================================="
+    ],
+    [
+      0.018929,
+      "\r98% ================================================="
+    ],
+    [
+      0.011201,
+      "\r98% ================================================="
+    ],
+    [
+      0.011441,
+      "\r99% ================================================="
+    ],
+    [
+      0.013011,
+      "\r99% ================================================="
+    ],
+    [
+      0.011083,
+      "\r100% =================================================="
+    ],
+    [
+      0.130233,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% "
+    ],
+    [
+      4.1e-05,
+      "\u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      3.6e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.5e-05,
+      "\u001b[?1h\u001b="
+    ],
+    [
+      3.3e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      0.18306,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      9.8e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      9.2e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe deploy -name RNAdenovo -version v2.1_4"
+    ],
+    [
+      2.069911,
+      "\b\b\b\b\b\b      \b\b\b\b\b\b"
+    ],
+    [
+      0.177834,
+      "\u001b[9D        \u001b[8D"
+    ],
+    [
+      0.167835,
+      "\u001b[10D         \u001b[9D"
+    ],
+    [
+      0.206855,
+      "\b\b\b\b\b\b     \b\b\b\b\b"
+    ],
+    [
+      0.41801,
+      "\b\b\b\b\b\b\b      \b\b\b\b\b\b"
+    ],
+    [
+      0.553177,
+      "r"
+    ],
+    [
+      0.074283,
+      "e"
+    ],
+    [
+      0.196573,
+      "m"
+    ],
+    [
+      0.100868,
+      "o"
+    ],
+    [
+      0.074689,
+      "v"
+    ],
+    [
+      0.050951,
+      "e"
+    ],
+    [
+      0.398747,
+      " "
+    ],
+    [
+      0.34525,
+      "-"
+    ],
+    [
+      0.237635,
+      "h"
+    ],
+    [
+      0.217457,
+      "\u001b[?1l\u001b>\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.464226,
+      "usage: snap pipe remove [-h] -name NAME [-version VERSION] [-aliyun]\r\n\r\nThis command will delete pipeline on Aliyun OSS and local\r\n\r\noptional arguments:\r\n  -h, --help        show this help message and exit\r\n  -name NAME        the pipeline name\r\n  -version VERSION  the pipeline version\r\n  -aliyun           delete files on aliyun OSS\r\n"
+    ],
+    [
+      0.122478,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000128,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      6.2e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "删除本地和阿里上部署的流程"
+    ],
+    [
+      0.538965,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000103,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      6.7e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 默认仅删除本地的流程"
+    ],
+    [
+      0.755916,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.6e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      0.000218,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe remove -h"
+    ],
+    [
+      1.161804,
+      "\b \b"
+    ],
+    [
+      0.391308,
+      "n"
+    ],
+    [
+      0.088773,
+      "a"
+    ],
+    [
+      0.110796,
+      "m"
+    ],
+    [
+      0.090607,
+      "e"
+    ],
+    [
+      2.5,
+      " "
+    ],
+    [
+      0.49597,
+      "P"
+    ],
+    [
+      0.094901,
+      "I"
+    ],
+    [
+      0.062101,
+      "P"
+    ],
+    [
+      0.174582,
+      "E"
+    ],
+    [
+      1.010894,
+      "_"
+    ],
+    [
+      0.559295,
+      "R"
+    ],
+    [
+      0.177617,
+      "N"
+    ],
+    [
+      0.094627,
+      "A"
+    ],
+    [
+      0.515457,
+      "d"
+    ],
+    [
+      0.17247,
+      "e"
+    ],
+    [
+      0.461855,
+      "n"
+    ],
+    [
+      0.113791,
+      "o"
+    ],
+    [
+      0.129601,
+      "v"
+    ],
+    [
+      0.103127,
+      "o"
+    ],
+    [
+      1.935841,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000288,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      3.8e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 同时删除阿里上v2.1_5版的流程"
+    ],
+    [
+      1.503078,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      8.5e-05,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.000203,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe remove -name PIPE_RNAdenovo -aliyun -version v2.1_5"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000163,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      1.392885,
+      "s"
+    ],
+    [
+      0.127183,
+      "\bsn"
+    ],
+    [
+      0.122499,
+      "a"
+    ],
+    [
+      0.108046,
+      "p"
+    ],
+    [
+      0.155782,
+      " "
+    ],
+    [
+      0.397332,
+      "p"
+    ],
+    [
+      0.087676,
+      "i"
+    ],
+    [
+      0.137528,
+      "p"
+    ],
+    [
+      0.078745,
+      "e"
+    ],
+    [
+      0.305979,
+      " "
+    ],
+    [
+      0.325985,
+      "l"
+    ],
+    [
+      0.064215,
+      "i"
+    ],
+    [
+      0.183474,
+      "s"
+    ],
+    [
+      0.232716,
+      "t"
+    ],
+    [
+      0.3351,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000326,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.436448,
+      "+-----------+---------+-------------------------------------------+------------------------------------------------+\r\n|    name   | version |               installed path              |                    oss path                    |\r\n+-----------+---------+-------------------------------------------+------------------------------------------------+\r\n| RNAdenovo |  v2.1_5 | /home/lijiaping/.snap/pipelines/RNAdenovo | oss://igenecode-bcs/pipelines/RNAdenovo/v2.1_5 |\r\n+-----------+---------+-------------------------------------------+------------------------------------------------+\r\n"
+    ],
+    [
+      0.120189,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r"
+    ],
+    [
+      0.00014,
+      "\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      7.9e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "# 同时删除阿里上所有版本版的流程"
+    ],
+    [
+      1.005102,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000209,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "snap pipe list"
+    ],
+    [
+      0.960437,
+      "\b\b\b\bremove -name PIPE_RNAdenovo"
+    ],
+    [
+      2.179415,
+      "\b"
+    ],
+    [
+      0.246051,
+      "\b"
+    ],
+    [
+      0.035261,
+      "\b"
+    ],
+    [
+      0.070386,
+      "\b"
+    ],
+    [
+      0.001142,
+      "\b"
+    ],
+    [
+      0.029503,
+      "\b"
+    ],
+    [
+      0.050932,
+      "\b"
+    ],
+    [
+      0.03293,
+      "\b"
+    ],
+    [
+      0.016809,
+      "\b"
+    ],
+    [
+      0.711231,
+      "\b\u001b[P\u001b[9C \u001b[10D"
+    ],
+    [
+      0.154755,
+      "\b\u001b[P\u001b[9C \u001b[10D"
+    ],
+    [
+      0.169894,
+      "\b\u001b[P\u001b[9C \u001b[10D"
+    ],
+    [
+      0.182405,
+      "\b\u001b[P\u001b[9C \u001b[10D"
+    ],
+    [
+      0.224171,
+      "\b\u001b[P\u001b[9C \u001b[10D"
+    ],
+    [
+      0.264025,
+      "\u001b[9C"
+    ],
+    [
+      2.5,
+      " "
+    ],
+    [
+      0.458566,
+      "-"
+    ],
+    [
+      0.115919,
+      "a"
+    ],
+    [
+      0.186428,
+      "l"
+    ],
+    [
+      0.093013,
+      "i"
+    ],
+    [
+      0.626287,
+      "y"
+    ],
+    [
+      0.181996,
+      "u"
+    ],
+    [
+      0.216223,
+      "n"
+    ],
+    [
+      2.321282,
+      "\u001b[?1l\u001b>"
+    ],
+    [
+      0.000381,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      2.5,
+      "Do you really mean to remove recursively objects of oss://igenecode-bcs/pipelines/RNAdenovo/(y or N)? "
+    ],
+    [
+      1.839524,
+      "y"
+    ],
+    [
+      2.38107,
+      "\r\n"
+    ],
+    [
+      0.120235,
+      "\rScanned 300 objects. Removed 100 objects."
+    ],
+    [
+      0.052546,
+      "\rTotal 536 objects. Removed 200 objects. Progress: 37%"
+    ],
+    [
+      0.03592,
+      "\rTotal 536 objects. Removed 300 objects. Progress: 55%"
+    ],
+    [
+      0.049232,
+      "\rTotal 536 objects. Removed 400 objects. Progress: 74%"
+    ],
+    [
+      0.037273,
+      "\rTotal 536 objects. Removed 500 objects. Progress: 93%"
+    ],
+    [
+      0.021614,
+      "\rTotal 536 objects. Removed 536 objects. Progress: 100%\r                                                       \rSucceed: Total 536 objects. Removed 536 objects.\r\n\r                                                       \r4.539731(s) elapsed\r\n"
+    ],
+    [
+      0.135192,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K"
+    ],
+    [
+      4.3e-05,
+      "\u001b[?1h\u001b=\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ],
+    [
+      0.000184,
+      "\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                    \r \r\r\u001b[0m\u001b[27m\u001b[24m\u001b[Jbcs% \u001b[K\u001b[?1h\u001b="
+    ],
+    [
+      3.8e-05,
+      "\u001b[?2004h"
+    ],
+    [
+      2.5,
+      "\u001b[?2004l\r\r\n"
+    ]
+  ],
+  "duration": 536.497115,
+  "version": 1,
+  "command": null,
+  "env": {
+    "TERM": "xterm",
+    "SHELL": "/usr/bin/zsh"
+  },
+  "height": 46,
+  "title": "snap pipe"
+}
