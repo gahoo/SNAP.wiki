@@ -1,4 +1,7 @@
 # Pipe
+与流程管理相关的命令
+[![asciicast](https://asciinema.org/a/bvVPov3kzxCZZv0qLSuWYkWq3.png)](https://asciinema.org/a/bvVPov3kzxCZZv0qLSuWYkWq3)
+
 ## add
 从远程仓库安装新流程
 - url：远程仓库链接
@@ -88,7 +91,8 @@ snap pipe show -name RNAdenovo
 
 ## build
 依据配置文件`parameters.conf`，生成项目脚本与数据库。
-- pipe_path：流程本地路径
+- name：流程名
+- pipe_path：流程本地路径，若设置参数name，此参数将会被忽略
 - proj_name：项目名，建议省略，会自动从parameters.conf中获取
 - param：项目配置文件parameters.conf路径
 - pymonitor_path：pymonitor路径，生成本地流程时使用
@@ -102,9 +106,11 @@ snap pipe show -name RNAdenovo
 ```bash
 # 生成项目脚本用到的是pipe build
 snap pipe build -h
-# -pipe_path和-param是必须的两个参数，分别设置流程路径和配置文件路径
+# -pipe_path/-name和-param是必须的两个参数，分别设置流程路径和配置文件路径
 # 生成项目脚本的命令
 snap pipe build -pipe_path /home/lijiaping/BCS/ -param /home/lijiaping/BCS/parameter.conf
+# 用流程名生成项目脚本的命令
+snap pipe build -name BCStest -param /home/lijiaping/BCS/parameter.conf
 # 覆盖snap.db
 snap pipe build -pipe_path /home/lijiaping/BCS/ -param /home/lijiaping/BCS/parameter.conf -overwrite
 # 显示更多信息
