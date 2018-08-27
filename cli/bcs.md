@@ -174,7 +174,7 @@ snap bcs clean -p BYHKTW00320170-test -all_files
 ```
 
 ## resume
-若配置文件写错，导致生成的脚本或mapping有错，需要重新生成整个项目的时候，会导致目前项目执行的进度丢失。此命令可依据日志文件恢复项目执行进度，继续从上次中断的地方执行项目。需要注意的是，处于Waiting状态的任务无法被恢复，所以需要先把这些任务停止掉。
+若配置文件写错，导致生成的脚本或mapping有错，需要重新生成整个项目的时候，会导致目前项目执行的进度丢失。此命令可依据日志文件恢复项目执行进度，继续从上次中断的地方执行项目。需要注意的是，处于Waiting状态的任务无法被恢复，所以需要先把这些任务停止掉。resume会影响在集群任务成本核算的准确性，所以还是应该尽量避免。
 
 [![asciicast](https://asciinema.org/a/BFVmjNGq0VQipsr7zk0mxFxt2.png)](https://asciinema.org/a/BFVmjNGq0VQipsr7zk0mxFxt2)
 
