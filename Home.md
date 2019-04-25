@@ -36,25 +36,25 @@ Pipeline
 │   └── gzip (App)
 │       └── config.yaml
 ```
-### [APP](format/app)
+### [APP](format_app)
 `config.yaml`定义了App的参数、输入输出文件，以及脚本模板，格式兼容聚道。build之后即为具体的一个个可以执行的脚本。
-### [dependencies](format/dependencies)
+### [dependencies](format_dependencies)
 `dependencies.yaml`定义了App之间的依赖关系、默认参数和默认输入输出文件路径、脚本路径。每个`dependencies.yaml`对应着一个Module，即模块。若干个模块组成一个完整的流程。
-### [parameter](format/parameters)
+### [parameter](format_parameters)
 `parameters.conf`定义了运行流程时所需的具体参数或文件，包括样品信息等。App填入该文件中的参数后，即可生成对应的脚本。
-### [Docker](format/docker)
+### [Docker](format_docker)
 Docker提供了程序运行时所需要的环境。至少应包括App用到的软件本身及其语言环境。
 
 ## 使用方法及教程
-[app](cli/app)：与APP相关的子命令。
+[app](cli_app)：与APP相关的子命令。
 
-[pipe](cli/pipe)：与流程相关的子命令。
+[pipe](cli_pipe)：与流程相关的子命令。
 
-[bcs](cli/bcs)：与项目或阿里云配置相关的子命令。
+[bcs](cli_bcs)：与项目或阿里云配置相关的子命令。
 
-[task](cli/task)：与任务相关的子命令。
+[task](cli_task)：与任务相关的子命令。
 
-[mapping](cli/mapping)：与文件映射相关的子命令。
+[mapping](cli_mapping)：与文件映射相关的子命令。
 
 [cluster](cli/cluster)：与集群管理相关的子命令。
 
